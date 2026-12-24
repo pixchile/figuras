@@ -241,15 +241,13 @@ function updateCartUI() {
         }).join('');
     }
     
-    // Calcular subtotal, envío y total final.
-    // El envío se calcula solo sobre los productos físicos: las plantillas
-    // digitales nunca pagan envío.
+    // Calcular subtotal y total final.
+    // El envío corre a cargo del comprador, por lo que no se suma al total.
     const subtotal = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
     const physicalSubtotal = cart
         .filter(item => !isDigitalItem(item))
         .reduce((sum, item) => sum + (item.price * item.quantity), 0);
-    const shipping = calculateShipping(physicalSubtotal);
-    const grandTotal = subtotal + shipping;
+    const grandTotal = subtotal;
 
     // Subtotal
     const cartSubtotalEl = document.getElementById('cartSubtotal');
@@ -259,25 +257,6 @@ function updateCartUI() {
     const shippingRow = document.getElementById('cartShippingRow');
     if (shippingRow) {
         shippingRow.style.display = physicalSubtotal > 0 ? '' : 'none';
-    }
-
-    const cartShippingEl = document.getElementById('cartShipping');
-    if (cartShippingEl) {
-        if (shipping === 0) {
-            cartShippingEl.textContent = 'Gratis 🎉';
-            cartShippingEl.className = 'total-amount shipping-free';
-        } else {
-            cartShippingEl.textContent = formatPrice(shipping);
-            cartShippingEl.className = 'total-amount';
-        }
-    }
-
-    const parcelLabel = document.getElementById('cartShippingLabel');
-    if (parcelLabel) {
-        const parcels = Math.ceil(physicalSubtotal / 49990);
-        parcelLabel.textContent = parcels > 1
-            ? `Envío (${parcels} encomiendas):`
-            : 'Envío:';
     }
 
     // Total final
@@ -352,21 +331,14 @@ function checkout() {
     const physicalSubtotal = cart
         .filter(item => !isDigitalItem(item))
         .reduce((sum, item) => sum + (item.price * item.quantity), 0);
-    const shipping = calculateShipping(physicalSubtotal);
-    const grandTotal = subtotal + shipping;
-    const parcels = Math.ceil(physicalSubtotal / 49990);
+    const grandTotal = subtotal;
 
     message += encodeURIComponent(`📦 *Total de artículos:* ${itemCount}\n`);
     message += encodeURIComponent(`💵 *Subtotal:* ${formatPrice(subtotal)}\n`);
 
-    // Solo los productos físicos generan envío
+    // El envío corre a cargo del comprador
     if (physicalSubtotal > 0) {
-        if (shipping === 0) {
-            message += encodeURIComponent(`🚚 *Envío:* GRATIS 🎉\n`);
-        } else {
-            const parcelNote = parcels > 1 ? ` (${parcels} encomiendas)` : '';
-            message += encodeURIComponent(`🚚 *Envío BlueExpress${parcelNote}:* ${formatPrice(shipping)}\n`);
-        }
+        message += encodeURIComponent(`🚚 *Envío:* A cargo del comprador\n`);
     }
 
     message += encodeURIComponent(`💰 *TOTAL A PAGAR:* ${formatPrice(grandTotal)}\n\n`);
@@ -421,48 +393,9 @@ function formatPrice(price) {
     return '$' + Math.round(price).toLocaleString('es-CL');
 }
 
-// ✅ CALCULAR COSTO DE ENVÍO
-// Cada encomienda cubre hasta $49.990. Si el total supera ese monto,
-// se genera una nueva encomienda con la misma escala de precios.
-//   > $39.989 por encomienda → envío gratis
-//   > $19.989 por encomienda → $2.000
-//   cualquier otro monto     → $4.000
-function calculateShipping(subtotal) {
-    if (subtotal === 0) return 0;
-
-    const PARCEL_LIMIT = 49990;
-    let remaining = subtotal;
-    let totalShipping = 0;
-
-    while (remaining > 0) {
-        const parcelValue = Math.min(remaining, PARCEL_LIMIT);
-        remaining -= parcelValue;
-
-        if (parcelValue > 39989) {
-            totalShipping += 0;       // Envío gratis
-        } else if (parcelValue > 19989) {
-            totalShipping += 2000;    // Tarifa reducida
-        } else {
-            totalShipping += 4000;    // Tarifa estándar
-        }
-    }
-
-    return totalShipping;
-}
-
 // Los productos digitales (plantillas) no pagan envío
 function isDigitalItem(item) {
     return item.isDigital === true || item.isTemplateOnly === true || item.type === '3';
-}
-
-function getShippingLabel(subtotal) {
-    if (subtotal === 0) return '';
-    const PARCEL_LIMIT = 49990;
-    const parcels = Math.ceil(subtotal / PARCEL_LIMIT);
-    const shipping = calculateShipping(subtotal);
-    const parcelNote = parcels > 1 ? ` (${parcels} encomiendas)` : '';
-    if (shipping === 0) return `Envío gratis${parcelNote}`;
-    return `Envío BlueExpress${parcelNote}: ${formatPrice(shipping)}`;
 }
 
 // ─── ALT TEXT CENTRALIZADO ───────────────────────────────────────────────────

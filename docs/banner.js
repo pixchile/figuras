@@ -56,7 +56,7 @@ const SLIDES = [
   //   align:    "right",
   //   eyebrow:  "Envíos",
   //   title:    "A todo Chile",
-  //   subtitle: "BlueExpress, gratis sobre $40.000.",
+  //   subtitle: "BlueExpress, envío a cargo del comprador.",
   //   cta:      { label: "Ver catálogo", href: "#catalogo" },
   // },
 ];
