@@ -22,7 +22,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "isPack": true,
     "isDigital": false,
@@ -82,7 +81,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "isPack": true,
     "isDigital": false,
@@ -155,7 +153,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "isPack": true,
     "isDigital": false,
@@ -228,7 +225,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "isPack": true,
     "isDigital": false,
@@ -301,7 +297,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "isPack": true,
     "isDigital": false,
@@ -374,7 +369,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "isPack": true,
     "isDigital": false,
@@ -447,7 +441,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "isPack": true,
     "isDigital": false,
@@ -520,7 +513,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "isPack": true,
     "isDigital": false,
@@ -593,7 +585,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "isPack": true,
     "isDigital": false,
@@ -666,7 +657,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "isPack": true,
     "isDigital": false,
@@ -739,7 +729,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "isPack": true,
     "isDigital": false,
@@ -812,7 +801,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "isPack": true,
     "isDigital": false,
@@ -885,7 +873,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "isPack": true,
     "isDigital": false,
@@ -945,7 +932,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "isPack": true,
     "isDigital": false,
@@ -1005,7 +991,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "isPack": true,
     "isDigital": false,
@@ -1156,7 +1141,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "isPack": true,
     "isDigital": false,
@@ -1259,7 +1243,6 @@
       "Colores/2-Pack Colores/SURTIDO.webp"
     ],
     "totalVariants": 41,
-    "glbFile": null,
     "extraDescription": null,
     "slug": "pack-colores"
   },
@@ -1289,7 +1272,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "bardock"
@@ -1319,7 +1301,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "black-goku-rose"
@@ -1351,7 +1332,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "broly"
@@ -1381,7 +1361,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "gogeta-blue"
@@ -1411,7 +1390,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "gohan-futuro"
@@ -1441,7 +1419,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "gohan-ssj2"
@@ -1471,7 +1448,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "goku-16cm"
@@ -1501,7 +1477,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "goku-nino"
@@ -1531,7 +1506,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "majin-vegeta"
@@ -1561,7 +1535,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "perfect-cell"
@@ -1591,7 +1564,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "shenron"
@@ -1621,7 +1593,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "vegeto-blue-15cm"
@@ -1653,7 +1624,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "jardin-sakura"
@@ -1685,7 +1655,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "thresh-forajido"
@@ -1715,7 +1684,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "kaisa"
@@ -1747,7 +1715,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "lee-sin"
@@ -1777,7 +1744,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "malphite-whatsapp-16cm"
@@ -1807,7 +1773,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "sion"
@@ -1837,7 +1802,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "velkoz"
@@ -1869,7 +1833,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "afro-luffy-21cm"
@@ -1899,7 +1862,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "barbilla-roja-16cm"
@@ -1929,7 +1891,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "charlie-9cm"
@@ -1959,7 +1920,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "chavo-del-8"
@@ -1989,7 +1949,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "chimuelo"
@@ -2019,7 +1978,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "duffman"
@@ -2049,7 +2007,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "ezzio-auditore"
@@ -2079,7 +2036,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "frieren-12cm"
@@ -2109,7 +2065,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "furia-luminosa"
@@ -2139,7 +2094,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "juan-carlos-bodoque"
@@ -2170,7 +2124,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "senko"
@@ -2200,7 +2153,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "spiderman"
@@ -2230,7 +2182,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "absol-9cm"
@@ -2260,7 +2211,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "ampharos-12cm"
@@ -2290,7 +2240,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "arceus-9cm"
@@ -2320,7 +2269,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "blastoise-12cm"
@@ -2350,7 +2298,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "browt-11cm"
@@ -2380,7 +2327,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "buizel-9cm"
@@ -2410,7 +2356,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "bulbasaur-6cm"
@@ -2440,7 +2385,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "carterpie-9cm"
@@ -2470,7 +2414,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "charizard-10cm"
@@ -2500,7 +2443,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "charmander-7cm"
@@ -2530,7 +2472,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "chespin-10cm"
@@ -2560,7 +2501,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "chikorita-7cm"
@@ -2590,7 +2530,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "chimchar-9cm"
@@ -2620,7 +2559,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "cyndaquil-7cm"
@@ -2650,7 +2588,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "eevee-8cm"
@@ -2680,7 +2617,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "espeon-10cm"
@@ -2710,7 +2646,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "fennekin-6cm"
@@ -2740,7 +2675,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "flareon-7cm"
@@ -2770,7 +2704,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "flygon-9cm"
@@ -2800,7 +2733,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "froakie-8cm"
@@ -2830,7 +2762,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "fuecoco-9cm"
@@ -2860,7 +2791,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "gecqua-9cm"
@@ -2890,7 +2820,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "gengar-9cm"
@@ -2920,7 +2849,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "glaceon-9cm"
@@ -2950,7 +2878,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "grookey-9cm"
@@ -2980,7 +2907,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "growlithe-8cm"
@@ -3010,7 +2936,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "gyarado-22cm-largo"
@@ -3040,7 +2965,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "jigglypuff-8cm"
@@ -3070,7 +2994,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "jolteon-6cm"
@@ -3100,7 +3023,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "larvitar-9cm"
@@ -3130,7 +3052,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "leafeon-9cm"
@@ -3160,7 +3081,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "litten-8cm"
@@ -3190,7 +3110,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "lopunny-11cm"
@@ -3220,7 +3139,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "meowscarada-15cm"
@@ -3250,7 +3168,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "mewtwo-9cm"
@@ -3280,7 +3197,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "mudkip-10cm"
@@ -3310,7 +3226,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "nidoking-7cm"
@@ -3340,7 +3255,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "nidoqueen-7cm"
@@ -3370,7 +3284,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "oshowatt-9cm"
@@ -3400,7 +3313,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "pichu-7cm"
@@ -3430,7 +3342,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "pikachu-9cm"
@@ -3460,7 +3371,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "piplup-8cm"
@@ -3490,7 +3400,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "poliwag-6cm"
@@ -3520,7 +3429,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "pombon-11cm"
@@ -3550,7 +3458,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "popplio-7cm"
@@ -3580,7 +3487,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "quaxly-9cm"
@@ -3610,7 +3516,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "rayquaza-10cm"
@@ -3640,7 +3545,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "rowlet-8cm"
@@ -3670,7 +3574,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "scorbunny-11cm"
@@ -3700,7 +3603,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "scyther-8cm"
@@ -3730,7 +3632,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "slowpoke-6cm"
@@ -3760,7 +3661,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "snivy-9cm"
@@ -3790,7 +3690,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "sobble-10cm"
@@ -3820,7 +3719,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "sprigatito-9cm"
@@ -3850,7 +3748,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "squirtle-8cm"
@@ -3880,7 +3777,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "sylveon-9cm"
@@ -3910,7 +3806,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "tepig-9cm"
@@ -3940,7 +3835,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "torchic-9cm"
@@ -3970,7 +3864,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "totodile-8cm"
@@ -4000,7 +3893,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "treecko-8cm"
@@ -4030,7 +3922,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "turtwig-8cm"
@@ -4060,7 +3951,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "umbreon-8cm"
@@ -4090,7 +3980,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "vaporeon-8cm"
@@ -4120,7 +4009,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "venasaur-11cm"
@@ -4150,7 +4038,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "zorua-9cm"
@@ -4181,7 +4068,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "aura-10cm"
@@ -4212,7 +4098,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "bruno-10cm"
@@ -4243,7 +4128,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "dawn-10cm"
@@ -4275,7 +4159,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "hilbert-10cm"
@@ -4306,7 +4189,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "hilda-10cm"
@@ -4337,7 +4219,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "lucas-10cm"
@@ -4367,7 +4248,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "kasane-teto"
@@ -4397,7 +4277,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "miku"
@@ -4427,7 +4306,6 @@
     "isVariable": false,
     "variableName": null,
     "customPrice": null,
-    "glbFile": null,
     "extraDescription": null,
     "allVariants": [],
     "slug": "teto-pera"
