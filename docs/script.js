@@ -357,19 +357,18 @@ function checkout() {
 async function loadProducts() {
     const grid = document.getElementById('productsGrid');
     // ✅ MODO ESTÁTICO: usar products.json si window.STATIC_MODE está activo
-    const endpoint = window.STATIC_MODE ? './base.json' : '/api/products';
+    const endpoint = window.STATIC_MODE ? './products.json' : '/api/products';
     try {
-        const kits = catalogoPix.load().catch(() => null);
+        const kits = Promise.all([catalogoPix.load(), fetch('./etiquetas.json').then(r => r.json())]).catch(() => null);
         const response = await fetch(endpoint);
         if (!response.ok) throw new Error('Error al cargar productos');
         allProducts = await response.json();
-        try {
-            allProducts = catalogoPix.merge(allProducts, await kits, config, roundTo90);
-        } catch (error) {
-            console.warn("Se usa el catálogo local", error);
-            if (window.STATIC_MODE) {
-                const backup = await fetch('./products.json');
-                if (backup.ok) allProducts = await backup.json();
+        const latest = await kits;
+        if (latest) {
+            try {
+                allProducts = catalogoPix.merge(allProducts, latest[0], config, roundTo90, latest[1]);
+            } catch (error) {
+                console.warn("Se usa el catálogo local", error);
             }
         }
         populateCategories();
@@ -551,8 +550,8 @@ function renderProducts(productsToRender) {
 
 function populateCategories() {
     const categoryFilter = document.getElementById('categoryFilter');
-    const categories = [...new Set(allProducts.map(p => p.category))];
-    categoryFilter.innerHTML = '<option value="all">Todas las categorías</option>';
+    const categories = [...new Set(allProducts.flatMap(p => p.tags || [p.category]))].sort((a,b) => a.localeCompare(b, 'es'));
+    categoryFilter.innerHTML = '<option value="all">Todas las etiquetas</option>';
     categories.forEach(category => {
         const option = document.createElement('option');
         option.value = category;
@@ -562,15 +561,15 @@ function populateCategories() {
 }
 
 function filterProducts() {
-    const searchTerm = document.getElementById('searchInput').value.toLowerCase();
+    const searchTerm = catalogoPix.normalize(document.getElementById('searchInput').value);
     const selectedCategory = document.getElementById('categoryFilter').value;
     const filteredProducts = allProducts.filter(product => {
         const packNames = Array.isArray(product.packItems)
             ? product.packItems.map(item => item.name).join(' ')
             : '';
         const haystack = `${product.name} ${product.description || ''} ${packNames}`.toLowerCase();
-        const matchesSearch = haystack.includes(searchTerm);
-        const matchesCategory = selectedCategory === 'all' || product.category === selectedCategory;
+        const matchesSearch = catalogoPix.normalize(haystack+' '+(product.tags || []).join(' ')).includes(searchTerm);
+        const matchesCategory = selectedCategory === 'all' || (product.tags || [product.category]).includes(selectedCategory);
         return matchesSearch && matchesCategory;
     });
     renderProducts(filteredProducts);
@@ -765,7 +764,7 @@ function showProductDetails(productId) {
                 <h2 class="modal-title">${product.name}</h2>
             </div>
             ${variableBadge}
-            <span class="modal-category">${product.category}</span>
+            <span class="modal-category">${(product.tags || [product.category]).join(' · ')}</span>
             <p class="modal-description">${product.description}</p>
             ${packContentsHtml}
             ${specsHtml}

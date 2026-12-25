@@ -1,0 +1,554 @@
+{
+  "0669c555f99fe5fac0c6": {
+    "name": "Absol 9cm",
+    "ref": "Pokémon/1-Absol 9cm(598)",
+    "id": "ph480lj",
+    "slug": "absol-9cm"
+  },
+  "d3ba05bf48f0b2abb30e": {
+    "name": "Ampharos 12cm",
+    "ref": "Pokémon/1-Ampharos 12cm(556)",
+    "id": "p8vb1vp",
+    "slug": "ampharos-12cm"
+  },
+  "dd8ea960e4dfd3d353a4": {
+    "name": "Arceus 9cm",
+    "ref": "Pokémon/1-Arceus 9cm(578)",
+    "id": "pmcr3v9",
+    "slug": "arceus-9cm"
+  },
+  "43d611fb8c12465a43ca": {
+    "name": "Barbilla Roja 16cm",
+    "ref": "Otros/1-Barbilla Roja 16cm(863)",
+    "id": "p2y1m8w",
+    "slug": "barbilla-roja-16cm"
+  },
+  "d875e6ac644742982929": {
+    "name": "Blastoise 12cm",
+    "ref": "Pokémon/1-Blastoise 12cm(1444)",
+    "id": "pt4omxt",
+    "slug": "blastoise-12cm"
+  },
+  "db4be81ef6fc2827c546": {
+    "name": "Browt 11cm",
+    "ref": "Pokémon/1-Browt 11cm(654)",
+    "id": "pubhgvi",
+    "slug": "browt-11cm"
+  },
+  "cc0f7f115272cc0a9299": {
+    "name": "Buizel 9cm",
+    "ref": "Pokémon/1-Buizel 9cm(510)",
+    "id": "p5rgbf1",
+    "slug": "buizel-9cm"
+  },
+  "130c505f4b5107e46e68": {
+    "name": "Bulbasaur 6cm",
+    "ref": "Pokémon/1-Bulbasaur 6cm(500)",
+    "id": "py9nket",
+    "slug": "bulbasaur-6cm"
+  },
+  "8826913e9f2ef0dac146": {
+    "name": "Carterpie 9cm",
+    "ref": "Pokémon/1-Carterpie 9cm(530)",
+    "id": "puurjcp",
+    "slug": "carterpie-9cm"
+  },
+  "0a67241766030aa80036": {
+    "name": "Perfect Cell",
+    "ref": "Dragon Ball/1-Perfect Cell(490)",
+    "id": "pkaqzqq",
+    "slug": "perfect-cell"
+  },
+  "5a72d38737ead157d6b7": {
+    "name": "Charizard 10cm",
+    "ref": "Pokémon/1-Charizard 10cm(1297)",
+    "id": "pfvkb7p",
+    "slug": "charizard-10cm"
+  },
+  "9909fcc2e7c1e9f34112": {
+    "name": "Charlie 9cm",
+    "ref": "Otros/1-Charlie 9cm(506)",
+    "id": "pi1msfv",
+    "slug": "charlie-9cm"
+  },
+  "70879e4dd139dbdb2ef3": {
+    "name": "Charmander 7cm",
+    "ref": "Pokémon/1-Charmander 7cm(435)",
+    "id": "pcl37fz",
+    "slug": "charmander-7cm"
+  },
+  "696c4c2a62cd82109d3c": {
+    "name": "Chavo del 8",
+    "ref": "Otros/1-Chavo del 8(469)",
+    "id": "p8ecy4c",
+    "slug": "chavo-del-8"
+  },
+  "351f725b6a9120895784": {
+    "name": "Chespin 10cm",
+    "ref": "Pokémon/1-Chespin 10cm(572)",
+    "id": "pbluxdu",
+    "slug": "chespin-10cm"
+  },
+  "ef365170da2710fbc97f": {
+    "name": "Chikorita 7cm",
+    "ref": "Pokémon/1-Chikorita 7cm(516)",
+    "id": "p4shuuy",
+    "slug": "chikorita-7cm"
+  },
+  "7d15ddccfad05aa7e8a2": {
+    "name": "Chimchar 9cm",
+    "ref": "Pokémon/1-Chimchar 9cm(432)",
+    "id": "pl6fvxc",
+    "slug": "chimchar-9cm"
+  },
+  "d62c291de0bc92cb4ec4": {
+    "name": "Chimuelo",
+    "ref": "Otros/1-Chimuelo(762)",
+    "id": "pocqwag",
+    "slug": "chimuelo"
+  },
+  "3525f74b4a5c602949fb": {
+    "name": "Cyndaquil 7cm",
+    "ref": "Pokémon/1-Cyndaquil 7cm(524)",
+    "id": "ptdk9h5",
+    "slug": "cyndaquil-7cm"
+  },
+  "dcca20e0762925feaec7": {
+    "name": "Duffman",
+    "ref": "Otros/1-Duffman(760)",
+    "id": "pmcxpin",
+    "slug": "duffman"
+  },
+  "f5d3aa819e4f0ad2f367": {
+    "name": "Eevee 8cm",
+    "ref": "Pokémon/1-Eevee 8cm(533)",
+    "id": "phhrd4w",
+    "slug": "eevee-8cm"
+  },
+  "923df43417188a007f62": {
+    "name": "Espeon 10cm",
+    "ref": "Pokémon/1-Espeon 10cm(515)",
+    "id": "pv08gpf",
+    "slug": "espeon-10cm"
+  },
+  "92958b4b8d79f773fbee": {
+    "name": "Ezzio Auditore",
+    "ref": "Otros/1-Ezzio Auditore(980)",
+    "id": "p1nbrbq",
+    "slug": "ezzio-auditore"
+  },
+  "ef5dc41e4d266d200a29": {
+    "name": "Fennekin 6cm",
+    "ref": "Pokémon/1-Fennekin 6cm(614)",
+    "id": "pdj4fri",
+    "slug": "fennekin-6cm"
+  },
+  "8ab26a6f45f6083e85fd": {
+    "name": "Flareon 7cm",
+    "ref": "Pokémon/1-Flareon 7cm(534)",
+    "id": "puejdjr",
+    "slug": "flareon-7cm"
+  },
+  "e125d9c8d0fec12e2f2d": {
+    "name": "Flygon 9cm",
+    "ref": "Pokémon/1-Flygon 9cm(486)",
+    "id": "pvgg5jh",
+    "slug": "flygon-9cm"
+  },
+  "0ba048d37c1820bc219f": {
+    "name": "Froakie 8cm",
+    "ref": "Pokémon/1-Froakie 8cm(694)",
+    "id": "plc61qn",
+    "slug": "froakie-8cm"
+  },
+  "9215c6be8921d3b4f363": {
+    "name": "Fuecoco 9cm",
+    "ref": "Pokémon/1-Fuecoco 9cm(572)",
+    "id": "pqetpv0",
+    "slug": "fuecoco-9cm"
+  },
+  "1301e05eb8b77125ed85": {
+    "name": "Furia Luminosa",
+    "ref": "Otros/1-Furia Luminosa(762)",
+    "id": "plq2839",
+    "slug": "furia-luminosa"
+  },
+  "5670085b5c43961e5c96": {
+    "name": "Gecqua 9cm",
+    "ref": "Pokémon/1-Gecqua 9cm(757)",
+    "id": "pz3ro8v",
+    "slug": "gecqua-9cm"
+  },
+  "948d0191be97cc092092": {
+    "name": "Glaceon 9cm",
+    "ref": "Pokémon/1-Glaceon 9cm(531)",
+    "id": "pkjwnyy",
+    "slug": "glaceon-9cm"
+  },
+  "96301908020881015464": {
+    "name": "Gogeta Blue",
+    "ref": "Dragon Ball/1-Gogeta Blue(616)",
+    "id": "pxjbt5e",
+    "slug": "gogeta-blue"
+  },
+  "3d6eced13a580fb4246e": {
+    "name": "Gohan Futuro",
+    "ref": "Dragon Ball/1-Gohan Futuro(593)",
+    "id": "pe65uyr",
+    "slug": "gohan-futuro"
+  },
+  "c9d9dce91de392480611": {
+    "name": "Gohan SSJ2",
+    "ref": "Dragon Ball/1-Gohan SSJ2(233)",
+    "id": "pgf06qt",
+    "slug": "gohan-ssj2"
+  },
+  "5de8373b6d84df2cb21b": {
+    "name": "Goku Niño",
+    "ref": "Dragon Ball/1-Goku Niño(616)",
+    "id": "p1cye7i",
+    "slug": "goku-nino"
+  },
+  "5920d18c15bece2f54a2": {
+    "name": "Black Goku Rosé",
+    "ref": "Dragon Ball/1-Black Goku Rosé(509)",
+    "id": "p20b7zi",
+    "slug": "black-goku-rose"
+  },
+  "99fdb20e8607a5cf141c": {
+    "name": "Grookey 9cm",
+    "ref": "Pokémon/1-Grookey 9cm(599)",
+    "id": "pf0ngtb",
+    "slug": "grookey-9cm"
+  },
+  "f47928d41c6613ea21b2": {
+    "name": "Growlithe 8cm",
+    "ref": "Pokémon/1-Growlithe 8cm(520)",
+    "id": "pdwa0yf",
+    "slug": "growlithe-8cm"
+  },
+  "cda09ea1358425bb631b": {
+    "name": "Gyarado 22cm largo",
+    "ref": "Pokémon/1-Gyarado 22cm largo(1074)",
+    "id": "phpmtc7",
+    "slug": "gyarado-22cm-largo"
+  },
+  "c3d04a271c4693bc0f36": {
+    "name": "Jolteon 6cm",
+    "ref": "Pokémon/1-Jolteon 6cm(531)",
+    "id": "pm6kghv",
+    "slug": "jolteon-6cm"
+  },
+  "a2f4aee61a3bc6d4c8c6": {
+    "name": "Juan Carlos Bodoque",
+    "ref": "Otros/1-Juan Carlos Bodoque(732)",
+    "id": "plk3dmg",
+    "slug": "juan-carlos-bodoque"
+  },
+  "349bd8ab02d599343b2e": {
+    "name": "Kaisa",
+    "ref": "League of Legends/1-Kaisa(390)",
+    "id": "pbrdrs3",
+    "slug": "kaisa"
+  },
+  "5943e38ff44ef16695ff": {
+    "name": "Kasane Teto",
+    "ref": "Vocaloid/1-Kasane Teto(796)",
+    "id": "pt3nn6q",
+    "slug": "kasane-teto"
+  },
+  "47f0d4f8c8c3f22102fa": {
+    "name": "Larvitar 9cm",
+    "ref": "Pokémon/1-Larvitar 9cm(424)",
+    "id": "p166fc7",
+    "slug": "larvitar-9cm"
+  },
+  "b6fa31298731308bf54c": {
+    "name": "Leafeon 9cm",
+    "ref": "Pokémon/1-Leafeon 9cm(463)",
+    "id": "p2ch95f",
+    "slug": "leafeon-9cm"
+  },
+  "d59f04bf4e9b98da37b4": {
+    "name": "Litten 8cm",
+    "ref": "Pokémon/1-Litten 8cm(540)",
+    "id": "ptah4cc",
+    "slug": "litten-8cm"
+  },
+  "654d2689519ddd61e413": {
+    "name": "Lopunny 11cm",
+    "ref": "Pokémon/1-Lopunny 11cm(525)",
+    "id": "pvibef0",
+    "slug": "lopunny-11cm"
+  },
+  "b5599d4c6ea083da0d8a": {
+    "name": "Majin Vegeta",
+    "ref": "Dragon Ball/1-Majin Vegeta(516)",
+    "id": "palpftz",
+    "slug": "majin-vegeta"
+  },
+  "a2d2bae718d21699a25c": {
+    "name": "Malphite Whatsapp 16cm",
+    "ref": "League of Legends/1-Malphite Whatsapp 16cm(1355)",
+    "id": "pok675v",
+    "slug": "malphite-whatsapp-16cm"
+  },
+  "1f30b7e9bc9ba9e7a685": {
+    "name": "Meowscarada 15cm",
+    "ref": "Pokémon/1-Meowscarada 15cm(678)",
+    "id": "pqljusz",
+    "slug": "meowscarada-15cm"
+  },
+  "40552a3d1c3bc89820d1": {
+    "name": "Mewtwo 9cm",
+    "ref": "Pokémon/1-Mewtwo 9cm(620)",
+    "id": "pa262vj",
+    "slug": "mewtwo-9cm"
+  },
+  "10ebd3b7bc52257ed21d": {
+    "name": "Miku",
+    "ref": "Vocaloid/1-Miku(1302)",
+    "id": "pe6376h",
+    "slug": "miku"
+  },
+  "76217907052ccc6f4f05": {
+    "name": "Mudkip 10cm",
+    "ref": "Pokémon/1-Mudkip 10cm(575)",
+    "id": "plbcdvr",
+    "slug": "mudkip-10cm"
+  },
+  "c0b194119971274f6150": {
+    "name": "Nidoking 7cm",
+    "ref": "Pokémon/1-Nidoking 7cm(521)",
+    "id": "prs7zs3",
+    "slug": "nidoking-7cm"
+  },
+  "92d28fe64eec9b16c025": {
+    "name": "Nidoqueen 7cm",
+    "ref": "Pokémon/1-Nidoqueen 7cm(520)",
+    "id": "pdatiaz",
+    "slug": "nidoqueen-7cm"
+  },
+  "2dbbbade5bff2b4bb9ae": {
+    "name": "Oshowatt 9cm",
+    "ref": "Pokémon/1-Oshowatt 9cm(696)",
+    "id": "pup37li",
+    "slug": "oshowatt-9cm"
+  },
+  "1dea2c48d608cecf55c1": {
+    "name": "Pichu 7cm",
+    "ref": "Pokémon/1-Pichu 7cm(321)",
+    "id": "pfqomjn",
+    "slug": "pichu-7cm"
+  },
+  "e0f491389d69d5dea693": {
+    "name": "Piplup 8cm",
+    "ref": "Pokémon/1-Piplup 8cm(544)",
+    "id": "p4igbny",
+    "slug": "piplup-8cm"
+  },
+  "cec1d55369ba608121e5": {
+    "name": "Poliwag 6cm",
+    "ref": "Pokémon/1-Poliwag 6cm(460)",
+    "id": "p4wwbpa",
+    "slug": "poliwag-6cm"
+  },
+  "24cc3f6878b84fd79c08": {
+    "name": "Pombon 11cm",
+    "ref": "Pokémon/1-Pombon 11cm(714)",
+    "id": "pd330tg",
+    "slug": "pombon-11cm"
+  },
+  "603ad2bb4fdcf90bdddf": {
+    "name": "Popplio 7cm",
+    "ref": "Pokémon/1-Popplio 7cm(608)",
+    "id": "py93nln",
+    "slug": "popplio-7cm"
+  },
+  "7d4e46984f3ccafe804c": {
+    "name": "Quaxly 9cm",
+    "ref": "Pokémon/1-Quaxly 9cm(648)",
+    "id": "pafh67k",
+    "slug": "quaxly-9cm"
+  },
+  "059dbe6be618073b5dd9": {
+    "name": "Rayquaza 10cm",
+    "ref": "Pokémon/1-Rayquaza 10cm(653)",
+    "id": "poek8wa",
+    "slug": "rayquaza-10cm"
+  },
+  "c0a25c000070657228e3": {
+    "name": "Rowlet 8cm",
+    "ref": "Pokémon/1-Rowlet 8cm(809)",
+    "id": "p6jwsmp",
+    "slug": "rowlet-8cm"
+  },
+  "6ea207a1c22e7ac1f963": {
+    "name": "Scorbunny 11cm",
+    "ref": "Pokémon/1-Scorbunny 11cm(503)",
+    "id": "p97evra",
+    "slug": "scorbunny-11cm"
+  },
+  "8191e7fbd0acb5bba95f": {
+    "name": "Scyther 8cm",
+    "ref": "Pokémon/1-Scyther 8cm(532)",
+    "id": "pslww99",
+    "slug": "scyther-8cm"
+  },
+  "d0c8e31240e2308e11e5": {
+    "name": "Shenron",
+    "ref": "Dragon Ball/1-Shenron(657)",
+    "id": "phsg0xn",
+    "slug": "shenron"
+  },
+  "5e461527abbcf3266cb5": {
+    "name": "Sion",
+    "ref": "League of Legends/1-Sion(765)",
+    "id": "psjlouh",
+    "slug": "sion"
+  },
+  "e021fe48166260f64d62": {
+    "name": "Slowpoke 6cm",
+    "ref": "Pokémon/1-Slowpoke 6cm(422)",
+    "id": "ply6yqv",
+    "slug": "slowpoke-6cm"
+  },
+  "cbea024cc8c2ff2e0ff3": {
+    "name": "Snivy 9cm",
+    "ref": "Pokémon/1-Snivy 9cm(574)",
+    "id": "pxzc21z",
+    "slug": "snivy-9cm"
+  },
+  "d4ab5227008c34ce380b": {
+    "name": "Sobble 10cm",
+    "ref": "Pokémon/1-Sobble 10cm(535)",
+    "id": "p1o26te",
+    "slug": "sobble-10cm"
+  },
+  "c2ae829a4373adfa1ad2": {
+    "name": "Spiderman",
+    "ref": "Otros/1-Spiderman(487)",
+    "id": "p3ykst9",
+    "slug": "spiderman"
+  },
+  "083cf515d6d2e0289bc7": {
+    "name": "Sprigatito 9cm",
+    "ref": "Pokémon/1-Sprigatito 9cm(648)",
+    "id": "pvppidi",
+    "slug": "sprigatito-9cm"
+  },
+  "ae2c3c2520a888d6d1c7": {
+    "name": "Squirtle 8cm",
+    "ref": "Pokémon/1-Squirtle 8cm(572)",
+    "id": "p8ug8h6",
+    "slug": "squirtle-8cm"
+  },
+  "183280f4f063eb8734ec": {
+    "name": "Sylveon 9cm",
+    "ref": "Pokémon/1-Sylveon 9cm(459)",
+    "id": "pbug7z6",
+    "slug": "sylveon-9cm"
+  },
+  "48cb36fa94232cf9c32c": {
+    "name": "Tepig 9cm",
+    "ref": "Pokémon/1-Tepig 9cm(637)",
+    "id": "pvuu503",
+    "slug": "tepig-9cm"
+  },
+  "22c4a5f62630588259ee": {
+    "name": "Teto Pera",
+    "ref": "Vocaloid/1-Teto Pera(872)",
+    "id": "pnjv0ik",
+    "slug": "teto-pera"
+  },
+  "009389ec9d6737af3d0c": {
+    "name": "Torchic 9cm",
+    "ref": "Pokémon/1-Torchic 9cm(443)",
+    "id": "p749bfj",
+    "slug": "torchic-9cm"
+  },
+  "92cd1a3a6bb15d4d436a": {
+    "name": "Totodile 8cm",
+    "ref": "Pokémon/1-Totodile 8cm(576)",
+    "id": "p84yqd",
+    "slug": "totodile-8cm"
+  },
+  "db84c21b8d668958bcd5": {
+    "name": "Treecko 8cm",
+    "ref": "Pokémon/1-Treecko 8cm(406)",
+    "id": "psqekh4",
+    "slug": "treecko-8cm"
+  },
+  "2c6f5398965e3f409f52": {
+    "name": "Turtwig 8cm",
+    "ref": "Pokémon/1-Turtwig 8cm(472)",
+    "id": "pkuhuie",
+    "slug": "turtwig-8cm"
+  },
+  "9da7bac04df66d7ba109": {
+    "name": "Umbreon 8cm",
+    "ref": "Pokémon/1-Umbreon 8cm(555)",
+    "id": "puehnh6",
+    "slug": "umbreon-8cm"
+  },
+  "970a7efe446069bae589": {
+    "name": "Vaporeon 8cm",
+    "ref": "Pokémon/1-Vaporeon 8cm(502)",
+    "id": "pa761pc",
+    "slug": "vaporeon-8cm"
+  },
+  "bdfb67553fde13a332b2": {
+    "name": "Vegeto Blue 15cm",
+    "ref": "Dragon Ball/1-Vegeto Blue 15cm(619)",
+    "id": "pgnpego",
+    "slug": "vegeto-blue-15cm"
+  },
+  "2ebcbd9c03c1e5559f76": {
+    "name": "Velkoz",
+    "ref": "League of Legends/1-Velkoz(891)",
+    "id": "pjle40b",
+    "slug": "velkoz"
+  },
+  "810a0a69f28afac5f2fc": {
+    "name": "Venasaur 11cm",
+    "ref": "Pokémon/1-Venasaur 11cm(1932)",
+    "id": "p74dvzv",
+    "slug": "venasaur-11cm"
+  },
+  "7af7db8320137b43b2b3": {
+    "name": "Zorua 9cm",
+    "ref": "Pokémon/1-Zorua 9cm(513)",
+    "id": "pqi2eyy",
+    "slug": "zorua-9cm"
+  },
+  "58ee5a87a22001e88646": {
+    "name": "Frieren 12cm",
+    "ref": "Otros/1-Frieren 12cm(874)",
+    "id": "pw11ryu",
+    "slug": "frieren-12cm"
+  },
+  "ff0cc3f2154450dc4b92": {
+    "name": "Gengar 9cm",
+    "ref": "Pokémon/1-Gengar 9cm(541)",
+    "id": "p33ncig",
+    "slug": "gengar-9cm"
+  },
+  "abdcb9171368ccc9800b": {
+    "name": "Goku 16cm",
+    "ref": "Dragon Ball/1-Goku 16cm(503)",
+    "id": "pc96psr",
+    "slug": "goku-16cm"
+  },
+  "596963fc7b54e7709aff": {
+    "name": "Jigglypuff 8cm",
+    "ref": "Pokémon/1-Jigglypuff 8cm(640)",
+    "id": "paganw0",
+    "slug": "jigglypuff-8cm"
+  },
+  "4bdb7d4df788c2a46275": {
+    "name": "Pikachu 9cm",
+    "ref": "Pokémon/1-Pikachu 9cm(480)",
+    "id": "pn4p16r",
+    "slug": "pikachu-9cm"
+  }
+}

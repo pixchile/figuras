@@ -432,9 +432,14 @@ function resolvePacks(products, packsDoc) {
  * Escanea la raíz y devuelve el listado de productos.
  * Las rutas de imágenes/modelos se devuelven con "/" inicial.
  */
-function scanProducts(rootPath, config, ignoreItems) {
+function scanProducts(rootPath, config, ignoreItems, kits) {
     const scanner = createScanner(config || { tipos: {} });
-    return scanner.scanRootDirectory(rootPath, ignoreItems || DEFAULT_IGNORE_ITEMS);
+    const manual = scanner.scanRootDirectory(rootPath, ignoreItems || DEFAULT_IGNORE_ITEMS)
+        .filter(p => p.type !== '1');
+    const read = file => JSON.parse(fs.readFileSync(path.join(rootPath, file), 'utf8'));
+    const refs = Object.entries(read('referencias.json')).map(([kitId,p]) => ({...p,kitId,type:'1'}));
+    return require('./catalogo').merge([...manual,...refs,...read('manuales.json')], kits || read('docs/kits.json'),
+        config, roundTo90, read('etiquetas.json'));
 }
 
 module.exports = {

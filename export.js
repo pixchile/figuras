@@ -230,6 +230,14 @@ async function main() {
 
     const snapshotPath = path.join(OUT_DIR, 'kits.json');
     let snapshot = fs.existsSync(snapshotPath) ? JSON.parse(fs.readFileSync(snapshotPath, 'utf8')) : null;
+    try {
+        snapshot = await require('./catalogo').load();
+    } catch (error) {
+        if (!snapshot) throw error;
+        console.warn('Se usa la copia local de kits', error.message);
+    }
+    const baseProducts = scanProducts(ROOT, config, IGNORE_ITEMS, snapshot);
+    const packs = resolvePacks(baseProducts, readPacksFile(ROOT));
     // 1. Limpiar y recrear docs/
     if (fs.existsSync(OUT_DIR)) {
         removeDirSync(OUT_DIR);
@@ -239,9 +247,7 @@ async function main() {
 
     // 2. Escanear productos y resolver packs
     console.log('📦 Escaneando productos...');
-    const baseProducts = scanProducts(ROOT, config, IGNORE_ITEMS);
-    const packs = resolvePacks(baseProducts, readPacksFile(ROOT));
-    let products = [...packs, ...baseProducts];
+    const products = [...packs, ...baseProducts];
     console.log(`   ✅ ${baseProducts.length} producto(s) y ${packs.length} pack(s) encontrados.\n`);
 
     // 3. Normalizar rutas de imágenes a relativas (sin / inicial)
@@ -260,19 +266,8 @@ async function main() {
         }
     });
 
-    // Guardar los datos originales para poder aplicar altas y bajas sin duplicados.
-    const originals = products;
-    const catalogo = require("./catalogo");
-    try {
-        const kits = await catalogo.load();
-        products = catalogo.merge(products, kits, config, require("./scanner").roundTo90);
-        snapshot = kits;
-    } catch (error) {
-        console.warn("Sin índice remoto, usando la copia local", error.message);
-        if (snapshot) products = catalogo.merge(products, snapshot, config, require("./scanner").roundTo90);
-    }
-
-    if (snapshot) fs.writeFileSync(snapshotPath, JSON.stringify(snapshot));
+    copyFileSync(path.join(ROOT, 'etiquetas.json'), path.join(OUT_DIR, 'etiquetas.json'));
+    fs.writeFileSync(snapshotPath, JSON.stringify(snapshot));
     // 3b. Escribir products.json y config.json en docs/
     fs.writeFileSync(path.join(OUT_DIR, 'products.json'), JSON.stringify(products, null, 2), 'utf8');
     fs.writeFileSync(path.join(OUT_DIR, 'config.json'),   JSON.stringify(config,   null, 2), 'utf8');
@@ -389,9 +384,7 @@ async function main() {
         );
     }
 
-    const slugs = new Map(products.map(p => [p.id,p.slug]));
-    for (const p of originals) p.slug = slugs.get(p.id);
-    fs.writeFileSync(path.join(OUT_DIR, "base.json"), JSON.stringify(originals));
+    fs.writeFileSync(path.join(OUT_DIR, 'base.json'), JSON.stringify(products));
     // Reescribir products.json con los slugs añadidos
     fs.writeFileSync(path.join(OUT_DIR, 'products.json'), JSON.stringify(products, null, 2), 'utf8');
 

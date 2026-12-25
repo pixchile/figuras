@@ -1,0 +1,358 @@
+{
+  "reglas": [
+    {
+      "etiquetas": [
+        "Pokémon",
+        "Videojuegos",
+        "Anime"
+      ],
+      "nombres": [
+        "Absol",
+        "Ampharos",
+        "Arceus",
+        "Blastoise",
+        "Browt",
+        "Buizel",
+        "Bulbasaur",
+        "Caterpie",
+        "Charizard",
+        "Charmander",
+        "Chespin",
+        "Chikorita",
+        "Chimchar",
+        "Cyndaquil",
+        "Eevee",
+        "Espeon",
+        "Espeon Grande",
+        "Fennekin",
+        "Flareon",
+        "Flygon",
+        "Froakie",
+        "Fuecoco",
+        "Gecqua",
+        "Glaceon",
+        "Grookey",
+        "Growlithe",
+        "Gyarados",
+        "Jolteon",
+        "Larvitar",
+        "Leafeon",
+        "Litten",
+        "Lopunny",
+        "Lugia Mini",
+        "Meowscarada",
+        "Mewtwo",
+        "Mimikyu Grande",
+        "Mudkip",
+        "Nidoking",
+        "Nidoqueen",
+        "Oshawott",
+        "Pichu",
+        "Piplup",
+        "Poliwag",
+        "Pombon",
+        "Ponyta",
+        "Popplio",
+        "Quaxly",
+        "Rayquaza",
+        "Rowlet",
+        "Scorbunny",
+        "Scyther",
+        "Slowpoke",
+        "Snivy",
+        "Sobble",
+        "Spinda",
+        "Sprigatito",
+        "Sprigatito Grande",
+        "Sprigato Grande",
+        "Squirtle",
+        "Sylveon",
+        "Tepig",
+        "Torchic",
+        "Totodile",
+        "Treecko",
+        "Turtwig",
+        "Umbreon",
+        "Vaporeon",
+        "Venasaur",
+        "Zapdos",
+        "Zorua",
+        "aron",
+        "ditto",
+        "gengar",
+        "giratina",
+        "jigglypuff",
+        "lilligant",
+        "magikarp",
+        "pikachu",
+        "stufful"
+      ]
+    },
+    {
+      "etiquetas": [
+        "Dragon Ball",
+        "Anime"
+      ],
+      "prefijos": [
+        "Goku",
+        "Gohan",
+        "Vegeto",
+        "Vegeta",
+        "Gogeta",
+        "Kid Buu",
+        "Majin Vegeta",
+        "Cell Perfecto",
+        "Shenron"
+      ]
+    },
+    {
+      "etiquetas": [
+        "League of Legends",
+        "Videojuegos"
+      ],
+      "prefijos": [
+        "Lee Sin",
+        "Malphite",
+        "Kaisa",
+        "Sion",
+        "Thresh",
+        "Velkoz"
+      ]
+    },
+    {
+      "etiquetas": [
+        "Vocaloid",
+        "Música"
+      ],
+      "prefijos": [
+        "Kasane Teto",
+        "Teto Pera",
+        "Miku Hatsune"
+      ]
+    },
+    {
+      "etiquetas": [
+        "Bonsáis",
+        "Plantas",
+        "Decoración"
+      ],
+      "prefijos": [
+        "Bonsai"
+      ]
+    },
+    {
+      "etiquetas": [
+        "Cactus",
+        "Plantas",
+        "Decoración"
+      ],
+      "prefijos": [
+        "Mini Cactus"
+      ]
+    },
+    {
+      "etiquetas": [
+        "Ajolotes",
+        "Animales"
+      ],
+      "prefijos": [
+        "Ajolote"
+      ]
+    },
+    {
+      "etiquetas": [
+        "Gatos",
+        "Animales"
+      ],
+      "prefijos": [
+        "Gato",
+        "Gata "
+      ]
+    },
+    {
+      "etiquetas": [
+        "Aves",
+        "Animales"
+      ],
+      "prefijos": [
+        "Pajarito",
+        "cream bird"
+      ]
+    },
+    {
+      "etiquetas": [
+        "Pudúes",
+        "Animales"
+      ],
+      "prefijos": [
+        "Pudu"
+      ]
+    },
+    {
+      "etiquetas": [
+        "Calaveras",
+        "Decoración"
+      ],
+      "prefijos": [
+        "Calavera"
+      ]
+    },
+    {
+      "etiquetas": [
+        "Automóviles",
+        "Vehículos"
+      ],
+      "prefijos": [
+        "Lambo"
+      ]
+    },
+    {
+      "etiquetas": [
+        "AK 74",
+        "Armas"
+      ],
+      "prefijos": [
+        "AK 74",
+        "AK74"
+      ]
+    },
+    {
+      "etiquetas": [
+        "Fútbol",
+        "Deportes"
+      ],
+      "prefijos": [
+        "Arturo Vidal",
+        "soccerplayer"
+      ]
+    },
+    {
+      "etiquetas": [
+        "Navidad",
+        "Decoración"
+      ],
+      "prefijos": [
+        "Pino Navideno",
+        "coronapino"
+      ]
+    },
+    {
+      "etiquetas": [
+        "Anime",
+        "One Piece"
+      ],
+      "prefijos": [
+        "Luffy"
+      ]
+    },
+    {
+      "etiquetas": [
+        "Frieren",
+        "Anime"
+      ],
+      "prefijos": [
+        "frieren"
+      ]
+    },
+    {
+      "etiquetas": [
+        "Cine",
+        "Cómo entrenar a tu dragón"
+      ],
+      "prefijos": [
+        "Chimuelo",
+        "Furia Luminosa"
+      ]
+    },
+    {
+      "etiquetas": [
+        "Cine",
+        "Star Wars",
+        "Vehículos"
+      ],
+      "prefijos": [
+        "NABOO"
+      ]
+    },
+    {
+      "etiquetas": [
+        "Cine",
+        "Automóviles",
+        "Vehículos"
+      ],
+      "prefijos": [
+        "Rayo Mcqueen"
+      ]
+    },
+    {
+      "etiquetas": [
+        "Marvel",
+        "Cómics"
+      ],
+      "prefijos": [
+        "Spiderman"
+      ]
+    },
+    {
+      "etiquetas": [
+        "Videojuegos"
+      ],
+      "prefijos": [
+        "Wario",
+        "Ezzio Auditore",
+        "Sans Undertale",
+        "lapicera minecraft"
+      ]
+    },
+    {
+      "etiquetas": [
+        "Televisión"
+      ],
+      "prefijos": [
+        "Chavo del 8",
+        "Juan Carlos Bodoque",
+        "Duffman",
+        "Barbilla Roja"
+      ]
+    },
+    {
+      "etiquetas": [
+        "Cómics"
+      ],
+      "prefijos": [
+        "condorito"
+      ]
+    },
+    {
+      "etiquetas": [
+        "Cine"
+      ],
+      "prefijos": [
+        "Minion"
+      ]
+    }
+  ],
+  "manuales": {
+    "Jardin Asiatico": [
+      "Jardines",
+      "Plantas",
+      "Decoración"
+    ],
+    "Hamburguesa": [
+      "Comida"
+    ],
+    "lapicera minecraft": [
+      "Minecraft",
+      "Videojuegos",
+      "Escritorio"
+    ],
+    "Sans Undertale": [
+      "Undertale",
+      "Videojuegos"
+    ],
+    "Juan Carlos Bodoque": [
+      "31 Minutos",
+      "Televisión"
+    ]
+  }
+}

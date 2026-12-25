@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['catalogo.js', 'export.js', 'scanner.js', 'config.json', 'packs.json']
+    paths: ['etiquetas.json', 'referencias.json', 'catalogo.js', 'export.js', 'scanner.js', 'config.json', 'packs.json']
 permissions:
   contents: write
 jobs:

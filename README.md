@@ -4,9 +4,17 @@
 
 Agrega un archivo .vox por figura en la raíz de modelos/ del repositorio privado de guías. No subas modelos a este repositorio público. El nombre del archivo determina el título y el número de piezas determina el precio. Se excluyen los planos 2D.
 
-La tienda abierta lee el índice público de pix-guias/catalogo/ al cargar. Muestra dos WebP por kit, sin visor ni QR. Los kits nuevos aparecen en General. Si hay una coincidencia con una ficha manual se reutilizan su nombre, categoría, referencia y enlace. Las equivalencias de nombres están en catalogo.js. Al retirar un VOX, la ficha manual correspondiente vuelve a mostrarse si existe.
+La tienda abierta lee el índice público de pix-guias/catalogo/ al cargar. Muestra dos WebP por kit, sin visor ni QR. Al retirar un VOX, el kit y los packs que lo necesitan desaparecen del listado en vivo. El archivo referencias.json conserva los enlaces y nombres anteriores de los kits migrados.
 
-Las fichas SEO y la copia de respaldo se actualizan con node export.js o la acción Actualizar páginas de productos. Los cambios en el índice se ven en la tienda sin ejecutar ese paso. Las carpetas manuales siguen disponibles para colores, packs y productos anteriores.
+Las 13 fichas sin modelo se guardan en manuales.json y muestran un marcador sin foto. Los kits automáticos solo utilizan las vistas generadas.
+
+## Etiquetas
+
+Edita etiquetas.json en este repositorio. Usa el nombre del modelo sin extensión. Las excepciones de manuales tienen prioridad. Luego se aplica la primera regla que coincide por nombre completo o prefijo, ignorando mayúsculas y tildes. La primera etiqueta aparece en la tarjeta. Todas se pueden buscar y filtrar. Si ninguna regla coincide, se usa General.
+
+Para añadir una excepción, agrega una entrada en manuales como `"Mi figura": ["Animales", "Decoración"]`. Para clasificar una serie, añade a reglas un objeto como `{"prefijos":["Conejo"], "etiquetas":["Conejos","Animales"]}`.
+
+Al guardar etiquetas.json en main, la acción de GitHub actualiza las fichas y el respaldo. También puedes ejecutar node export.js. Los kits nuevos se ven en la tienda sin ejecutar ese paso.
 
 ## Estructura del proyecto
 
@@ -30,7 +38,6 @@ tu-proyecto/
 ├── 📁 docs/               ← Sitio exportado para GitHub Pages ← GENERADO
 │
 └── 📁 [tus carpetas de productos]
-    ├── 📁 1-NombreProducto(300)/   ← Tipo 1: Kit de Armado
     ├── 📁 2-NombreProducto(1)/     ← Tipo 2: Pack Color
     └── 📁 CategoriaX/
         └── 📁 3-NombreProducto(150)/  ← Tipo 3: Plantilla Digital
