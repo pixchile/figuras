@@ -438,7 +438,7 @@ function scanProducts(rootPath, config, ignoreItems, kits) {
         .filter(p => p.type !== '1');
     const read = file => JSON.parse(fs.readFileSync(path.join(rootPath, file), 'utf8'));
     const refs = Object.entries(read('referencias.json')).map(([kitId,p]) => ({...p,kitId,type:'1'}));
-    return require('./catalogo').merge([...manual,...refs,...read('manuales.json')], kits || read('docs/kits.json'),
+    return require('./catalogo').merge([...manual,...refs], kits || read('docs/kits.json'),
         config, roundTo90, read('etiquetas.json'));
 }
 

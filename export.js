@@ -384,7 +384,6 @@ async function main() {
         );
     }
 
-    fs.writeFileSync(path.join(OUT_DIR, 'base.json'), JSON.stringify(products));
     // Reescribir products.json con los slugs añadidos
     fs.writeFileSync(path.join(OUT_DIR, 'products.json'), JSON.stringify(products, null, 2), 'utf8');
 

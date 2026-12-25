@@ -6,8 +6,6 @@ Agrega un archivo .vox por figura en la raíz de modelos/ del repositorio privad
 
 La tienda abierta lee el índice público de pix-guias/catalogo/ al cargar. Muestra dos WebP por kit, sin visor ni QR. Al retirar un VOX, el kit y los packs que lo necesitan desaparecen del listado en vivo. El archivo referencias.json conserva los enlaces y nombres anteriores de los kits migrados.
 
-Las 13 fichas sin modelo se guardan en manuales.json y muestran un marcador sin foto. Los kits automáticos solo utilizan las vistas generadas.
-
 ## Etiquetas
 
 Edita etiquetas.json en este repositorio. Usa el nombre del modelo sin extensión. Las excepciones de manuales tienen prioridad. Luego se aplica la primera regla que coincide por nombre completo o prefijo, ignorando mayúsculas y tildes. La primera etiqueta aparece en la tarjeta. Todas se pueden buscar y filtrar. Si ninguna regla coincide, se usa General.

@@ -15,7 +15,7 @@ const catalogoPix = (() => {
     function merge(products, kits, config, round, rules) {
         const type = config.tipos['1'];
         if (!type?.precio || !Array.isArray(kits) || !kits.length) throw Error('Faltan kits o precios');
-        const result = products.filter(p => p.type !== '1' || p.manual).map(p => ({...p}));
+        const result = products.filter(p => p.type !== '1').map(p => ({...p}));
         const legacy = new Map(products.filter(p => p.kitId).map(p => [p.kitId,p]));
         const ids = new Set();
         for (const {name,id,pieces,rev} of kits) {
