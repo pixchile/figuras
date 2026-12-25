@@ -25,8 +25,6 @@ const mimeTypes = {
     '.gif': 'image/gif',
     '.svg': 'image/svg+xml',
     '.ico': 'image/x-icon',
-    '.glb': 'model/gltf-binary',
-    '.gltf': 'model/gltf+json'
 };
 
 // Cargar configuración
@@ -127,6 +125,7 @@ function isAllowedWriteOrigin(req) {
 
 // Servir archivos estáticos
 function serveStaticFile(filePath, res) {
+    if (/\.(vox|glb|gltf|bin)$/i.test(filePath)) { res.writeHead(404); return res.end(); }
     const ext = path.extname(filePath);
     const contentType = mimeTypes[ext] || 'application/octet-stream';
 

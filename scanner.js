@@ -13,19 +13,17 @@
 //
 // Archivos opcionales dentro de la carpeta del producto:
 //   descripcion.txt / descripcion.md         → texto adicional
-//   *.glb / *.gltf                           → modelo 3D
 // ============================================================================
 
 const fs   = require('fs');
 const path = require('path');
 
 const IMAGE_EXTENSIONS = new Set(['.jpg', '.jpeg', '.png', '.gif', '.svg', '.webp']);
-const MODEL_EXTENSIONS = new Set(['.glb', '.gltf']);
 const DESCRIPTION_FILES = ['descripcion.txt', 'descripcion.md', 'description.txt', 'description.md'];
 
 // Carpetas/archivos que no son productos ni categorías
 const DEFAULT_IGNORE_ITEMS = [
-    'node_modules', '.git', '.vscode', '.idea', '.claude', '.commandcode',
+    'node_modules', '.git', '.github', '.vscode', '.idea', '.claude', '.commandcode',
     'package.json', 'package-lock.json',
     'server.js', 'export.js', 'scanner.js',
     'script.js', 'banner.js', 'styles.css', 'config.json', 'index.html',
@@ -87,14 +85,6 @@ function getProductImages(productPath, relPath) {
         .map(f => `${base}/${f}`);
 }
 
-function getModelFile(productPath, relPath) {
-    if (!fs.existsSync(productPath)) return null;
-    const model = fs.readdirSync(productPath)
-        .find(f => MODEL_EXTENSIONS.has(path.extname(f).toLowerCase()));
-    if (!model) return null;
-    const base = relPath.startsWith('/') ? relPath : '/' + relPath;
-    return `${base}/${model}`;
-}
 
 function getExtraDescription(folderPath) {
     for (const filename of DESCRIPTION_FILES) {
@@ -155,7 +145,6 @@ function createScanner(config) {
             if (isProductFolder(entry.name)) {
                 const productType = getProductType(entry.name);
                 const images      = getProductImages(fullPath, relativePath);
-                const glbFile     = getModelFile(fullPath, relativePath);
 
                 if (productType === '2') {
                     // Cada imagen es una variante; solo la primera ("Standard") se lista
@@ -172,7 +161,7 @@ function createScanner(config) {
                             images: [images[0]], mainImage: images[0],
                             isVariable: true, variableName: 'Standard', customPrice: null,
                             parentProduct: entry.name, allVariants: images, totalVariants: images.length,
-                            glbFile, extraDescription
+                            extraDescription
                         });
                     }
                 } else {
@@ -188,7 +177,6 @@ function createScanner(config) {
                             const varInfo         = parseVariableInfo(varEntry.name);
                             const varProductInfo  = getProductInfo(varFullPath, entry.name, currentCategory, varInfo.customPrice, varInfo.name);
                             const varImages       = getProductImages(varFullPath, varRelativePath);
-                            const varGlb          = getModelFile(varFullPath, varRelativePath) || glbFile;
                             // Las variantes heredan la descripción del producto padre
                             const varExtra        = getExtraDescription(varFullPath) || extraDescription;
 
@@ -200,7 +188,7 @@ function createScanner(config) {
                                 specs: varProductInfo.specs, pieces: varProductInfo.pieces, buildHours: varProductInfo.buildHours,
                                 images: varImages, mainImage: varImages[0] || null,
                                 isVariable: true, variableName: varInfo.name, customPrice: varInfo.customPrice,
-                                parentProduct: entry.name, glbFile: varGlb, extraDescription: varExtra
+                                parentProduct: entry.name, extraDescription: varExtra
                             });
                         }
                     } else {
@@ -211,7 +199,7 @@ function createScanner(config) {
                             price: productInfo.price, description: productInfo.description,
                             specs: productInfo.specs, pieces: productInfo.pieces, buildHours: productInfo.buildHours,
                             images, mainImage: images[0] || null,
-                            isVariable: false, variableName: null, customPrice: null, glbFile, extraDescription
+                            isVariable: false, variableName: null, customPrice: null, extraDescription
                         });
                     }
                 }
@@ -233,7 +221,6 @@ function createScanner(config) {
             if (isProductFolder(entry.name)) {
                 const productType = getProductType(entry.name);
                 const images      = getProductImages(fullPath, entry.name);
-                const glbFile     = getModelFile(fullPath, entry.name);
 
                 if (productType === '2') {
                     const productInfo      = getProductInfo(fullPath, entry.name, 'General');
@@ -249,7 +236,7 @@ function createScanner(config) {
                             images: [images[0]], mainImage: images[0],
                             isVariable: true, variableName: 'Standard', customPrice: null,
                             parentProduct: entry.name, allVariants: images, totalVariants: images.length,
-                            glbFile, extraDescription
+                            extraDescription
                         });
                     }
                 } else {
@@ -265,7 +252,6 @@ function createScanner(config) {
                             const varInfo         = parseVariableInfo(varEntry.name);
                             const varProductInfo  = getProductInfo(varFullPath, entry.name, 'General', varInfo.customPrice, varInfo.name);
                             const varImages       = getProductImages(varFullPath, varRelativePath);
-                            const varGlb          = getModelFile(varFullPath, varRelativePath) || glbFile;
                             const varExtra        = getExtraDescription(varFullPath) || extraDescription;
 
                             products.push({
@@ -276,7 +262,7 @@ function createScanner(config) {
                                 specs: varProductInfo.specs, pieces: varProductInfo.pieces, buildHours: varProductInfo.buildHours,
                                 images: varImages, mainImage: varImages[0] || null,
                                 isVariable: true, variableName: varInfo.name, customPrice: varInfo.customPrice,
-                                parentProduct: entry.name, glbFile: varGlb, extraDescription: varExtra
+                                parentProduct: entry.name, extraDescription: varExtra
                             });
                         }
                     } else {
@@ -287,7 +273,7 @@ function createScanner(config) {
                             price: productInfo.price, description: productInfo.description,
                             specs: productInfo.specs, pieces: productInfo.pieces, buildHours: productInfo.buildHours,
                             images, mainImage: images[0] || null,
-                            isVariable: false, variableName: null, customPrice: null, glbFile, extraDescription
+                            isVariable: false, variableName: null, customPrice: null, extraDescription
                         });
                     }
                 }
@@ -423,7 +409,6 @@ function resolvePacks(products, packsDoc) {
             isVariable: false,
             variableName: null,
             customPrice: null,
-            glbFile: null,
             extraDescription: null,
             isPack: true,
             isDigital: resolved.every(p => p.type === '3'),
@@ -461,5 +446,6 @@ module.exports = {
     scanProducts,
     readPacksFile,
     resolvePacks,
+    roundTo90,
     slugifyPack
 };

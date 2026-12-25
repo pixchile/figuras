@@ -45,7 +45,7 @@ function copyDirSync(src, dest) {
         const destPath = path.join(dest, entry.name);
         if (entry.isDirectory()) {
             copyDirSync(srcPath, destPath);
-        } else {
+        } else if (entry.isFile() && /\.(jpg|jpeg|png|gif|webp|svg|ico)$/i.test(entry.name)) {
             fs.copyFileSync(srcPath, destPath);
         }
     }
@@ -121,8 +121,8 @@ function generateProductHTML(product, options) {
     const productUrl   = `${siteUrl}/productos/${product.slug}/`;
 
     // Ajustar rutas de imágenes al nivel actual (../../)
-    const adjustPath  = p => p ? `../../${encodeURI(p)}` : '';
-    const absoluteUrl = p => p ? `${siteUrl}/${encodeURI(p)}` : '';
+    const adjustPath  = p => p?.startsWith("https://") ? p : p ? `../../${encodeURI(p)}` : '';
+    const absoluteUrl = p => p?.startsWith("https://") ? p : p ? `${siteUrl}/${encodeURI(p)}` : '';
 
     const images      = (product.images || []).map(adjustPath);
     const mainImage   = absoluteUrl(product.mainImage);
@@ -225,9 +225,11 @@ ${JSON.stringify(schema, null, 2)}
 
 // ─── MAIN EXPORT ────────────────────────────────────────────────────────────
 
-function main() {
+async function main() {
     console.log('\n🚀 Iniciando exportación estática...\n');
 
+    const snapshotPath = path.join(OUT_DIR, 'kits.json');
+    let snapshot = fs.existsSync(snapshotPath) ? JSON.parse(fs.readFileSync(snapshotPath, 'utf8')) : null;
     // 1. Limpiar y recrear docs/
     if (fs.existsSync(OUT_DIR)) {
         removeDirSync(OUT_DIR);
@@ -239,7 +241,7 @@ function main() {
     console.log('📦 Escaneando productos...');
     const baseProducts = scanProducts(ROOT, config, IGNORE_ITEMS);
     const packs = resolvePacks(baseProducts, readPacksFile(ROOT));
-    const products = [...packs, ...baseProducts];
+    let products = [...packs, ...baseProducts];
     console.log(`   ✅ ${baseProducts.length} producto(s) y ${packs.length} pack(s) encontrados.\n`);
 
     // 3. Normalizar rutas de imágenes a relativas (sin / inicial)
@@ -250,7 +252,6 @@ function main() {
         product.mainImage   =  fixPath(product.mainImage);
         product.allVariants = (product.allVariants  || []).map(fixPath);
         if (product.variantImage) product.variantImage = fixPath(product.variantImage);
-        if (product.glbFile)      product.glbFile      = fixPath(product.glbFile);
         if (Array.isArray(product.packItems)) {
             product.packItems.forEach(item => {
                 item.images    = (item.images || []).map(fixPath);
@@ -259,6 +260,19 @@ function main() {
         }
     });
 
+    // Guardar los datos originales para poder aplicar altas y bajas sin duplicados.
+    const originals = products;
+    const catalogo = require("./catalogo");
+    try {
+        const kits = await catalogo.load();
+        products = catalogo.merge(products, kits, config, require("./scanner").roundTo90);
+        snapshot = kits;
+    } catch (error) {
+        console.warn("Sin índice remoto, usando la copia local", error.message);
+        if (snapshot) products = catalogo.merge(products, snapshot, config, require("./scanner").roundTo90);
+    }
+
+    if (snapshot) fs.writeFileSync(snapshotPath, JSON.stringify(snapshot));
     // 3b. Escribir products.json y config.json en docs/
     fs.writeFileSync(path.join(OUT_DIR, 'products.json'), JSON.stringify(products, null, 2), 'utf8');
     fs.writeFileSync(path.join(OUT_DIR, 'config.json'),   JSON.stringify(config,   null, 2), 'utf8');
@@ -268,6 +282,7 @@ function main() {
     copyFileSync(path.join(ROOT, 'styles.css'), path.join(OUT_DIR, 'styles.css'));
 
     // 5. Copiar script.js y banner.js
+    copyFileSync(path.join(ROOT, "catalogo.js"), path.join(OUT_DIR, "catalogo.js"));
     copyFileSync(path.join(ROOT, 'script.js'),  path.join(OUT_DIR, 'script.js'));
     copyFileSync(path.join(ROOT, 'banner.js'),  path.join(OUT_DIR, 'banner.js'));
     console.log('📄 script.js y banner.js copiados.');
@@ -351,7 +366,7 @@ function main() {
     fs.mkdirSync(productosDir, { recursive: true });
 
     for (const product of products) {
-        let slug = slugify(product.name);
+        let slug = product.slug || slugify(product.name);
 
         // Resolver duplicados agregando un sufijo numérico
         if (usedSlugs.has(slug)) {
@@ -374,6 +389,9 @@ function main() {
         );
     }
 
+    const slugs = new Map(products.map(p => [p.id,p.slug]));
+    for (const p of originals) p.slug = slugs.get(p.id);
+    fs.writeFileSync(path.join(OUT_DIR, "base.json"), JSON.stringify(originals));
     // Reescribir products.json con los slugs añadidos
     fs.writeFileSync(path.join(OUT_DIR, 'products.json'), JSON.stringify(products, null, 2), 'utf8');
 

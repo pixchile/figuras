@@ -6,3 +6,7 @@ Thumbs.db
 .commandcode/
 .claude/
 *.log
+
+*.[vV][oO][xX]
+*.glb
+*.gltf

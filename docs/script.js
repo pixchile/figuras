@@ -357,11 +357,21 @@ function checkout() {
 async function loadProducts() {
     const grid = document.getElementById('productsGrid');
     // ✅ MODO ESTÁTICO: usar products.json si window.STATIC_MODE está activo
-    const endpoint = window.STATIC_MODE ? './products.json' : '/api/products';
+    const endpoint = window.STATIC_MODE ? './base.json' : '/api/products';
     try {
+        const kits = catalogoPix.load().catch(() => null);
         const response = await fetch(endpoint);
         if (!response.ok) throw new Error('Error al cargar productos');
         allProducts = await response.json();
+        try {
+            allProducts = catalogoPix.merge(allProducts, await kits, config, roundTo90);
+        } catch (error) {
+            console.warn("Se usa el catálogo local", error);
+            if (window.STATIC_MODE) {
+                const backup = await fetch('./products.json');
+                if (backup.ok) allProducts = await backup.json();
+            }
+        }
         populateCategories();
         renderProducts(allProducts);
         grid.classList.remove('loading');
@@ -646,17 +656,6 @@ function showProductDetails(productId) {
         ? allProducts.filter(p => p.isPack && Array.isArray(p.memberIds) && p.memberIds.includes(product.id))
         : [];
 
-    // ─── BOTÓN VER EN 3D ────────────────────────────────────────────────────
-    const safeName = (product.name || '').replace(/\\/g, '\\\\').replace(/'/g, "\\'");
-    const view3dBtn = product.glbFile
-        ? `<button class="btn-3d" onclick="open3dViewer('${product.glbFile}', '${safeName}')">
-               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                   <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
-               </svg>
-               Ver en 3D
-           </button>`
-        : '';
-
     // ─── SPECS ──────────────────────────────────────────────────────────────
     const specsHtml = product.specs && product.specs.length > 0
         ? `<ul class="product-specs">${product.specs.map(s => `<li>${s}</li>`).join('')}</ul>` : '';
@@ -764,7 +763,6 @@ function showProductDetails(productId) {
         <div class="modal-details">
             <div class="modal-title-row">
                 <h2 class="modal-title">${product.name}</h2>
-                ${view3dBtn}
             </div>
             ${variableBadge}
             <span class="modal-category">${product.category}</span>
@@ -1051,85 +1049,3 @@ async function loadConfig() {
         console.warn('Warning: No se pudo cargar config.json, usando valores por defecto');
     }
 }
-// ─────────────────────────────────────────────────────────────────────────────
-// ✅ VISOR 3D CON MODEL-VIEWER (LAZY LOADING)
-// ─────────────────────────────────────────────────────────────────────────────
-
-async function open3dViewer(glbUrl, productName) {
-    const overlay = document.getElementById('viewer3dOverlay');
-    const content = document.getElementById('viewer3dContent');
-
-    // ✅ LAZY LOAD: inyectar el script solo la primera vez que el usuario abre el visor
-    if (!customElements.get('model-viewer')) {
-        await new Promise((resolve, reject) => {
-            const script = document.createElement('script');
-            script.type = 'module';
-            script.src = 'https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js';
-            script.onload = resolve;
-            script.onerror = reject;
-            document.head.appendChild(script);
-        });
-    }
-
-    // Inyectar model-viewer solo cuando el usuario lo pide
-    content.innerHTML = `
-        <model-viewer
-            src="${glbUrl}"
-            alt="Modelo 3D de ${productName}"
-            auto-rotate
-            camera-controls
-            shadow-intensity="1"
-            environment-image="neutral"
-            exposure="1"
-            style="width:100%;height:100%;background:transparent;"
-            loading="eager"
-        >
-            <div slot="progress-bar" class="viewer3d-progress">
-                <div class="viewer3d-progress-bar" id="viewer3dProgressBar"></div>
-            </div>
-        </model-viewer>
-    `;
-
-    // Escuchar progreso de carga
-    const mv = content.querySelector('model-viewer');
-    if (mv) {
-        mv.addEventListener('progress', (e) => {
-            const bar = document.getElementById('viewer3dProgressBar');
-            if (bar) bar.style.width = (e.detail.totalProgress * 100) + '%';
-        });
-        mv.addEventListener('load', () => {
-            const bar = document.getElementById('viewer3dProgressBar');
-            if (bar) bar.parentElement.style.opacity = '0';
-        });
-    }
-
-    overlay.classList.add('show');
-    document.body.style.overflow = 'hidden';
-}
-
-function close3dViewer() {
-    const overlay = document.getElementById('viewer3dOverlay');
-    const content = document.getElementById('viewer3dContent');
-    overlay.classList.remove('show');
-    // Destruir model-viewer para liberar memoria WebGL
-    content.innerHTML = '';
-    // Solo restaurar scroll si el modal del producto no está abierto
-    if (!document.getElementById('productModal').classList.contains('show')) {
-        document.body.style.overflow = 'auto';
-    }
-}
-
-// Cerrar visor 3D con Escape
-document.addEventListener('keydown', function(e) {
-    if (e.key === 'Escape') {
-        const overlay = document.getElementById('viewer3dOverlay');
-        if (overlay && overlay.classList.contains('show')) {
-            close3dViewer();
-        }
-    }
-});
-
-// Cerrar al hacer clic en el fondo
-document.getElementById('viewer3dOverlay')?.addEventListener('click', function(e) {
-    if (e.target === this) close3dViewer();
-});

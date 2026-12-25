@@ -1,0 +1,33 @@
+name: Actualizar páginas de productos
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['catalogo.js', 'export.js', 'scanner.js', 'config.json', 'packs.json']
+permissions:
+  contents: write
+jobs:
+  exportar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --test catalogo.test.js
+      - run: node export.js
+      - name: Validar y guardar páginas
+        run: |
+          node - <<'JS'
+          const products = require('./docs/products.json')
+          const kits = require('./docs/kits.json')
+          const rendered = products.filter(p => !p.isPack && p.mainImage?.includes('/pix-guias/catalogo/'))
+          if (!kits.length || rendered.length !== kits.length ||
+              rendered.some(p => p.images.length !== 2 || !(p.price > 0))) throw Error('Faltan vistas o precios')
+          JS
+          git add docs
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git commit -m "Actualizar fichas y copia estática del catálogo"
+          git push

@@ -1,5 +1,13 @@
 # Catálogo de Productos
 
+## Alta automática de kits
+
+Agrega un archivo .vox por figura en la raíz de modelos/ del repositorio privado de guías. No subas modelos a este repositorio público. El nombre del archivo determina el título y el número de piezas determina el precio. Se excluyen los planos 2D.
+
+La tienda abierta lee el índice público de pix-guias/catalogo/ al cargar. Muestra dos WebP por kit, sin visor ni QR. Los kits nuevos aparecen en General. Si hay una coincidencia con una ficha manual se reutilizan su nombre, categoría, referencia y enlace. Las equivalencias de nombres están en catalogo.js. Al retirar un VOX, la ficha manual correspondiente vuelve a mostrarse si existe.
+
+Las fichas SEO y la copia de respaldo se actualizan con node export.js o la acción Actualizar páginas de productos. Los cambios en el índice se ven en la tienda sin ejecutar ese paso. Las carpetas manuales siguen disponibles para colores, packs y productos anteriores.
+
 ## Estructura del proyecto
 
 ```
