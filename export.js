@@ -268,6 +268,9 @@ async function main() {
 
     copyFileSync(path.join(ROOT, 'etiquetas.json'), path.join(OUT_DIR, 'etiquetas.json'));
     fs.writeFileSync(snapshotPath, JSON.stringify(snapshot));
+    // Conservar la verificación de Google Search Console al regenerar docs/.
+    copyFileSync(path.join(ROOT, 'google52af30351ffbe89e.html'), path.join(OUT_DIR, 'google52af30351ffbe89e.html'));
+
     // 3b. Escribir products.json y config.json en docs/
     fs.writeFileSync(path.join(OUT_DIR, 'products.json'), JSON.stringify(products, null, 2), 'utf8');
     fs.writeFileSync(path.join(OUT_DIR, 'config.json'),   JSON.stringify(config,   null, 2), 'utf8');
