@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Explora nuestro catálogo de Magick blocks tipo pixbrix. Kits de armado, packs de colores y plantillas digitales descargables para mini bloques. Para regalar a tus hijos o pareja, fan de Pokémon, Dragon Ball, One Piece, Videojuegos y Anime.</title>
     <meta name="description" content="Descubre nuestros kits de armado, packs de colores y plantillas digitales de magickblocks pixbrix mini bloques. Construye tus figuras favoritas pieza a pieza.">
-    <link rel="stylesheet" href="./styles.css?v=e4bae6f">
+    <link rel="stylesheet" href="./styles.css?v=filtros1">
 </head>
 <body>
 
@@ -29,7 +29,7 @@
 
             <nav class="site-nav" aria-label="Navegación principal">
                 <a href="#catalogo">Catálogo</a>
-                <a href="#beneficios">Envíos</a>
+                <a class="market" href="https://listado.mercadolibre.cl/_CustId_238345103" target="_blank" rel="noopener noreferrer">Mercado Libre</a>
                 <a class="nav-cta" href="https://wa.me/56954678849" target="_blank" rel="noopener noreferrer">
                     WhatsApp
                 </a>
@@ -89,10 +89,40 @@
                         <input type="text" id="searchInput" placeholder="Buscar productos..." class="search-box" aria-label="Buscar productos">
                     </div>
 
+                    <button type="button" id="favoritesOnly" aria-pressed="false">♡ Favoritos</button>
+                    <button type="button" id="toggleFilters" aria-expanded="false" aria-controls="extraFilters">Filtros</button>
                     <label for="categoryFilter" class="visually-hidden">Filtrar por etiqueta</label>
                     <select id="categoryFilter" class="category-filter">
                         <option value="all">Todas las etiquetas</option>
                     </select>
+                    <div id="extraFilters" hidden>
+                        <label>Presupuesto
+                            <select id="budget" class="category-filter">
+                                <option value="">Todos los precios</option>
+                                <option value="5000">Hasta $5.000</option>
+                                <option value="10000">Hasta $10.000</option>
+                                <option value="15000">Hasta $15.000</option>
+                                <option value="20000">Hasta $20.000</option>
+                                <option value="30000">Hasta $30.000</option>
+                            </select>
+                        </label>
+                        <label>Dificultad estimada
+                            <select id="difficulty" class="category-filter">
+                                <option value="">Todos los niveles</option>
+                                <option value="easy">Fácil · hasta 500 piezas</option>
+                                <option value="medium">Media · 501 a 1.000 piezas</option>
+                                <option value="hard">Difícil · más de 1.000 piezas</option>
+                            </select>
+                        </label>
+                        <label>Ordenar por
+                            <select id="priceOrder" class="category-filter">
+                                <option value="">Orden original</option>
+                                <option value="asc">Menor precio primero</option>
+                                <option value="desc">Mayor precio primero</option>
+                            </select>
+                        </label>
+                        <button type="button" id="resetFilters">Limpiar todo</button>
+                    </div>
                 </div>
 
                 <div id="productsGrid" class="products-grid loading">
@@ -186,6 +216,6 @@
     <script>window.STATIC_MODE = true;</script>
     <script src="./banner.js"></script>
     <script src="./catalogo.js"></script>
-    <script src="./script.js?v=e4bae6f"></script>
+    <script src="./script.js?v=filtros1"></script>
 </body>
 </html>

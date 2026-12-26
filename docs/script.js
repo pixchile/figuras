@@ -372,7 +372,7 @@ async function loadProducts() {
             }
         }
         populateCategories();
-        renderProducts(allProducts);
+        filterProducts();
         grid.classList.remove('loading');
         grid.classList.add('loaded');
 
@@ -453,7 +453,60 @@ function roundTo90(price) {
     return nextTen;
 }
 
-function createProductCard(product) {
+const favoriteKey = 'pixchile.favorites.v1';
+let favorites = new Set();
+let onlyFavorites = false;
+
+function loadFavorites() {
+    try {
+        const values = JSON.parse(localStorage.getItem(favoriteKey) || '[]');
+        if (Array.isArray(values)) favorites = new Set(values);
+    } catch {
+        // Si el navegador impide el almacenamiento, usar la sesión actual.
+    }
+}
+
+function favoriteButton(id, name) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'favorite';
+    function refresh() {
+        const saved = favorites.has(id);
+        button.textContent = saved ? '♥' : '♡';
+        button.title = (saved ? 'Quitar de favoritos: ' : 'Guardar en favoritos: ') + name;
+        button.setAttribute('aria-label', button.title);
+        button.setAttribute('aria-pressed', String(saved));
+    }
+    refresh();
+    button.onclick = () => {
+        if (favorites.has(id)) favorites.delete(id);
+        else favorites.add(id);
+        try { localStorage.setItem(favoriteKey, JSON.stringify([...favorites])); }
+        catch { console.warn('Favoritos disponibles solo en esta sesión'); }
+        refresh();
+        if (onlyFavorites || button.closest('.modal-title-row')) filterProducts();
+    };
+    return button;
+}
+
+function hasAssembly(p) {
+    return (p.type === '1' || p.isPack) && p.pieces > 0 && !isDigitalItem(p);
+}
+
+function assemblyInfo(choices) {
+    if (!hasAssembly(choices[0])) return '';
+    const pieces = choices.map(p => p.pieces);
+    const hours = choices.map(p => p.buildHours ?? Math.round(p.pieces / 300));
+    const range = (values, format) => {
+        const low = Math.min(...values), high = Math.max(...values);
+        return low === high ? format(low) : format(low) + '–' + format(high);
+    };
+    const time = Math.max(...hours) === 0 ? 'Menos de 1 h' : '≈ ' + range(hours, n => n || '&lt;1') + ' h';
+    return '<div class="assembly"><span>' + range(pieces, n => n.toLocaleString('es-CL')) +
+        ' piezas</span> <span>' + time + '</span></div>';
+}
+
+function createProductCard(product, choices = [product]) {
     const card = document.createElement('article');
     card.className = 'product-card';
     card.setAttribute('data-category', product.category);
@@ -516,6 +569,7 @@ function createProductCard(product) {
         <div class="product-info">
             <h3 class="product-name">${product.name}</h3>
             <span class="product-category">${product.category}</span>
+            ${assemblyInfo(choices)}
             <div class="product-price">${priceOldHtml}${formatPrice(displayPrice)}</div>
             ${savingsHtml}
             <button class="add-to-cart-btn" onclick="event.stopPropagation(); addToCart('${product.id}')">
@@ -529,6 +583,8 @@ function createProductCard(product) {
             ${templateButton}
         </div>
     `;
+    const family = choices.length > 1 && familyOf(product);
+    card.append(favoriteButton(family ? 'family:' + family : product.id, family || product.name));
     return card;
 }
 
@@ -550,7 +606,8 @@ function familyOf(product) {
 function groupKits(products) {
     const groups = new Map();
     for (const product of products) {
-        const key = familyOf(product) || product;
+        const family = familyOf(product);
+        const key = family && (!onlyFavorites || favorites.has('family:' + family)) ? family : product;
         if (!groups.has(key)) groups.set(key, []);
         groups.get(key).push(product);
     }
@@ -590,7 +647,7 @@ function variantButtons(choices, selected) {
 function familyCard(name, choices) {
     const cover = choices[0];
     const prices = choices.map(kit => roundTo90(kit.price));
-    const card = createProductCard(cover);
+    const card = createProductCard(cover, choices);
     const image = card.querySelector('.product-image-wrapper');
     image.setAttribute('aria-label', 'Ver variantes de ' + name);
     image.querySelector('.overlay-text').textContent = 'Ver variantes';
@@ -608,14 +665,22 @@ function familyCard(name, choices) {
 function renderProducts(productsToRender) {
     const grid = document.getElementById('productsGrid');
     const groups = groupKits(productsToRender);
+    const order = document.getElementById('priceOrder').value;
+    const rows = [...groups];
+    if (order) {
+        const price = row => Math.min(...row[1].map(p => p.price));
+        rows.sort((a,b) => (price(a) - price(b)) * (order === 'desc' ? -1 : 1));
+    }
     const countEl = document.getElementById('resultCount');
     if (countEl) countEl.textContent = groups.size === 1 ? '1 producto' : groups.size + ' productos';
     grid.innerHTML = '';
     if (!groups.size) {
-        grid.innerHTML = '<div class="no-results">No se encontraron productos.</div>';
+        grid.innerHTML = onlyFavorites && !favorites.size
+            ? '<div class="no-results">Aún no tienes favoritos. Usa el corazón para guardar una figura.</div>'
+            : '<div class="no-results">No hay resultados. Prueba a cambiar los filtros.</div>';
         return;
     }
-    for (const [name, choices] of groups) {
+    for (const [name, choices] of rows) {
         grid.append(choices.length > 1 ? familyCard(name, choices) : createProductCard(choices[0]));
     }
 }
@@ -635,7 +700,21 @@ function populateCategories() {
 function filterProducts() {
     const searchTerm = catalogoPix.normalize(document.getElementById('searchInput').value);
     const selectedCategory = document.getElementById('categoryFilter').value;
+    const budget = Number(document.getElementById('budget').value);
+    const level = document.getElementById('difficulty').value;
+    const active = [budget, level, document.getElementById('priceOrder').value].filter(Boolean).length;
+    document.getElementById('toggleFilters').textContent = active ? 'Filtros (' + active + ')' : 'Filtros';
+    const saved = document.getElementById('favoritesOnly');
+    saved.setAttribute('aria-pressed', String(onlyFavorites));
+    saved.textContent = (onlyFavorites ? '♥' : '♡') + ' Favoritos';
     const filteredProducts = allProducts.filter(product => {
+        if (onlyFavorites && !favorites.has(product.id) && !favorites.has('family:' + familyOf(product))) return false;
+        if (budget && product.price > budget) return false;
+        if (level) {
+            if (!hasAssembly(product)) return false;
+            const difficulty = product.pieces <= 500 ? 'easy' : product.pieces <= 1000 ? 'medium' : 'hard';
+            if (level !== difficulty) return false;
+        }
         const packNames = Array.isArray(product.packItems)
             ? product.packItems.map(item => item.name).join(' ')
             : '';
@@ -856,6 +935,7 @@ function showProductDetails(productId) {
         </div>
     `;
 
+    modalBody.querySelector('.modal-title-row').append(favoriteButton(product.id, product.name));
     const family = familyOf(product);
     if (family) {
         const choices = allProducts.filter(p => familyOf(p) === family);
@@ -1102,11 +1182,44 @@ document.addEventListener('keydown', function(e) {
 });
 
 document.addEventListener('DOMContentLoaded', async function() {
+    loadFavorites();
     loadCart();
+    const panel = document.getElementById('extraFilters');
+    const toggle = document.getElementById('toggleFilters');
+    function setPanel(open) {
+        panel.hidden = !open;
+        toggle.setAttribute('aria-expanded', String(open));
+    }
+    function applyFilters() {
+        filterProducts();
+        const top = toggle.closest('.toolbar').getBoundingClientRect().top;
+        const grid = document.getElementById('productsGrid');
+        if (grid.getBoundingClientRect().top < top) {
+            document.getElementById('catalogo').scrollIntoView({block: 'start'});
+        }
+    }
+    toggle.onclick = () => setPanel(panel.hidden);
+    document.getElementById('favoritesOnly').onclick = () => {
+        onlyFavorites = !onlyFavorites;
+        setPanel(false);
+        applyFilters();
+    };
+    for (const id of ['budget', 'difficulty', 'priceOrder']) {
+        document.getElementById(id).onchange = applyFilters;
+    }
+    document.getElementById('resetFilters').onclick = () => {
+        for (const id of ['budget', 'difficulty', 'priceOrder', 'searchInput']) {
+            document.getElementById(id).value = '';
+        }
+        document.getElementById('categoryFilter').value = 'all';
+        onlyFavorites = false;
+        setPanel(false);
+        applyFilters();
+    };
     await loadConfig();
     await loadProducts();
-    document.getElementById('searchInput').addEventListener('input', filterProducts);
-    document.getElementById('categoryFilter').addEventListener('change', filterProducts);
+    document.getElementById('searchInput').addEventListener('input', applyFilters);
+    document.getElementById('categoryFilter').addEventListener('change', applyFilters);
     document.querySelector('.close-modal').addEventListener('click', closeModal);
     window.addEventListener('click', (e) => { if (e.target.id === 'productModal') closeModal(); });
 
