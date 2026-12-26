@@ -2304,3 +2304,18 @@ a { color: inherit; }
 @media (max-width: 360px) {
     .brand-mark { display: none; }
 }
+
+.collection-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem 1rem;
+    margin-bottom: 1.25rem;
+}
+.collection-links a, .product-permalink {
+    font-weight: 600;
+    font-size: .9rem;
+    color: var(--accent-strong);
+    text-underline-offset: .2em;
+}
+.product-permalink { display: inline-block; margin-top: 1rem; }
+.product-image-wrapper { display: block; text-decoration: none; }

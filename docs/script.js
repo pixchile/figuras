@@ -1,4 +1,11 @@
 let allProducts = [];
+// Los kits recién añadidos pueden aparecer antes de la próxima exportación estática.
+let publishedSlugs = new Set();
+function productLink(product) {
+    return window.STATIC_MODE && publishedSlugs.has(product.slug)
+        ? './productos/' + encodeURIComponent(product.slug) + '/'
+        : '?producto=' + encodeURIComponent(product.slug || product.id);
+}
 let cart = []; // ✅ CARRITO DE COMPRAS
 let config = { tipos: {} }; // ✅ Configuración cargada desde el servidor
 
@@ -363,6 +370,7 @@ async function loadProducts() {
         const response = await fetch(endpoint);
         if (!response.ok) throw new Error('Error al cargar productos');
         allProducts = await response.json();
+        publishedSlugs = new Set(allProducts.map(p => p.slug).filter(Boolean));
         const latest = await kits;
         if (latest) {
             try {
@@ -547,12 +555,8 @@ function createProductCard(product, choices = [product]) {
         : '';
 
     card.innerHTML = `
-        <div class="product-image-wrapper"
-             role="button"
-             tabindex="0"
-             aria-label="Ver detalles de ${getAltText(product, 'card')}"
-             onclick="showProductDetails('${product.id}')"
-             onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();showProductDetails('${product.id}')}">
+        <a class="product-image-wrapper" href="${productLink(product)}"
+           aria-label="Ver detalles de ${getAltText(product, 'card')}">
             <img src="${product.mainImage}"
                  alt="${getAltText(product, 'card')}"
                  class="product-image"
@@ -565,7 +569,7 @@ function createProductCard(product, choices = [product]) {
             </div>
             ${packBadge}
             ${variableBadge}
-        </div>
+        </a>
         <div class="product-info">
             <h3 class="product-name">${product.name}</h3>
             <span class="product-category">${product.category}</span>
@@ -583,6 +587,11 @@ function createProductCard(product, choices = [product]) {
             ${templateButton}
         </div>
     `;
+    card.querySelector('.product-image-wrapper').onclick = event => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        showProductDetails(product.id);
+    };
     const family = choices.length > 1 && familyOf(product);
     card.append(favoriteButton(family ? 'family:' + family : product.id, family || product.name));
     return card;
@@ -931,6 +940,8 @@ function showProductDetails(productId) {
                 Agregar al Carrito
             </button>
             ${templateButtonHtml}
+            ${window.STATIC_MODE && publishedSlugs.has(product.slug)
+                ? `<a class="product-permalink" href="${productLink(product)}">Ver ficha completa</a>` : ''}
             ${packUpsellHtml}
         </div>
     `;

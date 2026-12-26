@@ -95,134 +95,6 @@ function slugify(text) {
         .replace(/-+/g, '-');                    // colapsar guiones dobles
 }
 
-function escapeHtml(value) {
-    return String(value)
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;');
-}
-
-/**
- * Genera el HTML completo para una página de producto individual.
- * Los datos del producto se embeben en un <script> para que la página
- * sea completamente autónoma y rastreable por Google.
- *
- * La ruta es siempre docs/productos/{slug}/, por eso las rutas relativas
- * suben dos niveles con "../../".
- */
-function generateProductHTML(product, options) {
-    const siteTitle = options.siteTitle;
-    const siteUrl   = options.siteUrl;
-    const currency  = options.currency;
-
-    const title        = `${product.name} | ${siteTitle}`;
-    const description  = (product.description || product.name).slice(0, 160);
-    const productUrl   = `${siteUrl}/productos/${product.slug}/`;
-
-    // Ajustar rutas de imágenes al nivel actual (../../)
-    const adjustPath  = p => p?.startsWith("https://") ? p : p ? `../../${encodeURI(p)}` : '';
-    const absoluteUrl = p => p?.startsWith("https://") ? p : p ? `${siteUrl}/${encodeURI(p)}` : '';
-
-    const images      = (product.images || []).map(adjustPath);
-    const mainImage   = absoluteUrl(product.mainImage);
-    const specsHTML   = (product.specs || [])
-        .map(s => `<li>${escapeHtml(s)}</li>`)
-        .join('\n            ');
-
-    const packItemsHTML = product.isPack && Array.isArray(product.packItems)
-        ? `<section><h2>Incluye</h2><ul>${product.packItems.map(item => `<li>${escapeHtml(item.name)}</li>`).join('')}</ul></section>`
-        : '';
-
-    // Schema.org Product para rich results en Google
-    const schema = {
-        '@context': 'https://schema.org/',
-        '@type': 'Product',
-        name: product.name,
-        description: product.description || product.name,
-        image: (product.images || []).map(absoluteUrl),
-        category: product.category,
-        offers: {
-            '@type': 'Offer',
-            priceCurrency: currency,
-            price: product.price,
-            availability: 'https://schema.org/InStock'
-        }
-    };
-
-    return `<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>${escapeHtml(title)}</title>
-  <meta name="description" content="${escapeHtml(description)}" />
-  <link rel="canonical" href="${escapeHtml(productUrl)}" />
-
-  <!-- Open Graph (WhatsApp, Facebook, etc.) -->
-  <meta property="og:title"       content="${escapeHtml(title)}" />
-  <meta property="og:description" content="${escapeHtml(description)}" />
-  <meta property="og:type"        content="product" />
-  <meta property="og:url"         content="${escapeHtml(productUrl)}" />
-  ${mainImage ? `<meta property="og:image" content="${escapeHtml(mainImage)}" />` : ''}
-
-  <!-- Schema.org structured data (Google rich results) -->
-  <script type="application/ld+json">
-${JSON.stringify(schema, null, 2)}
-  </script>
-
-  <style>
-    /* Pantalla de carga mientras se redirige */
-    body { margin: 0; font-family: sans-serif; background: #fff; }
-    .seo-loading {
-      display: flex; flex-direction: column; align-items: center;
-      justify-content: center; min-height: 100vh; gap: 1rem; color: #555;
-    }
-    .seo-loading__spinner {
-      width: 40px; height: 40px; border: 3px solid #eee;
-      border-top-color: #555; border-radius: 50%;
-      animation: spin .7s linear infinite;
-    }
-    @keyframes spin { to { transform: rotate(360deg); } }
-
-    /* Contenido SEO: oculto visualmente pero legible para Google */
-    .seo-content { display: none; }
-  </style>
-</head>
-<body>
-
-  <!-- Lo que ve el visitante humano: spinner mientras se carga el catálogo -->
-  <div class="seo-loading" aria-hidden="true">
-    <div class="seo-loading__spinner"></div>
-    <p>Cargando producto…</p>
-  </div>
-
-  <!-- Lo que lee Google: contenido completo del producto en el DOM -->
-  <div class="seo-content">
-    <h1>${escapeHtml(product.name)}</h1>
-    <p>${escapeHtml(product.category || 'General')} · ${escapeHtml(product.typeName || '')}</p>
-    <p>$${product.price.toLocaleString('es-CL')}</p>
-    <p>${escapeHtml(product.description || '')}</p>
-    ${packItemsHTML}
-    ${specsHTML ? `<ul>${specsHTML}</ul>` : ''}
-    ${product.extraDescription ? `<section><h2>Información adicional</h2><p>${escapeHtml(product.extraDescription)}</p></section>` : ''}
-    <div>${images.map(img => `<img src="${img}" alt="${escapeHtml(product.name)}">`).join('')}</div>
-  </div>
-
-  <script>
-    // Redirigir al catálogo y abrir el modal del producto automáticamente.
-    // La página del catálogo leerá ?producto= y abrirá el modal correspondiente.
-    (function () {
-      var slug = ${JSON.stringify(product.slug)};
-      var base = '../../';
-      window.location.replace(base + '?producto=' + encodeURIComponent(slug));
-    })();
-  </script>
-
-</body>
-</html>`;
-}
-
 // ─── MAIN EXPORT ────────────────────────────────────────────────────────────
 
 async function main() {
@@ -353,10 +225,6 @@ async function main() {
     // ── Generar páginas HTML individuales por producto (SEO) ─────────────────
     console.log('\n🔍 Generando páginas individuales de producto (SEO)...');
 
-    const siteTitle = config.titulo || config.nombre || config.siteTitle || 'Mi Tienda';
-    const siteUrl   = (config.siteUrl || 'https://pixchile.github.io/figuras').replace(/\/+$/, '');
-    const currency  = config.moneda || 'CLP';
-
     // Rastrear slugs para detectar duplicados
     const usedSlugs = new Map();
 
@@ -378,37 +246,11 @@ async function main() {
         // Guardar el slug en el producto para que products.json lo incluya
         product.slug = slug;
 
-        const pageDir = path.join(productosDir, slug);
-        fs.mkdirSync(pageDir, { recursive: true });
-        fs.writeFileSync(
-            path.join(pageDir, 'index.html'),
-            generateProductHTML(product, { siteTitle, siteUrl, currency }),
-            'utf8'
-        );
     }
 
-    // Reescribir products.json con los slugs añadidos
+    copyFileSync(path.join(ROOT, 'seo.css'), path.join(OUT_DIR, 'seo.css'));
+    require('./seo')(OUT_DIR, products, config);
     fs.writeFileSync(path.join(OUT_DIR, 'products.json'), JSON.stringify(products, null, 2), 'utf8');
-
-    console.log(`   ✅ ${products.length} página(s) generadas en docs/productos/\n`);
-
-    // Generar sitemap.xml
-    const today = new Date().toISOString().split('T')[0];
-
-    const sitemapEntries = [
-        `  <url><loc>${siteUrl}/</loc><lastmod>${today}</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>`,
-        ...products.map(p =>
-            `  <url><loc>${siteUrl}/productos/${p.slug}/</loc><lastmod>${today}</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>`
-        )
-    ].join('\n');
-
-    const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${sitemapEntries}
-</urlset>`;
-
-    fs.writeFileSync(path.join(OUT_DIR, 'sitemap.xml'), sitemap, 'utf8');
-    console.log('🗺️  sitemap.xml generado.');
 
     // 8. Resumen
     console.log('╔═══════════════════════════════════════════════════╗');
