@@ -33,7 +33,7 @@
       {
         "id": "pgnpego",
         "ref": "Dragon Ball/1-Vegeto Blue 15cm(619)",
-        "name": "Vegeto Blue 15cm",
+        "name": "Vegeto Blue",
         "price": 7490,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/ca49ff58e4f35b5ddeda-0.webp",
         "images": [
@@ -93,7 +93,7 @@
       {
         "id": "py9nket",
         "ref": "Pokémon/1-Bulbasaur 6cm(500)",
-        "name": "Bulbasaur 6cm",
+        "name": "Bulbasaur",
         "price": 5990,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/5f1d3c08c82453b4cca2-0.webp",
         "images": [
@@ -105,7 +105,7 @@
       {
         "id": "pcl37fz",
         "ref": "Pokémon/1-Charmander 7cm(435)",
-        "name": "Charmander 7cm",
+        "name": "Charmander",
         "price": 5390,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/b01214899756cf437fd4-0.webp",
         "images": [
@@ -117,7 +117,7 @@
       {
         "id": "p8ug8h6",
         "ref": "Pokémon/1-Squirtle 8cm(572)",
-        "name": "Squirtle 8cm",
+        "name": "Squirtle",
         "price": 6690,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/4a5242bea0468cf55f37-0.webp",
         "images": [
@@ -165,7 +165,7 @@
       {
         "id": "p84yqd",
         "ref": "Pokémon/1-Totodile 8cm(576)",
-        "name": "Totodile 8cm",
+        "name": "Totodile",
         "price": 6790,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/39519cb6d75848c4e53f-0.webp",
         "images": [
@@ -177,7 +177,7 @@
       {
         "id": "ptdk9h5",
         "ref": "Pokémon/1-Cyndaquil 7cm(524)",
-        "name": "Cyndaquil 7cm",
+        "name": "Cyndaquil",
         "price": 5990,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/0d76d37f923834c16ee1-0.webp",
         "images": [
@@ -189,7 +189,7 @@
       {
         "id": "p4shuuy",
         "ref": "Pokémon/1-Chikorita 7cm(516)",
-        "name": "Chikorita 7cm",
+        "name": "Chikorita",
         "price": 6190,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/ee30e181eecb3d4208c5-0.webp",
         "images": [
@@ -237,7 +237,7 @@
       {
         "id": "p6jwsmp",
         "ref": "Pokémon/1-Rowlet 8cm(809)",
-        "name": "Rowlet 8cm",
+        "name": "Rowlet",
         "price": 7690,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/8921dbf00b7f3c48aed2-0.webp",
         "images": [
@@ -249,7 +249,7 @@
       {
         "id": "ptah4cc",
         "ref": "Pokémon/1-Litten 8cm(540)",
-        "name": "Litten 8cm",
+        "name": "Litten",
         "price": 5790,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/ab304e38c4ca4e8328f1-0.webp",
         "images": [
@@ -261,7 +261,7 @@
       {
         "id": "py93nln",
         "ref": "Pokémon/1-Popplio 7cm(608)",
-        "name": "Popplio 7cm",
+        "name": "Popplio",
         "price": 6290,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/d9e476572f8cac439582-0.webp",
         "images": [
@@ -309,7 +309,7 @@
       {
         "id": "p749bfj",
         "ref": "Pokémon/1-Torchic 9cm(443)",
-        "name": "Torchic 9cm",
+        "name": "Torchic",
         "price": 5390,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/be26369711c325add9a4-0.webp",
         "images": [
@@ -321,7 +321,7 @@
       {
         "id": "psqekh4",
         "ref": "Pokémon/1-Treecko 8cm(406)",
-        "name": "Treecko 8cm",
+        "name": "Treecko",
         "price": 4890,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/3de8006f3f710b042f97-0.webp",
         "images": [
@@ -333,7 +333,7 @@
       {
         "id": "plbcdvr",
         "ref": "Pokémon/1-Mudkip 10cm(575)",
-        "name": "Mudkip 10cm",
+        "name": "Mudkip",
         "price": 7290,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/3d436675799720432808-0.webp",
         "images": [
@@ -381,7 +381,7 @@
       {
         "id": "p4igbny",
         "ref": "Pokémon/1-Piplup 8cm(544)",
-        "name": "Piplup 8cm",
+        "name": "Piplup",
         "price": 6390,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/1faf1e7df0bb01db39b1-0.webp",
         "images": [
@@ -393,7 +393,7 @@
       {
         "id": "pl6fvxc",
         "ref": "Pokémon/1-Chimchar 9cm(432)",
-        "name": "Chimchar 9cm",
+        "name": "Chimchar",
         "price": 5390,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/bc10c6e2586e5fb82f72-0.webp",
         "images": [
@@ -405,7 +405,7 @@
       {
         "id": "pkuhuie",
         "ref": "Pokémon/1-Turtwig 8cm(472)",
-        "name": "Turtwig 8cm",
+        "name": "Turtwig",
         "price": 5790,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/87487bd4a170bee07949-0.webp",
         "images": [
@@ -453,7 +453,7 @@
       {
         "id": "pf0ngtb",
         "ref": "Pokémon/1-Grookey 9cm(599)",
-        "name": "Grookey 9cm",
+        "name": "Grookey",
         "price": 7190,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/09a0944eda9e6c087674-0.webp",
         "images": [
@@ -465,7 +465,7 @@
       {
         "id": "p97evra",
         "ref": "Pokémon/1-Scorbunny 11cm(503)",
-        "name": "Scorbunny 11cm",
+        "name": "Scorbunny",
         "price": 5990,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/404fc0550ebb70ac8efd-0.webp",
         "images": [
@@ -477,7 +477,7 @@
       {
         "id": "p1o26te",
         "ref": "Pokémon/1-Sobble 10cm(535)",
-        "name": "Sobble 10cm",
+        "name": "Sobble",
         "price": 6290,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/b31a8c76dee4a22a6226-0.webp",
         "images": [
@@ -525,7 +525,7 @@
       {
         "id": "pvppidi",
         "ref": "Pokémon/1-Sprigatito 9cm(648)",
-        "name": "Sprigatito 9cm",
+        "name": "Sprigatito",
         "price": 6390,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/2022b758a3e6fed414cf-0.webp",
         "images": [
@@ -537,7 +537,7 @@
       {
         "id": "pqetpv0",
         "ref": "Pokémon/1-Fuecoco 9cm(572)",
-        "name": "Fuecoco 9cm",
+        "name": "Fuecoco",
         "price": 5790,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/0aa90ac5d226eedaae88-0.webp",
         "images": [
@@ -549,7 +549,7 @@
       {
         "id": "pafh67k",
         "ref": "Pokémon/1-Quaxly 9cm(648)",
-        "name": "Quaxly 9cm",
+        "name": "Quaxly",
         "price": 6290,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/4e1d4ba688893226dfdd-0.webp",
         "images": [
@@ -597,7 +597,7 @@
       {
         "id": "pubhgvi",
         "ref": "Pokémon/1-Browt 11cm(654)",
-        "name": "Browt 11cm",
+        "name": "Browt",
         "price": 6790,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/d8c2eac659fbc4b9b323-0.webp",
         "images": [
@@ -609,7 +609,7 @@
       {
         "id": "pd330tg",
         "ref": "Pokémon/1-Pombon 11cm(714)",
-        "name": "Pombon 11cm",
+        "name": "Pombon",
         "price": 7390,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/122e18dfc74f9200cdde-0.webp",
         "images": [
@@ -621,7 +621,7 @@
       {
         "id": "pz3ro8v",
         "ref": "Pokémon/1-Gecqua 9cm(757)",
-        "name": "Gecqua 9cm",
+        "name": "Gecqua",
         "price": 7990,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/186257ede79df04f52dc-0.webp",
         "images": [
@@ -669,7 +669,7 @@
       {
         "id": "pup37li",
         "ref": "Pokémon/1-Oshowatt 9cm(696)",
-        "name": "Oshowatt 9cm",
+        "name": "Oshawott",
         "price": 6490,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/c87f6af77e133a152b51-0.webp",
         "images": [
@@ -681,7 +681,7 @@
       {
         "id": "pvuu503",
         "ref": "Pokémon/1-Tepig 9cm(637)",
-        "name": "Tepig 9cm",
+        "name": "Tepig",
         "price": 6690,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/0c3fa6133d5ed3e148c0-0.webp",
         "images": [
@@ -693,7 +693,7 @@
       {
         "id": "pxzc21z",
         "ref": "Pokémon/1-Snivy 9cm(574)",
-        "name": "Snivy 9cm",
+        "name": "Snivy",
         "price": 6490,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/d0a94474c2162491939c-0.webp",
         "images": [
@@ -741,7 +741,7 @@
       {
         "id": "pbluxdu",
         "ref": "Pokémon/1-Chespin 10cm(572)",
-        "name": "Chespin 10cm",
+        "name": "Chespin",
         "price": 6090,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/c011427516a9e2b027b4-0.webp",
         "images": [
@@ -753,7 +753,7 @@
       {
         "id": "pdj4fri",
         "ref": "Pokémon/1-Fennekin 6cm(614)",
-        "name": "Fennekin 6cm",
+        "name": "Fennekin",
         "price": 6090,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/778b251c03cccaf82e15-0.webp",
         "images": [
@@ -765,7 +765,7 @@
       {
         "id": "plc61qn",
         "ref": "Pokémon/1-Froakie 8cm(694)",
-        "name": "Froakie 8cm",
+        "name": "Froakie",
         "price": 7190,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/46266e61a96ad09c6111-0.webp",
         "images": [
@@ -813,7 +813,7 @@
       {
         "id": "puejdjr",
         "ref": "Pokémon/1-Flareon 7cm(534)",
-        "name": "Flareon 7cm",
+        "name": "Flareon",
         "price": 6190,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/84d1fe3fc0e40946b78d-0.webp",
         "images": [
@@ -825,7 +825,7 @@
       {
         "id": "pa761pc",
         "ref": "Pokémon/1-Vaporeon 8cm(502)",
-        "name": "Vaporeon 8cm",
+        "name": "Vaporeon",
         "price": 5990,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/ccfb53d97c7deb1ee2fe-0.webp",
         "images": [
@@ -837,7 +837,7 @@
       {
         "id": "pm6kghv",
         "ref": "Pokémon/1-Jolteon 6cm(531)",
-        "name": "Jolteon 6cm",
+        "name": "Jolteon",
         "price": 6190,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/f18a5ce1e69991729b75-0.webp",
         "images": [
@@ -884,7 +884,7 @@
       {
         "id": "puehnh6",
         "ref": "Pokémon/1-Umbreon 8cm(555)",
-        "name": "Umbreon 8cm",
+        "name": "Umbreon",
         "price": 6390,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/7016e0391976b9134e75-0.webp",
         "images": [
@@ -896,7 +896,7 @@
       {
         "id": "pv08gpf",
         "ref": "Pokémon/1-Espeon 10cm(515)",
-        "name": "Espeon 10cm",
+        "name": "Espeon",
         "price": 6190,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/32e6a74804724a3d62a8-0.webp",
         "images": [
@@ -943,7 +943,7 @@
       {
         "id": "pkjwnyy",
         "ref": "Pokémon/1-Glaceon 9cm(531)",
-        "name": "Glaceon 9cm",
+        "name": "Glaceon",
         "price": 6390,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/7dc1467d001575164d45-0.webp",
         "images": [
@@ -955,7 +955,7 @@
       {
         "id": "p2ch95f",
         "ref": "Pokémon/1-Leafeon 9cm(463)",
-        "name": "Leafeon 9cm",
+        "name": "Leafeon",
         "price": 5290,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/6247c334a99b19c625d2-0.webp",
         "images": [
@@ -1009,7 +1009,7 @@
       {
         "id": "pv08gpf",
         "ref": "Pokémon/1-Espeon 10cm(515)",
-        "name": "Espeon 10cm",
+        "name": "Espeon",
         "price": 6190,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/32e6a74804724a3d62a8-0.webp",
         "images": [
@@ -1021,7 +1021,7 @@
       {
         "id": "puejdjr",
         "ref": "Pokémon/1-Flareon 7cm(534)",
-        "name": "Flareon 7cm",
+        "name": "Flareon",
         "price": 6190,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/84d1fe3fc0e40946b78d-0.webp",
         "images": [
@@ -1033,7 +1033,7 @@
       {
         "id": "pkjwnyy",
         "ref": "Pokémon/1-Glaceon 9cm(531)",
-        "name": "Glaceon 9cm",
+        "name": "Glaceon",
         "price": 6390,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/7dc1467d001575164d45-0.webp",
         "images": [
@@ -1045,7 +1045,7 @@
       {
         "id": "pm6kghv",
         "ref": "Pokémon/1-Jolteon 6cm(531)",
-        "name": "Jolteon 6cm",
+        "name": "Jolteon",
         "price": 6190,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/f18a5ce1e69991729b75-0.webp",
         "images": [
@@ -1057,7 +1057,7 @@
       {
         "id": "p2ch95f",
         "ref": "Pokémon/1-Leafeon 9cm(463)",
-        "name": "Leafeon 9cm",
+        "name": "Leafeon",
         "price": 5290,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/6247c334a99b19c625d2-0.webp",
         "images": [
@@ -1069,7 +1069,7 @@
       {
         "id": "pbug7z6",
         "ref": "Pokémon/1-Sylveon 9cm(459)",
-        "name": "Sylveon 9cm",
+        "name": "Sylveon",
         "price": 5490,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/50f4d12a7a800ad36c2b-0.webp",
         "images": [
@@ -1081,7 +1081,7 @@
       {
         "id": "puehnh6",
         "ref": "Pokémon/1-Umbreon 8cm(555)",
-        "name": "Umbreon 8cm",
+        "name": "Umbreon",
         "price": 6390,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/7016e0391976b9134e75-0.webp",
         "images": [
@@ -1093,7 +1093,7 @@
       {
         "id": "pa761pc",
         "ref": "Pokémon/1-Vaporeon 8cm(502)",
-        "name": "Vaporeon 8cm",
+        "name": "Vaporeon",
         "price": 5990,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/ccfb53d97c7deb1ee2fe-0.webp",
         "images": [
@@ -1105,7 +1105,7 @@
       {
         "id": "phhrd4w",
         "ref": "Pokémon/1-Eevee 8cm(533)",
-        "name": "Eevee 8cm",
+        "name": "Eevee",
         "price": 6090,
         "mainImage": "https://pixchile.github.io/pix-guias/catalogo/8220483f707795d8bd4c-0.webp",
         "images": [
@@ -1272,6 +1272,7 @@
     "specs": [
       "Piezas: 1447",
       "Tiempo de Armado: 5 hora(s)",
+      "Medidas: 11.9 × 22.4 × 6.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -1302,6 +1303,7 @@
     "specs": [
       "Piezas: 1447",
       "Tiempo de Armado: 5 hora(s)",
+      "Medidas: 11.9 × 22.4 × 6.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -1333,6 +1335,7 @@
     "specs": [
       "Piezas: 1318",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 44.8 × 3.5 × 14.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -1364,6 +1367,7 @@
     "specs": [
       "Piezas: 1318",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 44.8 × 3.5 × 14.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -1395,6 +1399,7 @@
     "specs": [
       "Piezas: 1318",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 44.8 × 3.5 × 14.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -1426,6 +1431,7 @@
     "specs": [
       "Piezas: 1318",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 44.8 × 3.5 × 14.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -1457,6 +1463,7 @@
     "specs": [
       "Piezas: 1318",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 44.8 × 3.5 × 14.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -1488,6 +1495,7 @@
     "specs": [
       "Piezas: 1318",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 44.8 × 3.5 × 14.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -1519,6 +1527,7 @@
     "specs": [
       "Piezas: 1318",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 44.8 × 3.5 × 14.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -1550,6 +1559,7 @@
     "specs": [
       "Piezas: 1318",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 44.8 × 3.5 × 14.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -1581,6 +1591,7 @@
     "specs": [
       "Piezas: 1318",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 44.8 × 3.5 × 14.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -1612,6 +1623,7 @@
     "specs": [
       "Piezas: 1318",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 44.8 × 3.5 × 14.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -1643,6 +1655,7 @@
     "specs": [
       "Piezas: 1318",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 44.8 × 3.5 × 14.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -1674,6 +1687,7 @@
     "specs": [
       "Piezas: 1318",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 44.8 × 3.5 × 14.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -1705,6 +1719,7 @@
     "specs": [
       "Piezas: 1318",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 44.8 × 3.5 × 14.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -1736,6 +1751,7 @@
     "specs": [
       "Piezas: 1318",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 44.8 × 3.5 × 14.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -1767,6 +1783,7 @@
     "specs": [
       "Piezas: 1318",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 44.8 × 3.5 × 14.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -1798,6 +1815,7 @@
     "specs": [
       "Piezas: 1318",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 44.8 × 3.5 × 14.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -1829,6 +1847,7 @@
     "specs": [
       "Piezas: 1318",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 44.8 × 3.5 × 14.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -1860,6 +1879,7 @@
     "specs": [
       "Piezas: 1318",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 44.8 × 3.5 × 14.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -1868,7 +1888,7 @@
     "id": "ph480lj",
     "ref": "Pokémon/1-Absol 9cm(598)",
     "slug": "absol-9cm",
-    "name": "Absol 9cm",
+    "name": "Absol",
     "kitId": "0669c555f99fe5fac0c6",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -1888,10 +1908,11 @@
     "pieces": 597,
     "buildHours": 2,
     "price": 7190,
-    "description": "Arma tu figura de Absol 9cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Absol con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 597",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 11.2 × 12.6 × 9 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -1923,6 +1944,7 @@
     "specs": [
       "Piezas: 1080",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 7.7 × 14 × 14 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -1954,6 +1976,7 @@
     "specs": [
       "Piezas: 1080",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 7.7 × 14 × 14 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -1985,6 +2008,7 @@
     "specs": [
       "Piezas: 1080",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 7.7 × 14 × 14 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -2016,6 +2040,7 @@
     "specs": [
       "Piezas: 1080",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 7.7 × 14 × 14 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -2047,6 +2072,7 @@
     "specs": [
       "Piezas: 1080",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 7.7 × 14 × 14 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -2078,6 +2104,7 @@
     "specs": [
       "Piezas: 1080",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 7.7 × 14 × 14 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -2109,6 +2136,7 @@
     "specs": [
       "Piezas: 1080",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 7.7 × 14 × 14 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -2140,6 +2168,7 @@
     "specs": [
       "Piezas: 1080",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 7.7 × 14 × 14 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -2171,6 +2200,7 @@
     "specs": [
       "Piezas: 1080",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 7.7 × 14 × 14 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -2202,6 +2232,7 @@
     "specs": [
       "Piezas: 1080",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 7.7 × 14 × 14 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -2233,6 +2264,7 @@
     "specs": [
       "Piezas: 1080",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 7.7 × 14 × 14 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -2264,6 +2296,7 @@
     "specs": [
       "Piezas: 1080",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 7.7 × 14 × 14 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -2295,6 +2328,7 @@
     "specs": [
       "Piezas: 1080",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 7.7 × 14 × 14 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -2326,6 +2360,7 @@
     "specs": [
       "Piezas: 1080",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 7.7 × 14 × 14 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -2334,7 +2369,7 @@
     "id": "p8vb1vp",
     "ref": "Pokémon/1-Ampharos 12cm(556)",
     "slug": "ampharos-12cm",
-    "name": "Ampharos 12cm",
+    "name": "Ampharos",
     "kitId": "d3ba05bf48f0b2abb30e",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -2354,10 +2389,11 @@
     "pieces": 562,
     "buildHours": 2,
     "price": 6790,
-    "description": "Arma tu figura de Ampharos 12cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Ampharos con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 562",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 10.5 × 13.3 × 11.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -2366,7 +2402,7 @@
     "id": "pmcr3v9",
     "ref": "Pokémon/1-Arceus 9cm(578)",
     "slug": "arceus-9cm",
-    "name": "Arceus 9cm",
+    "name": "Arceus",
     "kitId": "dd8ea960e4dfd3d353a4",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -2386,10 +2422,11 @@
     "pieces": 576,
     "buildHours": 2,
     "price": 6990,
-    "description": "Arma tu figura de Arceus 9cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Arceus con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 576",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 7.7 × 14 × 8.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -2421,6 +2458,7 @@
     "specs": [
       "Piezas: 1332",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 8.4 × 8.4 × 24 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -2452,6 +2490,38 @@
     "specs": [
       "Piezas: 1336",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 8.4 × 8.4 × 24 cm (ancho × fondo × alto)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-2ad2f82c59fb7405c250",
+    "ref": "kit/2ad2f82c59fb7405c250",
+    "slug": "kit-2ad2f82c59fb7405c250",
+    "name": "Aura",
+    "kitId": "2ad2f82c59fb7405c250",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "General"
+    ],
+    "category": "General",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/a2c821a5c3e460b23a0a-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/a2c821a5c3e460b23a0a-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/a2c821a5c3e460b23a0a-0.webp",
+    "pieces": 692,
+    "buildHours": 2,
+    "price": 8390,
+    "description": "Arma tu figura de Aura con este kit de magickblocks General. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 692",
+      "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 9.8 × 7 × 10.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -2460,7 +2530,7 @@
     "id": "p2y1m8w",
     "ref": "Otros/1-Barbilla Roja 16cm(863)",
     "slug": "barbilla-roja-16cm",
-    "name": "Barbilla Roja 16cm",
+    "name": "Barbilla Roja",
     "kitId": "43d611fb8c12465a43ca",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -2478,10 +2548,11 @@
     "pieces": 790,
     "buildHours": 3,
     "price": 9490,
-    "description": "Arma tu figura de Barbilla Roja 16cm con este kit de magickblocks Televisión. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Barbilla Roja con este kit de magickblocks Televisión. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 790",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 10.5 × 6.3 × 15.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -2490,7 +2561,7 @@
     "id": "pt4omxt",
     "ref": "Pokémon/1-Blastoise 12cm(1444)",
     "slug": "blastoise-12cm",
-    "name": "Blastoise 12cm",
+    "name": "Blastoise",
     "kitId": "d875e6ac644742982929",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -2503,17 +2574,18 @@
     "isVariable": false,
     "allVariants": [],
     "images": [
-      "https://pixchile.github.io/pix-guias/catalogo/27f4c641f3eaa51cf7ba-0.webp",
-      "https://pixchile.github.io/pix-guias/catalogo/27f4c641f3eaa51cf7ba-1.webp"
+      "https://pixchile.github.io/pix-guias/catalogo/39eecdcadd8860d0dd30-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/39eecdcadd8860d0dd30-1.webp"
     ],
-    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/27f4c641f3eaa51cf7ba-0.webp",
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/39eecdcadd8860d0dd30-0.webp",
     "pieces": 1404,
     "buildHours": 5,
     "price": 16890,
-    "description": "Arma tu figura de Blastoise 12cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Blastoise con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 1404",
       "Tiempo de Armado: 5 hora(s)",
+      "Medidas: 14 × 14.7 × 12 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -2546,6 +2618,7 @@
     "specs": [
       "Piezas: 818",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 12.6 × 12.6 × 7.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -2578,6 +2651,7 @@
     "specs": [
       "Piezas: 777",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 11.2 × 8.4 × 8 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -2610,6 +2684,7 @@
     "specs": [
       "Piezas: 816",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 12.6 × 12.6 × 7.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -2642,6 +2717,7 @@
     "specs": [
       "Piezas: 816",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 10.5 × 16.8 × 11.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -2674,6 +2750,7 @@
     "specs": [
       "Piezas: 816",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 10.5 × 16.8 × 11.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -2706,6 +2783,7 @@
     "specs": [
       "Piezas: 818",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 12.6 × 12.6 × 7.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -2738,6 +2816,7 @@
     "specs": [
       "Piezas: 778",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 11.2 × 8.4 × 8 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -2770,6 +2849,7 @@
     "specs": [
       "Piezas: 810",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 12.6 × 12.6 × 7.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -2802,6 +2882,7 @@
     "specs": [
       "Piezas: 778",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 11.2 × 8.4 × 8 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -2834,6 +2915,7 @@
     "specs": [
       "Piezas: 809",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 9.8 × 7.7 × 9 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -2866,6 +2948,7 @@
     "specs": [
       "Piezas: 778",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 11.2 × 8.4 × 8 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -2898,6 +2981,7 @@
     "specs": [
       "Piezas: 809",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 9.8 × 7.7 × 9 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -2930,6 +3014,7 @@
     "specs": [
       "Piezas: 816",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 10.5 × 16.8 × 11.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -2962,6 +3047,7 @@
     "specs": [
       "Piezas: 816",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 10.5 × 16.8 × 11.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -2994,6 +3080,7 @@
     "specs": [
       "Piezas: 817",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 12.6 × 12.6 × 7.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -3026,6 +3113,7 @@
     "specs": [
       "Piezas: 778",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 11.2 × 8.4 × 8 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -3058,6 +3146,7 @@
     "specs": [
       "Piezas: 816",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 10.5 × 16.8 × 11.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -3090,6 +3179,7 @@
     "specs": [
       "Piezas: 809",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 9.8 × 7.7 × 9 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -3122,6 +3212,7 @@
     "specs": [
       "Piezas: 816",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 10.5 × 16.8 × 11.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -3154,6 +3245,7 @@
     "specs": [
       "Piezas: 809",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 9.8 × 7.7 × 9 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -3186,6 +3278,7 @@
     "specs": [
       "Piezas: 778",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 11.2 × 8.4 × 8 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -3218,6 +3311,38 @@
     "specs": [
       "Piezas: 817",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 12.6 × 12.6 × 7.5 cm (ancho × fondo × alto)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-8bd2a90e8a20b629476e",
+    "ref": "kit/8bd2a90e8a20b629476e",
+    "slug": "kit-8bd2a90e8a20b629476e",
+    "name": "Broly",
+    "kitId": "8bd2a90e8a20b629476e",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "General"
+    ],
+    "category": "General",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/ac53c320f08af9415e0d-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/ac53c320f08af9415e0d-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/ac53c320f08af9415e0d-0.webp",
+    "pieces": 838,
+    "buildHours": 3,
+    "price": 10090,
+    "description": "Arma tu figura de Broly con este kit de magickblocks General. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 838",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 9.8 × 9.8 × 12 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -3226,7 +3351,7 @@
     "id": "pubhgvi",
     "ref": "Pokémon/1-Browt 11cm(654)",
     "slug": "browt-11cm",
-    "name": "Browt 11cm",
+    "name": "Browt",
     "kitId": "db4be81ef6fc2827c546",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -3246,10 +3371,42 @@
     "pieces": 565,
     "buildHours": 2,
     "price": 6790,
-    "description": "Arma tu figura de Browt 11cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Browt con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 565",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 9.1 × 9.1 × 11 cm (ancho × fondo × alto)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-4381bc94cefd7139aaa1",
+    "ref": "kit/4381bc94cefd7139aaa1",
+    "slug": "kit-4381bc94cefd7139aaa1",
+    "name": "Bruno",
+    "kitId": "4381bc94cefd7139aaa1",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "General"
+    ],
+    "category": "General",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/aee4a7f6939e19598a04-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/aee4a7f6939e19598a04-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/aee4a7f6939e19598a04-0.webp",
+    "pieces": 606,
+    "buildHours": 2,
+    "price": 7290,
+    "description": "Arma tu figura de Bruno con este kit de magickblocks General. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 606",
+      "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 9.1 × 7.7 × 10.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -3258,7 +3415,7 @@
     "id": "p5rgbf1",
     "ref": "Pokémon/1-Buizel 9cm(510)",
     "slug": "buizel-9cm",
-    "name": "Buizel 9cm",
+    "name": "Buizel",
     "kitId": "cc0f7f115272cc0a9299",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -3278,10 +3435,11 @@
     "pieces": 510,
     "buildHours": 2,
     "price": 6190,
-    "description": "Arma tu figura de Buizel 9cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Buizel con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 510",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 9.1 × 11.9 × 8.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -3290,7 +3448,7 @@
     "id": "py9nket",
     "ref": "Pokémon/1-Bulbasaur 6cm(500)",
     "slug": "bulbasaur-6cm",
-    "name": "Bulbasaur 6cm",
+    "name": "Bulbasaur",
     "kitId": "130c505f4b5107e46e68",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -3310,10 +3468,11 @@
     "pieces": 492,
     "buildHours": 2,
     "price": 5990,
-    "description": "Arma tu figura de Bulbasaur 6cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Bulbasaur con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 492",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 7 × 10.5 × 6 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -3345,6 +3504,7 @@
     "specs": [
       "Piezas: 1239",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 9.8 × 13.3 × 10 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -3376,6 +3536,7 @@
     "specs": [
       "Piezas: 1239",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 9.8 × 13.3 × 10 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -3407,6 +3568,7 @@
     "specs": [
       "Piezas: 1239",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 9.8 × 13.3 × 10 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -3438,6 +3600,7 @@
     "specs": [
       "Piezas: 1239",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 9.8 × 13.3 × 10 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -3469,6 +3632,7 @@
     "specs": [
       "Piezas: 1239",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 9.8 × 13.3 × 10 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -3500,6 +3664,7 @@
     "specs": [
       "Piezas: 1239",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 9.8 × 13.3 × 10 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -3531,6 +3696,7 @@
     "specs": [
       "Piezas: 1239",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 9.8 × 13.3 × 10 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -3562,6 +3728,7 @@
     "specs": [
       "Piezas: 1239",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 9.8 × 13.3 × 10 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -3593,6 +3760,7 @@
     "specs": [
       "Piezas: 1239",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 9.8 × 13.3 × 10 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -3624,6 +3792,7 @@
     "specs": [
       "Piezas: 1239",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 9.8 × 13.3 × 10 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -3655,6 +3824,7 @@
     "specs": [
       "Piezas: 1239",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 9.8 × 13.3 × 10 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -3686,6 +3856,7 @@
     "specs": [
       "Piezas: 1239",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 9.8 × 13.3 × 10 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -3717,6 +3888,7 @@
     "specs": [
       "Piezas: 1239",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 9.8 × 13.3 × 10 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -3748,6 +3920,7 @@
     "specs": [
       "Piezas: 1239",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 9.8 × 13.3 × 10 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -3779,6 +3952,7 @@
     "specs": [
       "Piezas: 1239",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 9.8 × 13.3 × 10 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -3810,6 +3984,7 @@
     "specs": [
       "Piezas: 1239",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 9.8 × 13.3 × 10 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -3841,6 +4016,7 @@
     "specs": [
       "Piezas: 1239",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 9.8 × 13.3 × 10 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -3872,6 +4048,7 @@
     "specs": [
       "Piezas: 1239",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 9.8 × 13.3 × 10 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -3903,6 +4080,7 @@
     "specs": [
       "Piezas: 1239",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 9.8 × 13.3 × 10 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -3934,6 +4112,7 @@
     "specs": [
       "Piezas: 1239",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 9.8 × 13.3 × 10 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -3965,6 +4144,7 @@
     "specs": [
       "Piezas: 1239",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 9.8 × 13.3 × 10 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -3996,6 +4176,7 @@
     "specs": [
       "Piezas: 1239",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 9.8 × 13.3 × 10 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -4027,6 +4208,7 @@
     "specs": [
       "Piezas: 1239",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 9.8 × 13.3 × 10 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -4058,6 +4240,7 @@
     "specs": [
       "Piezas: 1239",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 9.8 × 13.3 × 10 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -4066,7 +4249,7 @@
     "id": "puurjcp",
     "ref": "Pokémon/1-Carterpie 9cm(530)",
     "slug": "carterpie-9cm",
-    "name": "Carterpie 9cm",
+    "name": "Caterpie",
     "kitId": "8826913e9f2ef0dac146",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -4086,10 +4269,11 @@
     "pieces": 530,
     "buildHours": 2,
     "price": 6390,
-    "description": "Arma tu figura de Carterpie 9cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Caterpie con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 530",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 6.3 × 11.9 × 8.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -4098,7 +4282,7 @@
     "id": "pkaqzqq",
     "ref": "Dragon Ball/1-Perfect Cell(490)",
     "slug": "perfect-cell",
-    "name": "Perfect Cell",
+    "name": "Cell Perfecto",
     "kitId": "0a67241766030aa80036",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -4117,10 +4301,11 @@
     "pieces": 490,
     "buildHours": 2,
     "price": 5890,
-    "description": "Arma tu figura de Perfect Cell con este kit de magickblocks Dragon Ball. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Cell Perfecto con este kit de magickblocks Dragon Ball. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 490",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 8.4 × 6.3 × 12 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -4129,7 +4314,7 @@
     "id": "pfvkb7p",
     "ref": "Pokémon/1-Charizard 10cm(1297)",
     "slug": "charizard-10cm",
-    "name": "Charizard 10cm",
+    "name": "Charizard",
     "kitId": "5a72d38737ead157d6b7",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -4149,10 +4334,11 @@
     "pieces": 1711,
     "buildHours": 6,
     "price": 20590,
-    "description": "Arma tu figura de Charizard 10cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Charizard con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 1711",
       "Tiempo de Armado: 6 hora(s)",
+      "Medidas: 19.6 × 20.3 × 16 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -4183,6 +4369,7 @@
     "specs": [
       "Piezas: 1177",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 11.9 × 6.3 × 16 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -4191,7 +4378,7 @@
     "id": "pi1msfv",
     "ref": "Otros/1-Charlie 9cm(506)",
     "slug": "charlie-9cm",
-    "name": "Charlie 9cm",
+    "name": "Charlie",
     "kitId": "9909fcc2e7c1e9f34112",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -4209,10 +4396,11 @@
     "pieces": 512,
     "buildHours": 2,
     "price": 6190,
-    "description": "Arma tu figura de Charlie 9cm con este kit de magickblocks General. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Charlie con este kit de magickblocks General. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 512",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 8.4 × 7 × 9 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -4221,7 +4409,7 @@
     "id": "pcl37fz",
     "ref": "Pokémon/1-Charmander 7cm(435)",
     "slug": "charmander-7cm",
-    "name": "Charmander 7cm",
+    "name": "Charmander",
     "kitId": "70879e4dd139dbdb2ef3",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -4241,10 +4429,11 @@
     "pieces": 445,
     "buildHours": 1,
     "price": 5390,
-    "description": "Arma tu figura de Charmander 7cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Charmander con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 445",
       "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 9.1 × 9.8 × 7 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -4275,6 +4464,7 @@
     "specs": [
       "Piezas: 469",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 6.3 × 5.6 × 10.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -4283,7 +4473,7 @@
     "id": "pbluxdu",
     "ref": "Pokémon/1-Chespin 10cm(572)",
     "slug": "chespin-10cm",
-    "name": "Chespin 10cm",
+    "name": "Chespin",
     "kitId": "351f725b6a9120895784",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -4303,10 +4493,11 @@
     "pieces": 505,
     "buildHours": 2,
     "price": 6090,
-    "description": "Arma tu figura de Chespin 10cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Chespin con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 505",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 11.2 × 9.1 × 9.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -4315,7 +4506,7 @@
     "id": "p4shuuy",
     "ref": "Pokémon/1-Chikorita 7cm(516)",
     "slug": "chikorita-7cm",
-    "name": "Chikorita 7cm",
+    "name": "Chikorita",
     "kitId": "ef365170da2710fbc97f",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -4335,10 +4526,11 @@
     "pieces": 510,
     "buildHours": 2,
     "price": 6190,
-    "description": "Arma tu figura de Chikorita 7cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Chikorita con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 510",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 7 × 11.2 × 7 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -4347,7 +4539,7 @@
     "id": "pl6fvxc",
     "ref": "Pokémon/1-Chimchar 9cm(432)",
     "slug": "chimchar-9cm",
-    "name": "Chimchar 9cm",
+    "name": "Chimchar",
     "kitId": "7d15ddccfad05aa7e8a2",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -4367,10 +4559,11 @@
     "pieces": 448,
     "buildHours": 1,
     "price": 5390,
-    "description": "Arma tu figura de Chimchar 9cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Chimchar con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 448",
       "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 11.2 × 9.8 × 8.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -4402,6 +4595,7 @@
     "specs": [
       "Piezas: 770",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 9.8 × 13.3 × 9.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -4410,7 +4604,7 @@
     "id": "ptdk9h5",
     "ref": "Pokémon/1-Cyndaquil 7cm(524)",
     "slug": "cyndaquil-7cm",
-    "name": "Cyndaquil 7cm",
+    "name": "Cyndaquil",
     "kitId": "3525f74b4a5c602949fb",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -4430,10 +4624,42 @@
     "pieces": 493,
     "buildHours": 2,
     "price": 5990,
-    "description": "Arma tu figura de Cyndaquil 7cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Cyndaquil con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 493",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 7.7 × 12.6 × 6.5 cm (ancho × fondo × alto)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-cae8a9a566c8777b1cf5",
+    "ref": "kit/cae8a9a566c8777b1cf5",
+    "slug": "kit-cae8a9a566c8777b1cf5",
+    "name": "Dawn",
+    "kitId": "cae8a9a566c8777b1cf5",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "General"
+    ],
+    "category": "General",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/d50311b41499633a9454-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/d50311b41499633a9454-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/d50311b41499633a9454-0.webp",
+    "pieces": 638,
+    "buildHours": 2,
+    "price": 7690,
+    "description": "Arma tu figura de Dawn con este kit de magickblocks General. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 638",
+      "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 8.4 × 7 × 9.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -4464,6 +4690,7 @@
     "specs": [
       "Piezas: 760",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 9.8 × 4.9 × 15 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -4472,7 +4699,7 @@
     "id": "phhrd4w",
     "ref": "Pokémon/1-Eevee 8cm(533)",
     "slug": "eevee-8cm",
-    "name": "Eevee 8cm",
+    "name": "Eevee",
     "kitId": "f5d3aa819e4f0ad2f367",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -4492,10 +4719,11 @@
     "pieces": 503,
     "buildHours": 2,
     "price": 6090,
-    "description": "Arma tu figura de Eevee 8cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Eevee con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 503",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 10.5 × 11.9 × 7.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -4528,6 +4756,7 @@
     "specs": [
       "Piezas: 2427",
       "Tiempo de Armado: 8 hora(s)",
+      "Medidas: 21 × 14 × 24 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -4536,7 +4765,7 @@
     "id": "pv08gpf",
     "ref": "Pokémon/1-Espeon 10cm(515)",
     "slug": "espeon-10cm",
-    "name": "Espeon 10cm",
+    "name": "Espeon",
     "kitId": "923df43417188a007f62",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -4556,10 +4785,11 @@
     "pieces": 509,
     "buildHours": 2,
     "price": 6190,
-    "description": "Arma tu figura de Espeon 10cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Espeon con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 509",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 6.3 × 13.3 × 9.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -4590,6 +4820,7 @@
     "specs": [
       "Piezas: 980",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 14 × 11.2 × 16 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -4598,7 +4829,7 @@
     "id": "pdj4fri",
     "ref": "Pokémon/1-Fennekin 6cm(614)",
     "slug": "fennekin-6cm",
-    "name": "Fennekin 6cm",
+    "name": "Fennekin",
     "kitId": "ef5dc41e4d266d200a29",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -4618,10 +4849,11 @@
     "pieces": 504,
     "buildHours": 2,
     "price": 6090,
-    "description": "Arma tu figura de Fennekin 6cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Fennekin con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 504",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 11.9 × 11.2 × 8 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -4630,7 +4862,7 @@
     "id": "puejdjr",
     "ref": "Pokémon/1-Flareon 7cm(534)",
     "slug": "flareon-7cm",
-    "name": "Flareon 7cm",
+    "name": "Flareon",
     "kitId": "8ab26a6f45f6083e85fd",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -4650,10 +4882,11 @@
     "pieces": 514,
     "buildHours": 2,
     "price": 6190,
-    "description": "Arma tu figura de Flareon 7cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Flareon con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 514",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 6.3 × 12.6 × 7 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -4662,7 +4895,7 @@
     "id": "pvgg5jh",
     "ref": "Pokémon/1-Flygon 9cm(486)",
     "slug": "flygon-9cm",
-    "name": "Flygon 9cm",
+    "name": "Flygon",
     "kitId": "e125d9c8d0fec12e2f2d",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -4682,10 +4915,11 @@
     "pieces": 494,
     "buildHours": 2,
     "price": 5990,
-    "description": "Arma tu figura de Flygon 9cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Flygon con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 494",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 12.6 × 16.1 × 8.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -4694,7 +4928,7 @@
     "id": "plc61qn",
     "ref": "Pokémon/1-Froakie 8cm(694)",
     "slug": "froakie-8cm",
-    "name": "Froakie 8cm",
+    "name": "Froakie",
     "kitId": "0ba048d37c1820bc219f",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -4714,10 +4948,11 @@
     "pieces": 598,
     "buildHours": 2,
     "price": 7190,
-    "description": "Arma tu figura de Froakie 8cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Froakie con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 598",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 11.9 × 8.4 × 8 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -4726,7 +4961,7 @@
     "id": "pqetpv0",
     "ref": "Pokémon/1-Fuecoco 9cm(572)",
     "slug": "fuecoco-9cm",
-    "name": "Fuecoco 9cm",
+    "name": "Fuecoco",
     "kitId": "9215c6be8921d3b4f363",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -4746,10 +4981,11 @@
     "pieces": 479,
     "buildHours": 2,
     "price": 5790,
-    "description": "Arma tu figura de Fuecoco 9cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Fuecoco con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 479",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 7.7 × 11.2 × 9 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -4781,6 +5017,7 @@
     "specs": [
       "Piezas: 770",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 9.8 × 13.3 × 9.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -4812,6 +5049,7 @@
     "specs": [
       "Piezas: 930",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 9.1 × 11.2 × 12 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -4843,6 +5081,7 @@
     "specs": [
       "Piezas: 930",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 9.1 × 11.2 × 12 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -4874,6 +5113,7 @@
     "specs": [
       "Piezas: 926",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 9.1 × 11.2 × 12 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -4905,6 +5145,7 @@
     "specs": [
       "Piezas: 930",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 9.1 × 11.2 × 12 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -4936,6 +5177,7 @@
     "specs": [
       "Piezas: 930",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 9.1 × 11.2 × 12 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -4967,6 +5209,7 @@
     "specs": [
       "Piezas: 930",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 9.1 × 11.2 × 12 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -4998,6 +5241,7 @@
     "specs": [
       "Piezas: 930",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 9.1 × 11.2 × 12 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -5029,6 +5273,7 @@
     "specs": [
       "Piezas: 930",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 9.1 × 11.2 × 12 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -5060,6 +5305,7 @@
     "specs": [
       "Piezas: 930",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 9.1 × 11.2 × 12 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -5068,7 +5314,7 @@
     "id": "pz3ro8v",
     "ref": "Pokémon/1-Gecqua 9cm(757)",
     "slug": "gecqua-9cm",
-    "name": "Gecqua 9cm",
+    "name": "Gecqua",
     "kitId": "5670085b5c43961e5c96",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -5088,10 +5334,11 @@
     "pieces": 660,
     "buildHours": 2,
     "price": 7990,
-    "description": "Arma tu figura de Gecqua 9cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Gecqua con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 660",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 12.6 × 11.9 × 9 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -5100,7 +5347,7 @@
     "id": "pkjwnyy",
     "ref": "Pokémon/1-Glaceon 9cm(531)",
     "slug": "glaceon-9cm",
-    "name": "Glaceon 9cm",
+    "name": "Glaceon",
     "kitId": "948d0191be97cc092092",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -5120,10 +5367,11 @@
     "pieces": 525,
     "buildHours": 2,
     "price": 6390,
-    "description": "Arma tu figura de Glaceon 9cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Glaceon con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 525",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 7.7 × 12.6 × 9 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -5155,6 +5403,7 @@
     "specs": [
       "Piezas: 620",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 8.4 × 4.9 × 14.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -5186,6 +5435,7 @@
     "specs": [
       "Piezas: 584",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 12.6 × 10.5 × 9.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -5217,6 +5467,7 @@
     "specs": [
       "Piezas: 232",
       "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 4.9 × 4.9 × 8.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -5225,7 +5476,7 @@
     "id": "p1cye7i",
     "ref": "Dragon Ball/1-Goku Niño(616)",
     "slug": "goku-nino",
-    "name": "Goku Niño",
+    "name": "Goku Nino",
     "kitId": "5de8373b6d84df2cb21b",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -5244,10 +5495,11 @@
     "pieces": 614,
     "buildHours": 2,
     "price": 7390,
-    "description": "Arma tu figura de Goku Niño con este kit de magickblocks Dragon Ball. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Goku Nino con este kit de magickblocks Dragon Ball. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 614",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 13.3 × 12.6 × 9.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -5256,7 +5508,7 @@
     "id": "p20b7zi",
     "ref": "Dragon Ball/1-Black Goku Rosé(509)",
     "slug": "black-goku-rose",
-    "name": "Black Goku Rosé",
+    "name": "Goku Rose",
     "kitId": "5920d18c15bece2f54a2",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -5275,10 +5527,11 @@
     "pieces": 509,
     "buildHours": 2,
     "price": 6190,
-    "description": "Arma tu figura de Black Goku Rosé con este kit de magickblocks Dragon Ball. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Goku Rose con este kit de magickblocks Dragon Ball. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 509",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 10.5 × 7.7 × 12.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -5287,7 +5540,7 @@
     "id": "pf0ngtb",
     "ref": "Pokémon/1-Grookey 9cm(599)",
     "slug": "grookey-9cm",
-    "name": "Grookey 9cm",
+    "name": "Grookey",
     "kitId": "99fdb20e8607a5cf141c",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -5307,10 +5560,11 @@
     "pieces": 593,
     "buildHours": 2,
     "price": 7190,
-    "description": "Arma tu figura de Grookey 9cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Grookey con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 593",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 10.5 × 11.9 × 9 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -5319,7 +5573,7 @@
     "id": "pdwa0yf",
     "ref": "Pokémon/1-Growlithe 8cm(520)",
     "slug": "growlithe-8cm",
-    "name": "Growlithe 8cm",
+    "name": "Growlithe",
     "kitId": "f47928d41c6613ea21b2",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -5339,10 +5593,11 @@
     "pieces": 485,
     "buildHours": 2,
     "price": 5890,
-    "description": "Arma tu figura de Growlithe 8cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Growlithe con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 485",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 6.3 × 11.9 × 7.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -5351,7 +5606,7 @@
     "id": "phpmtc7",
     "ref": "Pokémon/1-Gyarado 22cm largo(1074)",
     "slug": "gyarado-22cm-largo",
-    "name": "Gyarado 22cm largo",
+    "name": "Gyarados",
     "kitId": "cda09ea1358425bb631b",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -5371,10 +5626,11 @@
     "pieces": 1126,
     "buildHours": 4,
     "price": 13590,
-    "description": "Arma tu figura de Gyarado 22cm largo con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Gyarados con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 1126",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 9.1 × 27.3 × 12 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -5405,6 +5661,69 @@
     "specs": [
       "Piezas: 766",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 9.8 × 9.8 × 8 cm (ancho × fondo × alto)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-e64c514429a1555627cf",
+    "ref": "kit/e64c514429a1555627cf",
+    "slug": "kit-e64c514429a1555627cf",
+    "name": "Hilbert",
+    "kitId": "e64c514429a1555627cf",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "General"
+    ],
+    "category": "General",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/1d75e346419469662909-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/1d75e346419469662909-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/1d75e346419469662909-0.webp",
+    "pieces": 632,
+    "buildHours": 2,
+    "price": 7590,
+    "description": "Arma tu figura de Hilbert con este kit de magickblocks General. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 632",
+      "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 9.8 × 9.1 × 10 cm (ancho × fondo × alto)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-08a78d884822b81c1459",
+    "ref": "kit/08a78d884822b81c1459",
+    "slug": "kit-08a78d884822b81c1459",
+    "name": "Hilda",
+    "kitId": "08a78d884822b81c1459",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "General"
+    ],
+    "category": "General",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/dde5f37cb2aecb64b06c-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/dde5f37cb2aecb64b06c-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/dde5f37cb2aecb64b06c-0.webp",
+    "pieces": 663,
+    "buildHours": 2,
+    "price": 7990,
+    "description": "Arma tu figura de Hilda con este kit de magickblocks General. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 663",
+      "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 8.4 × 9.8 × 10.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -5437,6 +5756,7 @@
     "specs": [
       "Piezas: 2875",
       "Tiempo de Armado: 10 hora(s)",
+      "Medidas: 18.9 × 19.6 × 8 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -5445,7 +5765,7 @@
     "id": "pm6kghv",
     "ref": "Pokémon/1-Jolteon 6cm(531)",
     "slug": "jolteon-6cm",
-    "name": "Jolteon 6cm",
+    "name": "Jolteon",
     "kitId": "c3d04a271c4693bc0f36",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -5465,10 +5785,11 @@
     "pieces": 513,
     "buildHours": 2,
     "price": 6190,
-    "description": "Arma tu figura de Jolteon 6cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Jolteon con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 513",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 7 × 11.2 × 6 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -5500,6 +5821,7 @@
     "specs": [
       "Piezas: 639",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 6.3 × 7 × 20 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -5531,6 +5853,7 @@
     "specs": [
       "Piezas: 390",
       "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 7.7 × 11.2 × 7 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -5562,6 +5885,7 @@
     "specs": [
       "Piezas: 724",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 11.9 × 6.3 × 14.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -5593,6 +5917,7 @@
     "specs": [
       "Piezas: 2950",
       "Tiempo de Armado: 10 hora(s)",
+      "Medidas: 19.6 × 16.1 × 32 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -5624,6 +5949,7 @@
     "specs": [
       "Piezas: 1447",
       "Tiempo de Armado: 5 hora(s)",
+      "Medidas: 11.9 × 22.4 × 6.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -5655,6 +5981,7 @@
     "specs": [
       "Piezas: 1447",
       "Tiempo de Armado: 5 hora(s)",
+      "Medidas: 11.9 × 22.4 × 6.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -5686,6 +6013,7 @@
     "specs": [
       "Piezas: 1447",
       "Tiempo de Armado: 5 hora(s)",
+      "Medidas: 11.9 × 22.4 × 6.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -5717,6 +6045,7 @@
     "specs": [
       "Piezas: 1447",
       "Tiempo de Armado: 5 hora(s)",
+      "Medidas: 11.9 × 22.4 × 6.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -5748,6 +6077,7 @@
     "specs": [
       "Piezas: 1447",
       "Tiempo de Armado: 5 hora(s)",
+      "Medidas: 11.9 × 22.4 × 6.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -5779,6 +6109,7 @@
     "specs": [
       "Piezas: 1447",
       "Tiempo de Armado: 5 hora(s)",
+      "Medidas: 11.9 × 22.4 × 6.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -5810,6 +6141,7 @@
     "specs": [
       "Piezas: 1447",
       "Tiempo de Armado: 5 hora(s)",
+      "Medidas: 11.9 × 22.4 × 6.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -5841,6 +6173,7 @@
     "specs": [
       "Piezas: 1447",
       "Tiempo de Armado: 5 hora(s)",
+      "Medidas: 11.9 × 22.4 × 6.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -5872,6 +6205,7 @@
     "specs": [
       "Piezas: 1447",
       "Tiempo de Armado: 5 hora(s)",
+      "Medidas: 11.9 × 22.4 × 6.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -5903,6 +6237,7 @@
     "specs": [
       "Piezas: 1447",
       "Tiempo de Armado: 5 hora(s)",
+      "Medidas: 11.9 × 22.4 × 6.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -5934,6 +6269,7 @@
     "specs": [
       "Piezas: 1447",
       "Tiempo de Armado: 5 hora(s)",
+      "Medidas: 11.9 × 22.4 × 6.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -5965,6 +6301,7 @@
     "specs": [
       "Piezas: 1447",
       "Tiempo de Armado: 5 hora(s)",
+      "Medidas: 11.9 × 22.4 × 6.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -5996,6 +6333,7 @@
     "specs": [
       "Piezas: 1447",
       "Tiempo de Armado: 5 hora(s)",
+      "Medidas: 11.9 × 22.4 × 6.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -6027,6 +6365,7 @@
     "specs": [
       "Piezas: 1447",
       "Tiempo de Armado: 5 hora(s)",
+      "Medidas: 11.9 × 22.4 × 6.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -6058,6 +6397,7 @@
     "specs": [
       "Piezas: 1447",
       "Tiempo de Armado: 5 hora(s)",
+      "Medidas: 11.9 × 22.4 × 6.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -6089,6 +6429,7 @@
     "specs": [
       "Piezas: 1447",
       "Tiempo de Armado: 5 hora(s)",
+      "Medidas: 11.9 × 22.4 × 6.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -6120,6 +6461,7 @@
     "specs": [
       "Piezas: 1447",
       "Tiempo de Armado: 5 hora(s)",
+      "Medidas: 11.9 × 22.4 × 6.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -6128,7 +6470,7 @@
     "id": "p166fc7",
     "ref": "Pokémon/1-Larvitar 9cm(424)",
     "slug": "larvitar-9cm",
-    "name": "Larvitar 9cm",
+    "name": "Larvitar",
     "kitId": "47f0d4f8c8c3f22102fa",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -6148,10 +6490,11 @@
     "pieces": 353,
     "buildHours": 1,
     "price": 4290,
-    "description": "Arma tu figura de Larvitar 9cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Larvitar con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 353",
       "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 7.7 × 8.4 × 8.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -6160,7 +6503,7 @@
     "id": "p2ch95f",
     "ref": "Pokémon/1-Leafeon 9cm(463)",
     "slug": "leafeon-9cm",
-    "name": "Leafeon 9cm",
+    "name": "Leafeon",
     "kitId": "b6fa31298731308bf54c",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -6180,10 +6523,11 @@
     "pieces": 439,
     "buildHours": 1,
     "price": 5290,
-    "description": "Arma tu figura de Leafeon 9cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Leafeon con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 439",
       "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 14 × 8.4 × 8.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -6215,6 +6559,7 @@
     "specs": [
       "Piezas: 559",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 5.6 × 12.6 × 10.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -6223,7 +6568,7 @@
     "id": "ptah4cc",
     "ref": "Pokémon/1-Litten 8cm(540)",
     "slug": "litten-8cm",
-    "name": "Litten 8cm",
+    "name": "Litten",
     "kitId": "d59f04bf4e9b98da37b4",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -6243,10 +6588,11 @@
     "pieces": 482,
     "buildHours": 2,
     "price": 5790,
-    "description": "Arma tu figura de Litten 8cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Litten con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 482",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 11.2 × 14.7 × 8 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -6255,7 +6601,7 @@
     "id": "pvibef0",
     "ref": "Pokémon/1-Lopunny 11cm(525)",
     "slug": "lopunny-11cm",
-    "name": "Lopunny 11cm",
+    "name": "Lopunny",
     "kitId": "654d2689519ddd61e413",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -6268,17 +6614,49 @@
     "isVariable": false,
     "allVariants": [],
     "images": [
-      "https://pixchile.github.io/pix-guias/catalogo/d66e15dfc83cb9b442e0-0.webp",
-      "https://pixchile.github.io/pix-guias/catalogo/d66e15dfc83cb9b442e0-1.webp"
+      "https://pixchile.github.io/pix-guias/catalogo/b2b76a7b343d1823afa1-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/b2b76a7b343d1823afa1-1.webp"
     ],
-    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/d66e15dfc83cb9b442e0-0.webp",
-    "pieces": 520,
-    "buildHours": 2,
-    "price": 6290,
-    "description": "Arma tu figura de Lopunny 11cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/b2b76a7b343d1823afa1-0.webp",
+    "pieces": 1066,
+    "buildHours": 4,
+    "price": 12890,
+    "description": "Arma tu figura de Lopunny con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
-      "Piezas: 520",
+      "Piezas: 1066",
+      "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 14.7 × 6.3 × 15.5 cm (ancho × fondo × alto)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-1e92a4d7e65b3e768ae8",
+    "ref": "kit/1e92a4d7e65b3e768ae8",
+    "slug": "kit-1e92a4d7e65b3e768ae8",
+    "name": "Lucas",
+    "kitId": "1e92a4d7e65b3e768ae8",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "General"
+    ],
+    "category": "General",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/3b91fac262b94a271032-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/3b91fac262b94a271032-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/3b91fac262b94a271032-0.webp",
+    "pieces": 479,
+    "buildHours": 2,
+    "price": 5790,
+    "description": "Arma tu figura de Lucas con este kit de magickblocks General. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 479",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 8.4 × 6.3 × 9.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -6310,6 +6688,7 @@
     "specs": [
       "Piezas: 1495",
       "Tiempo de Armado: 5 hora(s)",
+      "Medidas: 13.3 × 11.9 × 20.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -6342,6 +6721,7 @@
     "specs": [
       "Piezas: 210",
       "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 9.1 × 8.4 × 6 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -6373,6 +6753,7 @@
     "specs": [
       "Piezas: 513",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 14 × 5.6 × 12 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -6381,7 +6762,7 @@
     "id": "pok675v",
     "ref": "League of Legends/1-Malphite Whatsapp 16cm(1355)",
     "slug": "malphite-whatsapp-16cm",
-    "name": "Malphite Whatsapp 16cm",
+    "name": "Malphite Whastapp",
     "kitId": "a2d2bae718d21699a25c",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -6400,10 +6781,11 @@
     "pieces": 1163,
     "buildHours": 4,
     "price": 13990,
-    "description": "Arma tu figura de Malphite Whatsapp 16cm con este kit de magickblocks League of Legends. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Malphite Whastapp con este kit de magickblocks League of Legends. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 1163",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 16.1 × 9.1 × 15.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -6412,7 +6794,7 @@
     "id": "pqljusz",
     "ref": "Pokémon/1-Meowscarada 15cm(678)",
     "slug": "meowscarada-15cm",
-    "name": "Meowscarada 15cm",
+    "name": "Meowscarada",
     "kitId": "1f30b7e9bc9ba9e7a685",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -6432,10 +6814,11 @@
     "pieces": 642,
     "buildHours": 2,
     "price": 7790,
-    "description": "Arma tu figura de Meowscarada 15cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Meowscarada con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 642",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 10.5 × 8.4 × 15 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -6444,7 +6827,7 @@
     "id": "pa262vj",
     "ref": "Pokémon/1-Mewtwo 9cm(620)",
     "slug": "mewtwo-9cm",
-    "name": "Mewtwo 9cm",
+    "name": "Mewtwo",
     "kitId": "40552a3d1c3bc89820d1",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -6464,10 +6847,11 @@
     "pieces": 593,
     "buildHours": 2,
     "price": 7190,
-    "description": "Arma tu figura de Mewtwo 9cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Mewtwo con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 593",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 9.8 × 16.1 × 9 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -6476,7 +6860,7 @@
     "id": "pe6376h",
     "ref": "Vocaloid/1-Miku(1302)",
     "slug": "miku",
-    "name": "Miku",
+    "name": "Miku Hatsune",
     "kitId": "10ebd3b7bc52257ed21d",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -6495,10 +6879,11 @@
     "pieces": 1285,
     "buildHours": 4,
     "price": 15490,
-    "description": "Arma tu figura de Miku con este kit de magickblocks Vocaloid. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Miku Hatsune con este kit de magickblocks Vocaloid. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 1285",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 13.3 × 6.3 × 13.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -6531,6 +6916,7 @@
     "specs": [
       "Piezas: 3350",
       "Tiempo de Armado: 11 hora(s)",
+      "Medidas: 24.5 × 22.4 × 32 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -6563,6 +6949,7 @@
     "specs": [
       "Piezas: 124",
       "Tiempo de Armado: 0 hora(s)",
+      "Medidas: 3.5 × 3.5 × 5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -6595,6 +6982,7 @@
     "specs": [
       "Piezas: 124",
       "Tiempo de Armado: 0 hora(s)",
+      "Medidas: 3.5 × 3.5 × 5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -6627,6 +7015,7 @@
     "specs": [
       "Piezas: 124",
       "Tiempo de Armado: 0 hora(s)",
+      "Medidas: 3.5 × 3.5 × 5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -6659,6 +7048,7 @@
     "specs": [
       "Piezas: 124",
       "Tiempo de Armado: 0 hora(s)",
+      "Medidas: 3.5 × 3.5 × 5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -6691,6 +7081,7 @@
     "specs": [
       "Piezas: 124",
       "Tiempo de Armado: 0 hora(s)",
+      "Medidas: 3.5 × 3.5 × 5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -6723,6 +7114,7 @@
     "specs": [
       "Piezas: 128",
       "Tiempo de Armado: 0 hora(s)",
+      "Medidas: 3.5 × 3.5 × 5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -6755,6 +7147,7 @@
     "specs": [
       "Piezas: 128",
       "Tiempo de Armado: 0 hora(s)",
+      "Medidas: 3.5 × 3.5 × 5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -6787,6 +7180,7 @@
     "specs": [
       "Piezas: 108",
       "Tiempo de Armado: 0 hora(s)",
+      "Medidas: 3.5 × 3.5 × 4.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -6819,6 +7213,7 @@
     "specs": [
       "Piezas: 108",
       "Tiempo de Armado: 0 hora(s)",
+      "Medidas: 3.5 × 3.5 × 4.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -6851,6 +7246,7 @@
     "specs": [
       "Piezas: 108",
       "Tiempo de Armado: 0 hora(s)",
+      "Medidas: 3.5 × 3.5 × 4.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -6883,6 +7279,7 @@
     "specs": [
       "Piezas: 108",
       "Tiempo de Armado: 0 hora(s)",
+      "Medidas: 3.5 × 3.5 × 4.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -6915,6 +7312,7 @@
     "specs": [
       "Piezas: 108",
       "Tiempo de Armado: 0 hora(s)",
+      "Medidas: 3.5 × 3.5 × 4.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -6947,6 +7345,7 @@
     "specs": [
       "Piezas: 108",
       "Tiempo de Armado: 0 hora(s)",
+      "Medidas: 3.5 × 3.5 × 4.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -6979,6 +7378,7 @@
     "specs": [
       "Piezas: 128",
       "Tiempo de Armado: 0 hora(s)",
+      "Medidas: 3.5 × 3.5 × 5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -7011,6 +7411,7 @@
     "specs": [
       "Piezas: 125",
       "Tiempo de Armado: 0 hora(s)",
+      "Medidas: 3.5 × 3.5 × 5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -7043,6 +7444,7 @@
     "specs": [
       "Piezas: 128",
       "Tiempo de Armado: 0 hora(s)",
+      "Medidas: 3.5 × 3.5 × 5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -7073,6 +7475,7 @@
     "specs": [
       "Piezas: 1589",
       "Tiempo de Armado: 5 hora(s)",
+      "Medidas: 10.5 × 9.8 × 16 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -7081,7 +7484,7 @@
     "id": "plbcdvr",
     "ref": "Pokémon/1-Mudkip 10cm(575)",
     "slug": "mudkip-10cm",
-    "name": "Mudkip 10cm",
+    "name": "Mudkip",
     "kitId": "76217907052ccc6f4f05",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -7101,10 +7504,11 @@
     "pieces": 605,
     "buildHours": 2,
     "price": 7290,
-    "description": "Arma tu figura de Mudkip 10cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Mudkip con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 605",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 9.1 × 11.9 × 10 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -7137,6 +7541,7 @@
     "specs": [
       "Piezas: 1624",
       "Tiempo de Armado: 5 hora(s)",
+      "Medidas: 21 × 42 × 6 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -7145,7 +7550,7 @@
     "id": "prs7zs3",
     "ref": "Pokémon/1-Nidoking 7cm(521)",
     "slug": "nidoking-7cm",
-    "name": "Nidoking 7cm",
+    "name": "Nidoking",
     "kitId": "c0b194119971274f6150",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -7165,10 +7570,11 @@
     "pieces": 517,
     "buildHours": 2,
     "price": 6290,
-    "description": "Arma tu figura de Nidoking 7cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Nidoking con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 517",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 9.1 × 11.9 × 7 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -7177,7 +7583,7 @@
     "id": "pdatiaz",
     "ref": "Pokémon/1-Nidoqueen 7cm(520)",
     "slug": "nidoqueen-7cm",
-    "name": "Nidoqueen 7cm",
+    "name": "Nidoqueen",
     "kitId": "92d28fe64eec9b16c025",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -7197,10 +7603,11 @@
     "pieces": 520,
     "buildHours": 2,
     "price": 6290,
-    "description": "Arma tu figura de Nidoqueen 7cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Nidoqueen con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 520",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 9.1 × 11.9 × 7 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -7231,6 +7638,7 @@
     "specs": [
       "Piezas: 1322",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 11.9 × 8.4 × 18 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -7239,7 +7647,7 @@
     "id": "pup37li",
     "ref": "Pokémon/1-Oshowatt 9cm(696)",
     "slug": "oshowatt-9cm",
-    "name": "Oshowatt 9cm",
+    "name": "Oshawott",
     "kitId": "2dbbbade5bff2b4bb9ae",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -7259,10 +7667,11 @@
     "pieces": 540,
     "buildHours": 2,
     "price": 6490,
-    "description": "Arma tu figura de Oshowatt 9cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Oshawott con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 540",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 8.4 × 11.9 × 8.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -7294,6 +7703,7 @@
     "specs": [
       "Piezas: 681",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 7.7 × 12.6 × 8.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -7325,6 +7735,7 @@
     "specs": [
       "Piezas: 681",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 7.7 × 12.6 × 8.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -7356,6 +7767,7 @@
     "specs": [
       "Piezas: 683",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 7.7 × 12.6 × 8.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -7387,6 +7799,7 @@
     "specs": [
       "Piezas: 681",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 7.7 × 12.6 × 8.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -7418,6 +7831,7 @@
     "specs": [
       "Piezas: 681",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 7.7 × 12.6 × 8.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -7448,6 +7862,7 @@
     "specs": [
       "Piezas: 849",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 6.3 × 13.3 × 16 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -7456,7 +7871,7 @@
     "id": "pfqomjn",
     "ref": "Pokémon/1-Pichu 7cm(321)",
     "slug": "pichu-7cm",
-    "name": "Pichu 7cm",
+    "name": "Pichu",
     "kitId": "1dea2c48d608cecf55c1",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -7476,10 +7891,11 @@
     "pieces": 291,
     "buildHours": 1,
     "price": 3590,
-    "description": "Arma tu figura de Pichu 7cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Pichu con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 291",
       "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 9.8 × 5.6 × 7 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -7511,6 +7927,7 @@
     "specs": [
       "Piezas: 1075",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 11.2 × 11.2 × 17.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -7519,7 +7936,7 @@
     "id": "p4igbny",
     "ref": "Pokémon/1-Piplup 8cm(544)",
     "slug": "piplup-8cm",
-    "name": "Piplup 8cm",
+    "name": "Piplup",
     "kitId": "e0f491389d69d5dea693",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -7539,10 +7956,11 @@
     "pieces": 532,
     "buildHours": 2,
     "price": 6390,
-    "description": "Arma tu figura de Piplup 8cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Piplup con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 532",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 9.8 × 9.1 × 7.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -7551,7 +7969,7 @@
     "id": "p4wwbpa",
     "ref": "Pokémon/1-Poliwag 6cm(460)",
     "slug": "poliwag-6cm",
-    "name": "Poliwag 6cm",
+    "name": "Poliwag",
     "kitId": "cec1d55369ba608121e5",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -7571,10 +7989,11 @@
     "pieces": 451,
     "buildHours": 2,
     "price": 5490,
-    "description": "Arma tu figura de Poliwag 6cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Poliwag con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 451",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 7.7 × 11.2 × 6 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -7583,7 +8002,7 @@
     "id": "pd330tg",
     "ref": "Pokémon/1-Pombon 11cm(714)",
     "slug": "pombon-11cm",
-    "name": "Pombon 11cm",
+    "name": "Pombon",
     "kitId": "24cc3f6878b84fd79c08",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -7603,10 +8022,11 @@
     "pieces": 610,
     "buildHours": 2,
     "price": 7390,
-    "description": "Arma tu figura de Pombon 11cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Pombon con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 610",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 7.7 × 10.5 × 10.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -7639,6 +8059,7 @@
     "specs": [
       "Piezas: 332",
       "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 3.5 × 10.5 × 7.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -7647,7 +8068,7 @@
     "id": "py93nln",
     "ref": "Pokémon/1-Popplio 7cm(608)",
     "slug": "popplio-7cm",
-    "name": "Popplio 7cm",
+    "name": "Popplio",
     "kitId": "603ad2bb4fdcf90bdddf",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -7667,10 +8088,11 @@
     "pieces": 516,
     "buildHours": 2,
     "price": 6290,
-    "description": "Arma tu figura de Popplio 7cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Popplio con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 516",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 9.8 × 11.9 × 6.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -7702,6 +8124,7 @@
     "specs": [
       "Piezas: 955",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 14.7 × 13.3 × 9.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -7710,7 +8133,7 @@
     "id": "pafh67k",
     "ref": "Pokémon/1-Quaxly 9cm(648)",
     "slug": "quaxly-9cm",
-    "name": "Quaxly 9cm",
+    "name": "Quaxly",
     "kitId": "7d4e46984f3ccafe804c",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -7730,10 +8153,11 @@
     "pieces": 519,
     "buildHours": 2,
     "price": 6290,
-    "description": "Arma tu figura de Quaxly 9cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Quaxly con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 519",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 8.4 × 9.1 × 9 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -7766,6 +8190,7 @@
     "specs": [
       "Piezas: 5253",
       "Tiempo de Armado: 18 hora(s)",
+      "Medidas: 15.4 × 33.6 × 11.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -7774,7 +8199,7 @@
     "id": "poek8wa",
     "ref": "Pokémon/1-Rayquaza 10cm(653)",
     "slug": "rayquaza-10cm",
-    "name": "Rayquaza 10cm",
+    "name": "Rayquaza",
     "kitId": "059dbe6be618073b5dd9",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -7794,10 +8219,11 @@
     "pieces": 658,
     "buildHours": 2,
     "price": 7990,
-    "description": "Arma tu figura de Rayquaza 10cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Rayquaza con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 658",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 12.6 × 16.8 × 9.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -7806,7 +8232,7 @@
     "id": "p6jwsmp",
     "ref": "Pokémon/1-Rowlet 8cm(809)",
     "slug": "rowlet-8cm",
-    "name": "Rowlet 8cm",
+    "name": "Rowlet",
     "kitId": "c0a25c000070657228e3",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -7826,10 +8252,11 @@
     "pieces": 635,
     "buildHours": 2,
     "price": 7690,
-    "description": "Arma tu figura de Rowlet 8cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Rowlet con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 635",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 10.5 × 9.8 × 8 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -7861,6 +8288,7 @@
     "specs": [
       "Piezas: 1348",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 12.6 × 7 × 16 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -7869,7 +8297,7 @@
     "id": "p97evra",
     "ref": "Pokémon/1-Scorbunny 11cm(503)",
     "slug": "scorbunny-11cm",
-    "name": "Scorbunny 11cm",
+    "name": "Scorbunny",
     "kitId": "6ea207a1c22e7ac1f963",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -7889,10 +8317,11 @@
     "pieces": 491,
     "buildHours": 2,
     "price": 5990,
-    "description": "Arma tu figura de Scorbunny 11cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Scorbunny con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 491",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 9.1 × 6.3 × 11 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -7901,7 +8330,7 @@
     "id": "pslww99",
     "ref": "Pokémon/1-Scyther 8cm(532)",
     "slug": "scyther-8cm",
-    "name": "Scyther 8cm",
+    "name": "Scyther",
     "kitId": "8191e7fbd0acb5bba95f",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -7921,10 +8350,11 @@
     "pieces": 529,
     "buildHours": 2,
     "price": 6390,
-    "description": "Arma tu figura de Scyther 8cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Scyther con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 529",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 11.9 × 14.7 × 7.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -7956,6 +8386,7 @@
     "specs": [
       "Piezas: 657",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 14 × 11.9 × 11.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -7987,6 +8418,7 @@
     "specs": [
       "Piezas: 761",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 13.3 × 15.4 × 10 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -7995,7 +8427,7 @@
     "id": "ply6yqv",
     "ref": "Pokémon/1-Slowpoke 6cm(422)",
     "slug": "slowpoke-6cm",
-    "name": "Slowpoke 6cm",
+    "name": "Slowpoke",
     "kitId": "e021fe48166260f64d62",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -8015,10 +8447,11 @@
     "pieces": 396,
     "buildHours": 1,
     "price": 4790,
-    "description": "Arma tu figura de Slowpoke 6cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Slowpoke con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 396",
       "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 5.6 × 11.9 × 6 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -8027,7 +8460,7 @@
     "id": "pxzc21z",
     "ref": "Pokémon/1-Snivy 9cm(574)",
     "slug": "snivy-9cm",
-    "name": "Snivy 9cm",
+    "name": "Snivy",
     "kitId": "cbea024cc8c2ff2e0ff3",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -8047,10 +8480,11 @@
     "pieces": 535,
     "buildHours": 2,
     "price": 6490,
-    "description": "Arma tu figura de Snivy 9cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Snivy con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 535",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 11.2 × 11.2 × 8.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -8059,7 +8493,7 @@
     "id": "p1o26te",
     "ref": "Pokémon/1-Sobble 10cm(535)",
     "slug": "sobble-10cm",
-    "name": "Sobble 10cm",
+    "name": "Sobble",
     "kitId": "d4ab5227008c34ce380b",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -8079,10 +8513,11 @@
     "pieces": 517,
     "buildHours": 2,
     "price": 6290,
-    "description": "Arma tu figura de Sobble 10cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Sobble con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 517",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 7 × 9.1 × 10 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -8114,6 +8549,7 @@
     "specs": [
       "Piezas: 487",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 13.3 × 8.4 × 9 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -8146,38 +8582,7 @@
     "specs": [
       "Piezas: 1640",
       "Tiempo de Armado: 5 hora(s)",
-      "¡Diseño Exclusivo!",
-      "Para Mayores de 6 Años"
-    ]
-  },
-  {
-    "id": "kit-085d3c54be576a38107b",
-    "ref": "kit/085d3c54be576a38107b",
-    "slug": "kit-085d3c54be576a38107b",
-    "name": "Sprigatito Grande",
-    "kitId": "085d3c54be576a38107b",
-    "type": "1",
-    "typeName": "Kit de Armado",
-    "tags": [
-      "Pokémon",
-      "Videojuegos",
-      "Anime"
-    ],
-    "category": "Pokémon",
-    "isVariable": false,
-    "allVariants": [],
-    "images": [
-      "https://pixchile.github.io/pix-guias/catalogo/23f0c2776e8061b76052-0.webp",
-      "https://pixchile.github.io/pix-guias/catalogo/23f0c2776e8061b76052-1.webp"
-    ],
-    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/23f0c2776e8061b76052-0.webp",
-    "pieces": 3619,
-    "buildHours": 12,
-    "price": 43490,
-    "description": "Arma tu figura de Sprigatito Grande con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
-    "specs": [
-      "Piezas: 3619",
-      "Tiempo de Armado: 12 hora(s)",
+      "Medidas: 16.8 × 11.2 × 17.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -8186,7 +8591,7 @@
     "id": "pvppidi",
     "ref": "Pokémon/1-Sprigatito 9cm(648)",
     "slug": "sprigatito-9cm",
-    "name": "Sprigatito 9cm",
+    "name": "Sprigatito",
     "kitId": "083cf515d6d2e0289bc7",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -8206,10 +8611,11 @@
     "pieces": 529,
     "buildHours": 2,
     "price": 6390,
-    "description": "Arma tu figura de Sprigatito 9cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Sprigatito con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 529",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 9.1 × 11.2 × 9 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -8242,6 +8648,7 @@
     "specs": [
       "Piezas: 3656",
       "Tiempo de Armado: 12 hora(s)",
+      "Medidas: 17.5 × 23.1 × 25 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -8250,7 +8657,7 @@
     "id": "p8ug8h6",
     "ref": "Pokémon/1-Squirtle 8cm(572)",
     "slug": "squirtle-8cm",
-    "name": "Squirtle 8cm",
+    "name": "Squirtle",
     "kitId": "ae2c3c2520a888d6d1c7",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -8270,10 +8677,11 @@
     "pieces": 553,
     "buildHours": 2,
     "price": 6690,
-    "description": "Arma tu figura de Squirtle 8cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Squirtle con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 553",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 9.1 × 10.5 × 7.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -8282,7 +8690,7 @@
     "id": "pbug7z6",
     "ref": "Pokémon/1-Sylveon 9cm(459)",
     "slug": "sylveon-9cm",
-    "name": "Sylveon 9cm",
+    "name": "Sylveon",
     "kitId": "183280f4f063eb8734ec",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -8302,10 +8710,11 @@
     "pieces": 455,
     "buildHours": 2,
     "price": 5490,
-    "description": "Arma tu figura de Sylveon 9cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Sylveon con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 455",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 9.1 × 7.7 × 9 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -8314,7 +8723,7 @@
     "id": "pvuu503",
     "ref": "Pokémon/1-Tepig 9cm(637)",
     "slug": "tepig-9cm",
-    "name": "Tepig 9cm",
+    "name": "Tepig",
     "kitId": "48cb36fa94232cf9c32c",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -8334,10 +8743,11 @@
     "pieces": 550,
     "buildHours": 2,
     "price": 6690,
-    "description": "Arma tu figura de Tepig 9cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Tepig con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 550",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 7 × 12.6 × 9 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -8369,6 +8779,7 @@
     "specs": [
       "Piezas: 669",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 9.1 × 9.8 × 12.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -8400,6 +8811,7 @@
     "specs": [
       "Piezas: 635",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 8.4 × 14 × 8 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -8408,7 +8820,7 @@
     "id": "p749bfj",
     "ref": "Pokémon/1-Torchic 9cm(443)",
     "slug": "torchic-9cm",
-    "name": "Torchic 9cm",
+    "name": "Torchic",
     "kitId": "009389ec9d6737af3d0c",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -8428,10 +8840,11 @@
     "pieces": 443,
     "buildHours": 1,
     "price": 5390,
-    "description": "Arma tu figura de Torchic 9cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Torchic con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 443",
       "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 6.3 × 7.7 × 8.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -8440,7 +8853,7 @@
     "id": "p84yqd",
     "ref": "Pokémon/1-Totodile 8cm(576)",
     "slug": "totodile-8cm",
-    "name": "Totodile 8cm",
+    "name": "Totodile",
     "kitId": "92cd1a3a6bb15d4d436a",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -8460,10 +8873,11 @@
     "pieces": 558,
     "buildHours": 2,
     "price": 6790,
-    "description": "Arma tu figura de Totodile 8cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Totodile con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 558",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 9.1 × 11.2 × 8 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -8472,7 +8886,7 @@
     "id": "psqekh4",
     "ref": "Pokémon/1-Treecko 8cm(406)",
     "slug": "treecko-8cm",
-    "name": "Treecko 8cm",
+    "name": "Treecko",
     "kitId": "db84c21b8d668958bcd5",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -8492,10 +8906,11 @@
     "pieces": 406,
     "buildHours": 1,
     "price": 4890,
-    "description": "Arma tu figura de Treecko 8cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Treecko con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 406",
       "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 5.6 × 9.1 × 7.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -8504,7 +8919,7 @@
     "id": "pkuhuie",
     "ref": "Pokémon/1-Turtwig 8cm(472)",
     "slug": "turtwig-8cm",
-    "name": "Turtwig 8cm",
+    "name": "Turtwig",
     "kitId": "2c6f5398965e3f409f52",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -8524,10 +8939,11 @@
     "pieces": 477,
     "buildHours": 2,
     "price": 5790,
-    "description": "Arma tu figura de Turtwig 8cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Turtwig con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 477",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 5.6 × 10.5 × 7.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -8536,7 +8952,7 @@
     "id": "puehnh6",
     "ref": "Pokémon/1-Umbreon 8cm(555)",
     "slug": "umbreon-8cm",
-    "name": "Umbreon 8cm",
+    "name": "Umbreon",
     "kitId": "9da7bac04df66d7ba109",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -8556,10 +8972,11 @@
     "pieces": 528,
     "buildHours": 2,
     "price": 6390,
-    "description": "Arma tu figura de Umbreon 8cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Umbreon con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 528",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 13.3 × 9.1 × 7.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -8568,7 +8985,7 @@
     "id": "pa761pc",
     "ref": "Pokémon/1-Vaporeon 8cm(502)",
     "slug": "vaporeon-8cm",
-    "name": "Vaporeon 8cm",
+    "name": "Vaporeon",
     "kitId": "970a7efe446069bae589",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -8588,10 +9005,11 @@
     "pieces": 494,
     "buildHours": 2,
     "price": 5990,
-    "description": "Arma tu figura de Vaporeon 8cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Vaporeon con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 494",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 11.2 × 9.1 × 8 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -8623,6 +9041,7 @@
     "specs": [
       "Piezas: 2628",
       "Tiempo de Armado: 9 hora(s)",
+      "Medidas: 9.8 × 17.5 × 32 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -8631,7 +9050,7 @@
     "id": "pgnpego",
     "ref": "Dragon Ball/1-Vegeto Blue 15cm(619)",
     "slug": "vegeto-blue-15cm",
-    "name": "Vegeto Blue 15cm",
+    "name": "Vegeto Blue",
     "kitId": "bdfb67553fde13a332b2",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -8650,10 +9069,11 @@
     "pieces": 619,
     "buildHours": 2,
     "price": 7490,
-    "description": "Arma tu figura de Vegeto Blue 15cm con este kit de magickblocks Dragon Ball. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Vegeto Blue con este kit de magickblocks Dragon Ball. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 619",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 9.1 × 5.6 × 14 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -8685,6 +9105,7 @@
     "specs": [
       "Piezas: 880",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 11.9 × 16.1 × 8.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -8693,7 +9114,7 @@
     "id": "p74dvzv",
     "ref": "Pokémon/1-Venasaur 11cm(1932)",
     "slug": "venasaur-11cm",
-    "name": "Venasaur 11cm",
+    "name": "Venasaur",
     "kitId": "810a0a69f28afac5f2fc",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -8713,10 +9134,11 @@
     "pieces": 1730,
     "buildHours": 6,
     "price": 20790,
-    "description": "Arma tu figura de Venasaur 11cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Venasaur con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 1730",
       "Tiempo de Armado: 6 hora(s)",
+      "Medidas: 16.8 × 16.8 × 11 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -8747,6 +9169,7 @@
     "specs": [
       "Piezas: 1490",
       "Tiempo de Armado: 5 hora(s)",
+      "Medidas: 13.3 × 9.1 × 16 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -8779,6 +9202,7 @@
     "specs": [
       "Piezas: 875",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 20.3 × 9.1 × 13 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -8787,7 +9211,7 @@
     "id": "pqi2eyy",
     "ref": "Pokémon/1-Zorua 9cm(513)",
     "slug": "zorua-9cm",
-    "name": "Zorua 9cm",
+    "name": "Zorua",
     "kitId": "7af7db8320137b43b2b3",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -8807,10 +9231,11 @@
     "pieces": 472,
     "buildHours": 2,
     "price": 5690,
-    "description": "Arma tu figura de Zorua 9cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Zorua con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 472",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 9.1 × 12.6 × 9 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -8843,6 +9268,7 @@
     "specs": [
       "Piezas: 5338",
       "Tiempo de Armado: 18 hora(s)",
+      "Medidas: 18.2 × 28.7 × 24 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -8873,6 +9299,7 @@
     "specs": [
       "Piezas: 3661",
       "Tiempo de Armado: 12 hora(s)",
+      "Medidas: 25.9 × 18.2 × 32 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -8904,6 +9331,7 @@
     "specs": [
       "Piezas: 1644",
       "Tiempo de Armado: 5 hora(s)",
+      "Medidas: 34.3 × 0.7 × 26.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -8935,6 +9363,7 @@
     "specs": [
       "Piezas: 681",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 7.7 × 12.6 × 8.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -8967,6 +9396,7 @@
     "specs": [
       "Piezas: 2937",
       "Tiempo de Armado: 10 hora(s)",
+      "Medidas: 21 × 16.1 × 16 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -8975,7 +9405,7 @@
     "id": "pw11ryu",
     "ref": "Otros/1-Frieren 12cm(874)",
     "slug": "frieren-12cm",
-    "name": "Frieren 12cm",
+    "name": "Frierenvox",
     "kitId": "58ee5a87a22001e88646",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -8994,10 +9424,11 @@
     "pieces": 774,
     "buildHours": 3,
     "price": 9290,
-    "description": "Arma tu figura de Frieren 12cm con este kit de magickblocks Frieren. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Frierenvox con este kit de magickblocks Frieren. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 774",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 9.8 × 7 × 11.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -9029,6 +9460,7 @@
     "specs": [
       "Piezas: 1352",
       "Tiempo de Armado: 5 hora(s)",
+      "Medidas: 10.5 × 9.8 × 16 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -9037,7 +9469,7 @@
     "id": "p33ncig",
     "ref": "Pokémon/1-Gengar 9cm(541)",
     "slug": "gengar-9cm",
-    "name": "Gengar 9cm",
+    "name": "Gengar",
     "kitId": "ff0cc3f2154450dc4b92",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -9057,10 +9489,11 @@
     "pieces": 592,
     "buildHours": 2,
     "price": 7190,
-    "description": "Arma tu figura de Gengar 9cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Gengar con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 592",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 7 × 9.1 × 8.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -9093,6 +9526,7 @@
     "specs": [
       "Piezas: 6200",
       "Tiempo de Armado: 21 hora(s)",
+      "Medidas: 21 × 35.7 × 32 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -9101,7 +9535,7 @@
     "id": "pc96psr",
     "ref": "Dragon Ball/1-Goku 16cm(503)",
     "slug": "goku-16cm",
-    "name": "Goku 16cm",
+    "name": "Goku",
     "kitId": "abdcb9171368ccc9800b",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -9120,10 +9554,11 @@
     "pieces": 503,
     "buildHours": 2,
     "price": 6090,
-    "description": "Arma tu figura de Goku 16cm con este kit de magickblocks Dragon Ball. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Goku con este kit de magickblocks Dragon Ball. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 503",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 7.7 × 5.6 × 12.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -9132,7 +9567,7 @@
     "id": "paganw0",
     "ref": "Pokémon/1-Jigglypuff 8cm(640)",
     "slug": "jigglypuff-8cm",
-    "name": "Jigglypuff 8cm",
+    "name": "Jigglypuff",
     "kitId": "596963fc7b54e7709aff",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -9152,10 +9587,11 @@
     "pieces": 534,
     "buildHours": 2,
     "price": 6490,
-    "description": "Arma tu figura de Jigglypuff 8cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Jigglypuff con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 534",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 7.7 × 9.1 × 8 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -9188,6 +9624,7 @@
     "specs": [
       "Piezas: 804",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 8.4 × 8.4 × 8 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -9220,6 +9657,7 @@
     "specs": [
       "Piezas: 5730",
       "Tiempo de Armado: 19 hora(s)",
+      "Medidas: 23.1 × 19.6 × 32 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -9252,6 +9690,7 @@
     "specs": [
       "Piezas: 1260",
       "Tiempo de Armado: 4 hora(s)",
+      "Medidas: 16.8 × 14.7 × 15 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -9260,7 +9699,7 @@
     "id": "pn4p16r",
     "ref": "Pokémon/1-Pikachu 9cm(480)",
     "slug": "pikachu-9cm",
-    "name": "Pikachu 9cm",
+    "name": "Pikachu",
     "kitId": "4bdb7d4df788c2a46275",
     "type": "1",
     "typeName": "Kit de Armado",
@@ -9280,10 +9719,11 @@
     "pieces": 436,
     "buildHours": 1,
     "price": 5290,
-    "description": "Arma tu figura de Pikachu 9cm con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "description": "Arma tu figura de Pikachu con este kit de magickblocks Pokémon. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
     "specs": [
       "Piezas: 436",
       "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 7 × 9.8 × 8.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -9315,6 +9755,7 @@
     "specs": [
       "Piezas: 536",
       "Tiempo de Armado: 2 hora(s)",
+      "Medidas: 4.9 × 12.6 × 9.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -9346,6 +9787,7 @@
     "specs": [
       "Piezas: 1002",
       "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 8.4 × 6.3 × 23.5 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
@@ -9378,6 +9820,7 @@
     "specs": [
       "Piezas: 2774",
       "Tiempo de Armado: 9 hora(s)",
+      "Medidas: 18.2 × 18.9 × 16 cm (ancho × fondo × alto)",
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
