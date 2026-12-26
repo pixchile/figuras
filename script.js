@@ -532,20 +532,92 @@ function createProductCard(product) {
     return card;
 }
 
+// Solo agrupar kits en la vitrina. Cada variante conserva su ID y su enlace.
+const kitFamilies = [
+    ['Ajolote', /^ajolote\b/],
+    ['Bonsái', /^bonsai\b/],
+    ['Mini Cactus', /^mini cactus\b/],
+    ['Pajarito', /^pajarito\b/],
+    ['AK 74', /^ak[ -]?74\b/]
+];
+
+function familyOf(product) {
+    if (product.type !== '1' || product.isPack) return null;
+    const name = catalogoPix.normalize(product.name);
+    return kitFamilies.find(([, pattern]) => pattern.test(name))?.[0];
+}
+
+function groupKits(products) {
+    const groups = new Map();
+    for (const product of products) {
+        const key = familyOf(product) || product;
+        if (!groups.has(key)) groups.set(key, []);
+        groups.get(key).push(product);
+    }
+    return groups;
+}
+
+function variantButtons(choices, selected) {
+    const row = document.createElement('div');
+    row.className = 'kit-options';
+    row.setAttribute('role', 'group');
+    row.setAttribute('aria-label', 'Variantes de ' + familyOf(choices[0]));
+    for (const kit of choices) {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.title = kit.name;
+        button.setAttribute('aria-label', kit.name);
+        if (selected) button.setAttribute('aria-pressed', String(kit === selected));
+        const image = new Image();
+        image.alt = '';
+        image.loading = 'lazy';
+        image.src = kit.mainImage;
+        button.append(image);
+        button.onclick = () => {
+            if (kit === selected) return;
+            showProductDetails(kit.id);
+            if (selected) {
+                const active = document.querySelector('.kit-options [aria-pressed="true"]');
+                active.focus({preventScroll: true});
+                active.scrollIntoView({block: 'nearest'});
+            }
+        };
+        row.append(button);
+    }
+    return row;
+}
+
+function familyCard(name, choices) {
+    const cover = choices[0];
+    const prices = choices.map(kit => roundTo90(kit.price));
+    const card = createProductCard(cover);
+    const image = card.querySelector('.product-image-wrapper');
+    image.setAttribute('aria-label', 'Ver variantes de ' + name);
+    image.querySelector('.overlay-text').textContent = 'Ver variantes';
+    card.querySelector('.product-name').textContent = name;
+    const price = card.querySelector('.product-price');
+    price.textContent = (new Set(prices).size > 1 ? 'Desde ' : '') + formatPrice(Math.min(...prices));
+    card.querySelector('.template-btn').remove();
+    const open = card.querySelector('.add-to-cart-btn');
+    open.textContent = 'Ver ' + choices.length + ' variantes';
+    open.onclick = () => showProductDetails(cover.id);
+    open.before(variantButtons(choices.slice(0, 3)));
+    return card;
+}
+
 function renderProducts(productsToRender) {
     const grid = document.getElementById('productsGrid');
+    const groups = groupKits(productsToRender);
     const countEl = document.getElementById('resultCount');
-    if (countEl) {
-        countEl.textContent = productsToRender.length === 1
-            ? '1 producto'
-            : `${productsToRender.length} productos`;
-    }
+    if (countEl) countEl.textContent = groups.size === 1 ? '1 producto' : groups.size + ' productos';
     grid.innerHTML = '';
-    if (productsToRender.length === 0) {
+    if (!groups.size) {
         grid.innerHTML = '<div class="no-results">No se encontraron productos.</div>';
         return;
     }
-    productsToRender.forEach(product => grid.appendChild(createProductCard(product)));
+    for (const [name, choices] of groups) {
+        grid.append(choices.length > 1 ? familyCard(name, choices) : createProductCard(choices[0]));
+    }
 }
 
 function populateCategories() {
@@ -784,12 +856,26 @@ function showProductDetails(productId) {
         </div>
     `;
 
-    document.getElementById('productModal').classList.add('show');
+    const family = familyOf(product);
+    if (family) {
+        const choices = allProducts.filter(p => familyOf(p) === family);
+        if (choices.length > 1) {
+            const label = document.createElement('strong');
+            label.textContent = 'Elige tu variante (' + choices.length + ')';
+            modalBody.querySelector('.modal-category').after(label, variantButtons(choices, product));
+        }
+    }
+    const modal = document.getElementById('productModal');
+    const switching = modal.classList.contains('show');
+    if (!switching) modal.querySelector('.modal-content').scrollTop = 0;
+    modal.classList.add('show');
+    const chosen = modalBody.querySelector('.kit-options [aria-pressed="true"]');
+    if (chosen) chosen.parentElement.scrollTop = Math.max(0, chosen.offsetTop - 60);
     document.body.style.overflow = 'hidden';
 
     // Actualizar la URL para que sea compartible y funcione con F5
     if (product.slug) {
-        history.pushState({ productoSlug: product.slug }, '', '?producto=' + encodeURIComponent(product.slug));
+        history[switching ? 'replaceState' : 'pushState']({ productoSlug: product.slug }, '', '?producto=' + encodeURIComponent(product.slug));
     }
 }
 
