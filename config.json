@@ -13,6 +13,7 @@
             "specs": [
                 "Piezas: {{pcs}}",
                 "Tiempo de Armado: {{hours}} hora(s)",
+                "Medidas: {{dims}}",
                 "¡Diseño Exclusivo!",
                 "Para Mayores de 6 Años"
             ]

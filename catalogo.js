@@ -18,23 +18,32 @@ const catalogoPix = (() => {
         const result = products.filter(p => p.type !== '1').map(p => ({...p}));
         const legacy = new Map(products.filter(p => p.kitId).map(p => [p.kitId,p]));
         const ids = new Set();
-        for (const {name,id,pieces,rev} of kits) {
+        for (const {name,id,pieces,rev,dims} of kits) {
+            const dimsOk = dims === undefined ||
+                (Array.isArray(dims) && dims.length === 3 && dims.every(n => Number.isSafeInteger(n) && n > 0));
             if (![id,rev].every(x => typeof x === 'string' && /^[a-f0-9]{20}$/.test(x)) ||
                 ids.has(id) || typeof name !== 'string' || !name.trim() || /[<>"'\\]/.test(name) ||
-                !Number.isSafeInteger(pieces) || pieces < 1) throw Error('Kit inválido');
+                !Number.isSafeInteger(pieces) || pieces < 1 || !dimsOk) throw Error('Kit inválido');
             ids.add(id);
             const tags = tagsFor(name, rules);
-            const p = {id:'kit-'+id, ref:'kit/'+id, slug:'kit-'+id,
-                name:name[0].toUpperCase()+name.slice(1), ...legacy.get(id),
+            const p = {id:'kit-'+id, ref:'kit/'+id, slug:'kit-'+id, ...legacy.get(id),
+                name:name[0].toUpperCase()+name.slice(1),
                 kitId:id, type:'1', typeName:type.nombre, tags, category:tags[0],
                 isVariable:false, allVariants:[]};
             result.push(p);
             const images = [0,1].map(i => base+rev+'-'+i+'.webp');
             const hours = Math.round(pieces/300);
-            const fields = {name:p.name, category:p.category, pcs:pieces, hours};
-            const fill = tpl => tpl.replace(/{{(name|category|pcs|hours)}}/g, (_,field) => fields[field]);
+            const measures = dims
+                ? [dims[0]*7, dims[1]*7, dims[2]*5].map(mm => Number((mm/10).toFixed(1))).join(' × ') + ' cm (ancho × fondo × alto)'
+                : '';
+            const fields = {name:p.name, category:p.category, pcs:pieces, hours, dims:measures};
+            const fill = tpl => {
+                if (tpl.includes('{{dims}}') && !measures) return null;
+                return tpl.replace(/{{(name|category|pcs|hours|dims)}}/g, (_,field) => fields[field]);
+            };
             Object.assign(p, {images, mainImage:images[0], pieces, buildHours:hours,
-                price:round(type.precio*pieces), description:fill(type.descripcion), specs:type.specs.map(fill)});
+                price:round(type.precio*pieces), description:fill(type.descripcion) ?? '',
+                specs:type.specs.map(fill).filter(Boolean)});
         }
         const byId = new Map(result.map(p => [p.id,p]));
         return result.filter(pack => {
