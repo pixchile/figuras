@@ -9824,5 +9824,3895 @@
       "¡Diseño Exclusivo!",
       "Para Mayores de 6 Años"
     ]
+  },
+  {
+    "id": "kit-81ba07bc6eed640cadf4",
+    "ref": "kit/81ba07bc6eed640cadf4",
+    "slug": "kit-81ba07bc6eed640cadf4",
+    "name": "Alitas 2D",
+    "kitId": "81ba07bc6eed640cadf4",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/6ab6837c58d4b5d103b5-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/6ab6837c58d4b5d103b5-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/6ab6837c58d4b5d103b5-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Alitas 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-d76ec56ddb04f0c9298b",
+    "ref": "kit/d76ec56ddb04f0c9298b",
+    "slug": "kit-d76ec56ddb04f0c9298b",
+    "name": "Aquaman 2D",
+    "kitId": "d76ec56ddb04f0c9298b",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/773dd43ee88e0c825baf-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/773dd43ee88e0c825baf-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/773dd43ee88e0c825baf-0.webp",
+    "pieces": 100,
+    "buildHours": 0,
+    "price": 1290,
+    "description": "Arma tu figura de Aquaman 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 100",
+      "Tiempo de Armado: 0 hora(s)",
+      "Medidas: 7 × 7 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-8011463ce0843a0d9449",
+    "ref": "kit/8011463ce0843a0d9449",
+    "slug": "kit-8011463ce0843a0d9449",
+    "name": "Aros de Cebolla 2D",
+    "kitId": "8011463ce0843a0d9449",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/75d4ad2769fe0fb94eef-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/75d4ad2769fe0fb94eef-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/75d4ad2769fe0fb94eef-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Aros de Cebolla 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-1933c537cc8450264cad",
+    "ref": "kit/1933c537cc8450264cad",
+    "slug": "kit-1933c537cc8450264cad",
+    "name": "Batido Fresas 2D",
+    "kitId": "1933c537cc8450264cad",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/0d12b0392665701b6d0b-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/0d12b0392665701b6d0b-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/0d12b0392665701b6d0b-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Batido Fresas 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-18df155c30c9f48772f8",
+    "ref": "kit/18df155c30c9f48772f8",
+    "slug": "kit-18df155c30c9f48772f8",
+    "name": "Batman 2D",
+    "kitId": "18df155c30c9f48772f8",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/b885190f9b598e7ecb24-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/b885190f9b598e7ecb24-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/b885190f9b598e7ecb24-0.webp",
+    "pieces": 100,
+    "buildHours": 0,
+    "price": 1290,
+    "description": "Arma tu figura de Batman 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 100",
+      "Tiempo de Armado: 0 hora(s)",
+      "Medidas: 7 × 7 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-819bc8f4011f953b0e8d",
+    "ref": "kit/819bc8f4011f953b0e8d",
+    "slug": "kit-819bc8f4011f953b0e8d",
+    "name": "Caneles 2D",
+    "kitId": "819bc8f4011f953b0e8d",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/257024c68c4c7c8f4d88-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/257024c68c4c7c8f4d88-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/257024c68c4c7c8f4d88-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Caneles 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-50791eb8c4f1f6eca51b",
+    "ref": "kit/50791eb8c4f1f6eca51b",
+    "slug": "kit-50791eb8c4f1f6eca51b",
+    "name": "Capitan America 2D",
+    "kitId": "50791eb8c4f1f6eca51b",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/54c93050bf8e5a269825-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/54c93050bf8e5a269825-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/54c93050bf8e5a269825-0.webp",
+    "pieces": 100,
+    "buildHours": 0,
+    "price": 1290,
+    "description": "Arma tu figura de Capitan America 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 100",
+      "Tiempo de Armado: 0 hora(s)",
+      "Medidas: 7 × 7 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-fdb370f51bb0fc74b5b4",
+    "ref": "kit/fdb370f51bb0fc74b5b4",
+    "slug": "kit-fdb370f51bb0fc74b5b4",
+    "name": "Charlotte 2D",
+    "kitId": "fdb370f51bb0fc74b5b4",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/2d45bc9c19a2ddf965b3-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/2d45bc9c19a2ddf965b3-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/2d45bc9c19a2ddf965b3-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Charlotte 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-7d0144c1db5ae8010d76",
+    "ref": "kit/7d0144c1db5ae8010d76",
+    "slug": "kit-7d0144c1db5ae8010d76",
+    "name": "Cobreloa 2D",
+    "kitId": "7d0144c1db5ae8010d76",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/404f60420de2bf5b7a84-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/404f60420de2bf5b7a84-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/404f60420de2bf5b7a84-0.webp",
+    "pieces": 1604,
+    "buildHours": 5,
+    "price": 19290,
+    "description": "Arma tu figura de Cobreloa 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1604",
+      "Tiempo de Armado: 5 hora(s)",
+      "Medidas: 44.1 × 43.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-ebe8301d7d4b4df8ddb3",
+    "ref": "kit/ebe8301d7d4b4df8ddb3",
+    "slug": "kit-ebe8301d7d4b4df8ddb3",
+    "name": "Colo Colo 2D",
+    "kitId": "ebe8301d7d4b4df8ddb3",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/2b0421587ff8a8821f8c-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/2b0421587ff8a8821f8c-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/2b0421587ff8a8821f8c-0.webp",
+    "pieces": 1683,
+    "buildHours": 6,
+    "price": 20290,
+    "description": "Arma tu figura de Colo Colo 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1683",
+      "Tiempo de Armado: 6 hora(s)",
+      "Medidas: 35 × 33.6 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-8a6b70d8820f58a835f5",
+    "ref": "kit/8a6b70d8820f58a835f5",
+    "slug": "kit-8a6b70d8820f58a835f5",
+    "name": "Completo 2D",
+    "kitId": "8a6b70d8820f58a835f5",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/aed734f013bd8fc480f9-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/aed734f013bd8fc480f9-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/aed734f013bd8fc480f9-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Completo 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-c15b61006576da9004c1",
+    "ref": "kit/c15b61006576da9004c1",
+    "slug": "kit-c15b61006576da9004c1",
+    "name": "Bullet x10 (210 ) 2D",
+    "kitId": "c15b61006576da9004c1",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/304b451798c0db847db2-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/304b451798c0db847db2-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/304b451798c0db847db2-0.webp",
+    "pieces": 21,
+    "buildHours": 0,
+    "price": 290,
+    "description": "Arma tu figura de Bullet x10 (210 ) 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 21",
+      "Tiempo de Armado: 0 hora(s)",
+      "Medidas: 3.5 × 3.5 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-6475090079c553a1e50c",
+    "ref": "kit/6475090079c553a1e50c",
+    "slug": "kit-6475090079c553a1e50c",
+    "name": "Deployment 2D",
+    "kitId": "6475090079c553a1e50c",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/4113a07b1d15636b464c-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/4113a07b1d15636b464c-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/4113a07b1d15636b464c-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Deployment 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-709810b52b1c5cde1905",
+    "ref": "kit/709810b52b1c5cde1905",
+    "slug": "kit-709810b52b1c5cde1905",
+    "name": "Player 1 2D",
+    "kitId": "709810b52b1c5cde1905",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/60f60ff1ed6394234276-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/60f60ff1ed6394234276-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/60f60ff1ed6394234276-0.webp",
+    "pieces": 332,
+    "buildHours": 1,
+    "price": 3990,
+    "description": "Arma tu figura de Player 1 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 332",
+      "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 16.8 × 23.1 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-884dc30be207e9343fed",
+    "ref": "kit/884dc30be207e9343fed",
+    "slug": "kit-884dc30be207e9343fed",
+    "name": "Player 10 Back 2D",
+    "kitId": "884dc30be207e9343fed",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/83ccd11d30720091a03a-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/83ccd11d30720091a03a-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/83ccd11d30720091a03a-0.webp",
+    "pieces": 345,
+    "buildHours": 1,
+    "price": 4190,
+    "description": "Arma tu figura de Player 10 Back 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 345",
+      "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 16.8 × 23.8 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-0cf2767bfafb00418b0b",
+    "ref": "kit/0cf2767bfafb00418b0b",
+    "slug": "kit-0cf2767bfafb00418b0b",
+    "name": "Player 2 2D",
+    "kitId": "0cf2767bfafb00418b0b",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/09713caf45973ff1eb00-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/09713caf45973ff1eb00-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/09713caf45973ff1eb00-0.webp",
+    "pieces": 346,
+    "buildHours": 1,
+    "price": 4190,
+    "description": "Arma tu figura de Player 2 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 346",
+      "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 9.8 × 32.2 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-6a710578f71b43554c04",
+    "ref": "kit/6a710578f71b43554c04",
+    "slug": "kit-6a710578f71b43554c04",
+    "name": "Player 3 2D",
+    "kitId": "6a710578f71b43554c04",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/ac4ad91914af4cd65b7e-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/ac4ad91914af4cd65b7e-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/ac4ad91914af4cd65b7e-0.webp",
+    "pieces": 321,
+    "buildHours": 1,
+    "price": 3890,
+    "description": "Arma tu figura de Player 3 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 321",
+      "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 11.9 × 25.2 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-598981ba6dc2853a7a97",
+    "ref": "kit/598981ba6dc2853a7a97",
+    "slug": "kit-598981ba6dc2853a7a97",
+    "name": "Player 4 2D",
+    "kitId": "598981ba6dc2853a7a97",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/7cd3166cb45e8ea8ba40-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/7cd3166cb45e8ea8ba40-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/7cd3166cb45e8ea8ba40-0.webp",
+    "pieces": 323,
+    "buildHours": 1,
+    "price": 3890,
+    "description": "Arma tu figura de Player 4 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 323",
+      "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 14.7 × 23.8 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-b6b114f2d4efe18f904d",
+    "ref": "kit/b6b114f2d4efe18f904d",
+    "slug": "kit-b6b114f2d4efe18f904d",
+    "name": "Player 5 2D",
+    "kitId": "b6b114f2d4efe18f904d",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/d125a286daf65bc5f80b-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/d125a286daf65bc5f80b-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/d125a286daf65bc5f80b-0.webp",
+    "pieces": 337,
+    "buildHours": 1,
+    "price": 4090,
+    "description": "Arma tu figura de Player 5 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 337",
+      "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 14.7 × 24.5 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-6709a0a458d496f7a4fb",
+    "ref": "kit/6709a0a458d496f7a4fb",
+    "slug": "kit-6709a0a458d496f7a4fb",
+    "name": "Player 6 2D",
+    "kitId": "6709a0a458d496f7a4fb",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/5f8cca194be8867acb02-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/5f8cca194be8867acb02-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/5f8cca194be8867acb02-0.webp",
+    "pieces": 338,
+    "buildHours": 1,
+    "price": 4090,
+    "description": "Arma tu figura de Player 6 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 338",
+      "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 16.1 × 23.1 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-e726a77321449da0e86e",
+    "ref": "kit/e726a77321449da0e86e",
+    "slug": "kit-e726a77321449da0e86e",
+    "name": "Player 7 2D",
+    "kitId": "e726a77321449da0e86e",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/986084a0edd7622fc80f-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/986084a0edd7622fc80f-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/986084a0edd7622fc80f-0.webp",
+    "pieces": 302,
+    "buildHours": 1,
+    "price": 3690,
+    "description": "Arma tu figura de Player 7 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 302",
+      "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 23.8 × 11.9 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-4608c983a6dfeb119ed6",
+    "ref": "kit/4608c983a6dfeb119ed6",
+    "slug": "kit-4608c983a6dfeb119ed6",
+    "name": "Player 8 2D",
+    "kitId": "4608c983a6dfeb119ed6",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/f0faa4b7360caa6aabfc-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/f0faa4b7360caa6aabfc-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/f0faa4b7360caa6aabfc-0.webp",
+    "pieces": 331,
+    "buildHours": 1,
+    "price": 3990,
+    "description": "Arma tu figura de Player 8 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 331",
+      "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 12.6 × 25.2 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-aaf35858e1864243a19c",
+    "ref": "kit/aaf35858e1864243a19c",
+    "slug": "kit-aaf35858e1864243a19c",
+    "name": "Player 9 Back 2D",
+    "kitId": "aaf35858e1864243a19c",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/09329e004de83e8e0eb7-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/09329e004de83e8e0eb7-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/09329e004de83e8e0eb7-0.webp",
+    "pieces": 421,
+    "buildHours": 1,
+    "price": 5090,
+    "description": "Arma tu figura de Player 9 Back 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 421",
+      "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 13.3 × 31.5 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-c7e7cbbdd3cdded94cde",
+    "ref": "kit/c7e7cbbdd3cdded94cde",
+    "slug": "kit-c7e7cbbdd3cdded94cde",
+    "name": "Player A 2D",
+    "kitId": "c7e7cbbdd3cdded94cde",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/1eebb7cbef4de4f65806-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/1eebb7cbef4de4f65806-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/1eebb7cbef4de4f65806-0.webp",
+    "pieces": 332,
+    "buildHours": 1,
+    "price": 3990,
+    "description": "Arma tu figura de Player A 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 332",
+      "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 16.8 × 23.1 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-a95a6e8e05d8ad9bcdf7",
+    "ref": "kit/a95a6e8e05d8ad9bcdf7",
+    "slug": "kit-a95a6e8e05d8ad9bcdf7",
+    "name": "Player B 2D",
+    "kitId": "a95a6e8e05d8ad9bcdf7",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/72622a03edfe4a43fe7e-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/72622a03edfe4a43fe7e-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/72622a03edfe4a43fe7e-0.webp",
+    "pieces": 346,
+    "buildHours": 1,
+    "price": 4190,
+    "description": "Arma tu figura de Player B 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 346",
+      "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 9.8 × 32.2 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-223dae87a8b4a5cbdbde",
+    "ref": "kit/223dae87a8b4a5cbdbde",
+    "slug": "kit-223dae87a8b4a5cbdbde",
+    "name": "Player C 2D",
+    "kitId": "223dae87a8b4a5cbdbde",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/1521b276657018ab0811-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/1521b276657018ab0811-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/1521b276657018ab0811-0.webp",
+    "pieces": 321,
+    "buildHours": 1,
+    "price": 3890,
+    "description": "Arma tu figura de Player C 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 321",
+      "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 11.9 × 25.2 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-0e72d0241baff9e16f8e",
+    "ref": "kit/0e72d0241baff9e16f8e",
+    "slug": "kit-0e72d0241baff9e16f8e",
+    "name": "Player D 2D",
+    "kitId": "0e72d0241baff9e16f8e",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/d96dca50c740dc043624-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/d96dca50c740dc043624-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/d96dca50c740dc043624-0.webp",
+    "pieces": 323,
+    "buildHours": 1,
+    "price": 3890,
+    "description": "Arma tu figura de Player D 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 323",
+      "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 14.7 × 23.8 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-e39b2be0abc1693b122a",
+    "ref": "kit/e39b2be0abc1693b122a",
+    "slug": "kit-e39b2be0abc1693b122a",
+    "name": "Player E 2D",
+    "kitId": "e39b2be0abc1693b122a",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/f26ddf5ec6cf6df97cc7-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/f26ddf5ec6cf6df97cc7-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/f26ddf5ec6cf6df97cc7-0.webp",
+    "pieces": 337,
+    "buildHours": 1,
+    "price": 4090,
+    "description": "Arma tu figura de Player E 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 337",
+      "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 14.7 × 24.5 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-b9dda34cce2fa6387082",
+    "ref": "kit/b9dda34cce2fa6387082",
+    "slug": "kit-b9dda34cce2fa6387082",
+    "name": "Player F 2D",
+    "kitId": "b9dda34cce2fa6387082",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/4685fe63c3ac29dd0c6c-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/4685fe63c3ac29dd0c6c-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/4685fe63c3ac29dd0c6c-0.webp",
+    "pieces": 338,
+    "buildHours": 1,
+    "price": 4090,
+    "description": "Arma tu figura de Player F 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 338",
+      "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 16.1 × 23.1 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-dbeb1082a8bc82b9d896",
+    "ref": "kit/dbeb1082a8bc82b9d896",
+    "slug": "kit-dbeb1082a8bc82b9d896",
+    "name": "Player G 2D",
+    "kitId": "dbeb1082a8bc82b9d896",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/519518ce3439a115597b-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/519518ce3439a115597b-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/519518ce3439a115597b-0.webp",
+    "pieces": 302,
+    "buildHours": 1,
+    "price": 3690,
+    "description": "Arma tu figura de Player G 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 302",
+      "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 23.8 × 11.9 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-2158f7772582b931bbeb",
+    "ref": "kit/2158f7772582b931bbeb",
+    "slug": "kit-2158f7772582b931bbeb",
+    "name": "Player H 2D",
+    "kitId": "2158f7772582b931bbeb",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/4a9b866c4bd5d17bbbda-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/4a9b866c4bd5d17bbbda-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/4a9b866c4bd5d17bbbda-0.webp",
+    "pieces": 331,
+    "buildHours": 1,
+    "price": 3990,
+    "description": "Arma tu figura de Player H 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 331",
+      "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 12.6 × 25.2 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-fcb4938a73f2e6eea7aa",
+    "ref": "kit/fcb4938a73f2e6eea7aa",
+    "slug": "kit-fcb4938a73f2e6eea7aa",
+    "name": "Player I Back 2D",
+    "kitId": "fcb4938a73f2e6eea7aa",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/47e49232c9db63bd22bd-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/47e49232c9db63bd22bd-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/47e49232c9db63bd22bd-0.webp",
+    "pieces": 421,
+    "buildHours": 1,
+    "price": 5090,
+    "description": "Arma tu figura de Player I Back 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 421",
+      "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 13.3 × 31.5 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-bb1ebbe375071e72af57",
+    "ref": "kit/bb1ebbe375071e72af57",
+    "slug": "kit-bb1ebbe375071e72af57",
+    "name": "Player J Back 2D",
+    "kitId": "bb1ebbe375071e72af57",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/c8d9f5416867c348467f-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/c8d9f5416867c348467f-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/c8d9f5416867c348467f-0.webp",
+    "pieces": 345,
+    "buildHours": 1,
+    "price": 4190,
+    "description": "Arma tu figura de Player J Back 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 345",
+      "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 16.8 × 23.8 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-aa9b933b68c840d2df75",
+    "ref": "kit/aa9b933b68c840d2df75",
+    "slug": "kit-aa9b933b68c840d2df75",
+    "name": "Machine aim 2D",
+    "kitId": "aa9b933b68c840d2df75",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/003625b299b95cb4dc4e-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/003625b299b95cb4dc4e-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/003625b299b95cb4dc4e-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Machine aim 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-a122033c11537e41e8e7",
+    "ref": "kit/a122033c11537e41e8e7",
+    "slug": "kit-a122033c11537e41e8e7",
+    "name": "Machine diagonal 2D",
+    "kitId": "a122033c11537e41e8e7",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/d56d0c1b08b27911edc1-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/d56d0c1b08b27911edc1-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/d56d0c1b08b27911edc1-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Machine diagonal 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-771c1ae6e703a1c455b6",
+    "ref": "kit/771c1ae6e703a1c455b6",
+    "slug": "kit-771c1ae6e703a1c455b6",
+    "name": "Machine simple 2D",
+    "kitId": "771c1ae6e703a1c455b6",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/3a9ada457e5e988370e7-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/3a9ada457e5e988370e7-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/3a9ada457e5e988370e7-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Machine simple 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-7c23cd5149bf3cd86493",
+    "ref": "kit/7c23cd5149bf3cd86493",
+    "slug": "kit-7c23cd5149bf3cd86493",
+    "name": "Machine straight 2D",
+    "kitId": "7c23cd5149bf3cd86493",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/47654f4de36d63530162-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/47654f4de36d63530162-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/47654f4de36d63530162-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Machine straight 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-1e1f660bc56eb678d0e9",
+    "ref": "kit/1e1f660bc56eb678d0e9",
+    "slug": "kit-1e1f660bc56eb678d0e9",
+    "name": "Corn Dog 2D",
+    "kitId": "1e1f660bc56eb678d0e9",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/deb6d5bac7e551b574a0-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/deb6d5bac7e551b574a0-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/deb6d5bac7e551b574a0-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Corn Dog 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-3f9ca20a20e57acdd7a6",
+    "ref": "kit/3f9ca20a20e57acdd7a6",
+    "slug": "kit-3f9ca20a20e57acdd7a6",
+    "name": "Croissant 2D",
+    "kitId": "3f9ca20a20e57acdd7a6",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/b90433f80962d4af658c-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/b90433f80962d4af658c-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/b90433f80962d4af658c-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Croissant 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-da6d51f4a0f99dceb3ee",
+    "ref": "kit/da6d51f4a0f99dceb3ee",
+    "slug": "kit-da6d51f4a0f99dceb3ee",
+    "name": "Curry 2D",
+    "kitId": "da6d51f4a0f99dceb3ee",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/853bf9c828105c1594ee-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/853bf9c828105c1594ee-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/853bf9c828105c1594ee-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Curry 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-ca7e682c80614d0718d6",
+    "ref": "kit/ca7e682c80614d0718d6",
+    "slug": "kit-ca7e682c80614d0718d6",
+    "name": "Daifuku 2D",
+    "kitId": "ca7e682c80614d0718d6",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/03030a65ffb4942cf050-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/03030a65ffb4942cf050-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/03030a65ffb4942cf050-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Daifuku 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-ba7ac118ffe6a6c45d70",
+    "ref": "kit/ba7ac118ffe6a6c45d70",
+    "slug": "kit-ba7ac118ffe6a6c45d70",
+    "name": "Dango 2D",
+    "kitId": "ba7ac118ffe6a6c45d70",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/b303951b29f30855030d-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/b303951b29f30855030d-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/b303951b29f30855030d-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Dango 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-cd3607faf6185c34b295",
+    "ref": "kit/cd3607faf6185c34b295",
+    "slug": "kit-cd3607faf6185c34b295",
+    "name": "Deportes Concepción 2D",
+    "kitId": "cd3607faf6185c34b295",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/a9d75a4fc90afdedf9a6-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/a9d75a4fc90afdedf9a6-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/a9d75a4fc90afdedf9a6-0.webp",
+    "pieces": 1639,
+    "buildHours": 5,
+    "price": 19690,
+    "description": "Arma tu figura de Deportes Concepción 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1639",
+      "Tiempo de Armado: 5 hora(s)",
+      "Medidas: 28 × 31.5 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-4b923686495beebd9506",
+    "ref": "kit/4b923686495beebd9506",
+    "slug": "kit-4b923686495beebd9506",
+    "name": "Doble Queso 2D",
+    "kitId": "4b923686495beebd9506",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/4fa24d7b0939d2bb4bab-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/4fa24d7b0939d2bb4bab-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/4fa24d7b0939d2bb4bab-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Doble Queso 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-6d485967a0c40a86eeb4",
+    "ref": "kit/6d485967a0c40a86eeb4",
+    "slug": "kit-6d485967a0c40a86eeb4",
+    "name": "Dorayaki 2D",
+    "kitId": "6d485967a0c40a86eeb4",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/e9d74a940ec9b082d3af-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/e9d74a940ec9b082d3af-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/e9d74a940ec9b082d3af-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Dorayaki 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-c72bc33ba1c058994e3e",
+    "ref": "kit/c72bc33ba1c058994e3e",
+    "slug": "kit-c72bc33ba1c058994e3e",
+    "name": "Eclair 2D",
+    "kitId": "c72bc33ba1c058994e3e",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/357b9cc3b691b539b956-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/357b9cc3b691b539b956-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/357b9cc3b691b539b956-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Eclair 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-3c6d1d988d1c8d5bea47",
+    "ref": "kit/3c6d1d988d1c8d5bea47",
+    "slug": "kit-3c6d1d988d1c8d5bea47",
+    "name": "Flash 2D",
+    "kitId": "3c6d1d988d1c8d5bea47",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/3fe39598af39ed90d775-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/3fe39598af39ed90d775-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/3fe39598af39ed90d775-0.webp",
+    "pieces": 100,
+    "buildHours": 0,
+    "price": 1290,
+    "description": "Arma tu figura de Flash 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 100",
+      "Tiempo de Armado: 0 hora(s)",
+      "Medidas: 7 × 7 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-f647121aba3152fe5833",
+    "ref": "kit/f647121aba3152fe5833",
+    "slug": "kit-f647121aba3152fe5833",
+    "name": "Foret noire 2D",
+    "kitId": "f647121aba3152fe5833",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/b3aa9c08e64eec3ca447-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/b3aa9c08e64eec3ca447-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/b3aa9c08e64eec3ca447-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Foret noire 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-85c5e9b9798047cdd89a",
+    "ref": "kit/85c5e9b9798047cdd89a",
+    "slug": "kit-85c5e9b9798047cdd89a",
+    "name": "Fraisier 2D",
+    "kitId": "85c5e9b9798047cdd89a",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/84e0c19d23e13cc26e56-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/84e0c19d23e13cc26e56-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/84e0c19d23e13cc26e56-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Fraisier 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-f52606bba52b682383ce",
+    "ref": "kit/f52606bba52b682383ce",
+    "slug": "kit-f52606bba52b682383ce",
+    "name": "Hamburguesa 2D",
+    "kitId": "f52606bba52b682383ce",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D",
+      "Comida"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/cd767fdb3d86c3cd366d-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/cd767fdb3d86c3cd366d-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/cd767fdb3d86c3cd366d-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Hamburguesa 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-56b7fe9f17c1507c5b67",
+    "ref": "kit/56b7fe9f17c1507c5b67",
+    "slug": "kit-56b7fe9f17c1507c5b67",
+    "name": "Huachipato 2D",
+    "kitId": "56b7fe9f17c1507c5b67",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/ed3abfe86692b1bfd092-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/ed3abfe86692b1bfd092-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/ed3abfe86692b1bfd092-0.webp",
+    "pieces": 1565,
+    "buildHours": 5,
+    "price": 18790,
+    "description": "Arma tu figura de Huachipato 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1565",
+      "Tiempo de Armado: 5 hora(s)",
+      "Medidas: 30.1 × 33.6 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-b15371488167f657c816",
+    "ref": "kit/b15371488167f657c816",
+    "slug": "kit-b15371488167f657c816",
+    "name": "Hulk 2D",
+    "kitId": "b15371488167f657c816",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/a44688d1afe3cce6fe22-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/a44688d1afe3cce6fe22-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/a44688d1afe3cce6fe22-0.webp",
+    "pieces": 100,
+    "buildHours": 0,
+    "price": 1290,
+    "description": "Arma tu figura de Hulk 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 100",
+      "Tiempo de Armado: 0 hora(s)",
+      "Medidas: 7 × 7 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-107b3ac26b6597645250",
+    "ref": "kit/107b3ac26b6597645250",
+    "slug": "kit-107b3ac26b6597645250",
+    "name": "Ironman 2D",
+    "kitId": "107b3ac26b6597645250",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/a76cda12336a45087a3b-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/a76cda12336a45087a3b-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/a76cda12336a45087a3b-0.webp",
+    "pieces": 100,
+    "buildHours": 0,
+    "price": 1290,
+    "description": "Arma tu figura de Ironman 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 100",
+      "Tiempo de Armado: 0 hora(s)",
+      "Medidas: 7 × 7 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-911f1a3b57bd6c92b495",
+    "ref": "kit/911f1a3b57bd6c92b495",
+    "slug": "kit-911f1a3b57bd6c92b495",
+    "name": "Kakigori 2D",
+    "kitId": "911f1a3b57bd6c92b495",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/ec4d2c6e3252631e9ac9-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/ec4d2c6e3252631e9ac9-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/ec4d2c6e3252631e9ac9-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Kakigori 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-f191e68606b2b7afce88",
+    "ref": "kit/f191e68606b2b7afce88",
+    "slug": "kit-f191e68606b2b7afce88",
+    "name": "Katsu 2D",
+    "kitId": "f191e68606b2b7afce88",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/a06da5b6c968c6e91fb5-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/a06da5b6c968c6e91fb5-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/a06da5b6c968c6e91fb5-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Katsu 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-d964378d72fa9c1392b8",
+    "ref": "kit/d964378d72fa9c1392b8",
+    "slug": "kit-d964378d72fa9c1392b8",
+    "name": "Libros Minecraft 2D 32x32",
+    "kitId": "d964378d72fa9c1392b8",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/b70f0b44e77da527deb8-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/b70f0b44e77da527deb8-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/b70f0b44e77da527deb8-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Libros Minecraft 2D 32x32 con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-21077d97663d33032326",
+    "ref": "kit/21077d97663d33032326",
+    "slug": "kit-21077d97663d33032326",
+    "name": "Libros minecraft 2D 16x16",
+    "kitId": "21077d97663d33032326",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/cc1bf9b06fda0b3a9bf7-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/cc1bf9b06fda0b3a9bf7-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/cc1bf9b06fda0b3a9bf7-0.webp",
+    "pieces": 256,
+    "buildHours": 1,
+    "price": 3090,
+    "description": "Arma tu figura de Libros minecraft 2D 16x16 con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 256",
+      "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 11.2 × 11.2 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-5e7d737f96c6c76c6fb3",
+    "ref": "kit/5e7d737f96c6c76c6fb3",
+    "slug": "kit-5e7d737f96c6c76c6fb3",
+    "name": "Macarons 2D",
+    "kitId": "5e7d737f96c6c76c6fb3",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/96676692d2c46b7aecfb-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/96676692d2c46b7aecfb-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/96676692d2c46b7aecfb-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Macarons 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-1738ee5b69c1257b3034",
+    "ref": "kit/1738ee5b69c1257b3034",
+    "slug": "kit-1738ee5b69c1257b3034",
+    "name": "Madeleines 2D",
+    "kitId": "1738ee5b69c1257b3034",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/d9fc5beabfce199d8aab-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/d9fc5beabfce199d8aab-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/d9fc5beabfce199d8aab-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Madeleines 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-8ed2418bccf9ac3a81dc",
+    "ref": "kit/8ed2418bccf9ac3a81dc",
+    "slug": "kit-8ed2418bccf9ac3a81dc",
+    "name": "Maki 2D",
+    "kitId": "8ed2418bccf9ac3a81dc",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/ae1ec90aaf1e755ada52-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/ae1ec90aaf1e755ada52-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/ae1ec90aaf1e755ada52-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Maki 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-572e696253e1bb6a32ac",
+    "ref": "kit/572e696253e1bb6a32ac",
+    "slug": "kit-572e696253e1bb6a32ac",
+    "name": "Matcha 2D",
+    "kitId": "572e696253e1bb6a32ac",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/a2babba396358f8b696d-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/a2babba396358f8b696d-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/a2babba396358f8b696d-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Matcha 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-1891a757e04212c0964f",
+    "ref": "kit/1891a757e04212c0964f",
+    "slug": "kit-1891a757e04212c0964f",
+    "name": "Mille feuille 2D",
+    "kitId": "1891a757e04212c0964f",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/48ba2d3de8f8615231a3-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/48ba2d3de8f8615231a3-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/48ba2d3de8f8615231a3-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Mille feuille 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-53a1a7e4dae8a7b334a5",
+    "ref": "kit/53a1a7e4dae8a7b334a5",
+    "slug": "kit-53a1a7e4dae8a7b334a5",
+    "name": "Mont Blanc 2D",
+    "kitId": "53a1a7e4dae8a7b334a5",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/9bc09690c944a29e0c14-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/9bc09690c944a29e0c14-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/9bc09690c944a29e0c14-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Mont Blanc 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-bcd900a20fc780f78680",
+    "ref": "kit/bcd900a20fc780f78680",
+    "slug": "kit-bcd900a20fc780f78680",
+    "name": "Mujer Maravilla 2D",
+    "kitId": "bcd900a20fc780f78680",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/bd567be6fdc4d13c0521-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/bd567be6fdc4d13c0521-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/bd567be6fdc4d13c0521-0.webp",
+    "pieces": 100,
+    "buildHours": 0,
+    "price": 1290,
+    "description": "Arma tu figura de Mujer Maravilla 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 100",
+      "Tiempo de Armado: 0 hora(s)",
+      "Medidas: 7 × 7 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-1ca7831119a89851b751",
+    "ref": "kit/1ca7831119a89851b751",
+    "slug": "kit-1ca7831119a89851b751",
+    "name": "Nigiri 2D",
+    "kitId": "1ca7831119a89851b751",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/6dec2689c2f56caa5c14-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/6dec2689c2f56caa5c14-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/6dec2689c2f56caa5c14-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Nigiri 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-4dcb12e9a7600302a45f",
+    "ref": "kit/4dcb12e9a7600302a45f",
+    "slug": "kit-4dcb12e9a7600302a45f",
+    "name": "Nuggets 2D",
+    "kitId": "4dcb12e9a7600302a45f",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/0fb0a3f569ec79e7db51-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/0fb0a3f569ec79e7db51-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/0fb0a3f569ec79e7db51-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Nuggets 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-5a2f3df223b76666afc6",
+    "ref": "kit/5a2f3df223b76666afc6",
+    "slug": "kit-5a2f3df223b76666afc6",
+    "name": "Omurice 2D",
+    "kitId": "5a2f3df223b76666afc6",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/fd5978557157b1753b2f-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/fd5978557157b1753b2f-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/fd5978557157b1753b2f-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Omurice 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-ac36ae464a9ecab5b4f0",
+    "ref": "kit/ac36ae464a9ecab5b4f0",
+    "slug": "kit-ac36ae464a9ecab5b4f0",
+    "name": "Onigiri 2D",
+    "kitId": "ac36ae464a9ecab5b4f0",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/0c3bd98ec3f73a6f99aa-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/0c3bd98ec3f73a6f99aa-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/0c3bd98ec3f73a6f99aa-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Onigiri 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-a98a6c7eaa428392170a",
+    "ref": "kit/a98a6c7eaa428392170a",
+    "slug": "kit-a98a6c7eaa428392170a",
+    "name": "Opera 2D",
+    "kitId": "a98a6c7eaa428392170a",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/0b86d6474efe1b199fff-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/0b86d6474efe1b199fff-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/0b86d6474efe1b199fff-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Opera 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-6035fcc5549427f9178d",
+    "ref": "kit/6035fcc5549427f9178d",
+    "slug": "kit-6035fcc5549427f9178d",
+    "name": "Pain au chocolat 2D",
+    "kitId": "6035fcc5549427f9178d",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/03727e78d9471ad8e135-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/03727e78d9471ad8e135-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/03727e78d9471ad8e135-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Pain au chocolat 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-e2de79aa7cede815867a",
+    "ref": "kit/e2de79aa7cede815867a",
+    "slug": "kit-e2de79aa7cede815867a",
+    "name": "Paisaje Fuji 2D",
+    "kitId": "e2de79aa7cede815867a",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/4fcfe0651c150538ed03-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/4fcfe0651c150538ed03-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/4fcfe0651c150538ed03-0.webp",
+    "pieces": 960,
+    "buildHours": 3,
+    "price": 11590,
+    "description": "Arma tu figura de Paisaje Fuji 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 960",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 14 × 33.6 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-cea405f7608f124c878b",
+    "ref": "kit/cea405f7608f124c878b",
+    "slug": "kit-cea405f7608f124c878b",
+    "name": "Paisaje Lago 2D",
+    "kitId": "cea405f7608f124c878b",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/a59effc24389af0687ca-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/a59effc24389af0687ca-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/a59effc24389af0687ca-0.webp",
+    "pieces": 960,
+    "buildHours": 3,
+    "price": 11590,
+    "description": "Arma tu figura de Paisaje Lago 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 960",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 14 × 33.6 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-3e200cfa9e15592ee555",
+    "ref": "kit/3e200cfa9e15592ee555",
+    "slug": "kit-3e200cfa9e15592ee555",
+    "name": "Paisaje Neon 2D",
+    "kitId": "3e200cfa9e15592ee555",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/8b2ef6065eea255b015d-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/8b2ef6065eea255b015d-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/8b2ef6065eea255b015d-0.webp",
+    "pieces": 960,
+    "buildHours": 3,
+    "price": 11590,
+    "description": "Arma tu figura de Paisaje Neon 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 960",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 14 × 33.6 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-fc087e020b4d4ca4fa09",
+    "ref": "kit/fc087e020b4d4ca4fa09",
+    "slug": "kit-fc087e020b4d4ca4fa09",
+    "name": "Paisaje Ola 2D",
+    "kitId": "fc087e020b4d4ca4fa09",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/23751eeda1b8a2373bb8-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/23751eeda1b8a2373bb8-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/23751eeda1b8a2373bb8-0.webp",
+    "pieces": 984,
+    "buildHours": 3,
+    "price": 11890,
+    "description": "Arma tu figura de Paisaje Ola 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 984",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 16.8 × 28.7 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-a7017b827bf3fa37ca4b",
+    "ref": "kit/a7017b827bf3fa37ca4b",
+    "slug": "kit-a7017b827bf3fa37ca4b",
+    "name": "Paisaje Pagoda 2D",
+    "kitId": "a7017b827bf3fa37ca4b",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/af86e96a1a6adc7ca005-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/af86e96a1a6adc7ca005-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/af86e96a1a6adc7ca005-0.webp",
+    "pieces": 960,
+    "buildHours": 3,
+    "price": 11590,
+    "description": "Arma tu figura de Paisaje Pagoda 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 960",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 14 × 33.6 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-3617e2a521474ce41e42",
+    "ref": "kit/3617e2a521474ce41e42",
+    "slug": "kit-3617e2a521474ce41e42",
+    "name": "Palestino 2D",
+    "kitId": "3617e2a521474ce41e42",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/e1a48e682490290631df-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/e1a48e682490290631df-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/e1a48e682490290631df-0.webp",
+    "pieces": 1702,
+    "buildHours": 6,
+    "price": 20490,
+    "description": "Arma tu figura de Palestino 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1702",
+      "Tiempo de Armado: 6 hora(s)",
+      "Medidas: 33.6 × 35.7 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-5934392eaf28d3f66302",
+    "ref": "kit/5934392eaf28d3f66302",
+    "slug": "kit-5934392eaf28d3f66302",
+    "name": "Palmier 2D",
+    "kitId": "5934392eaf28d3f66302",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/2baa42c0c36ae2b838fa-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/2baa42c0c36ae2b838fa-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/2baa42c0c36ae2b838fa-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Palmier 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-c83105869d40c890f79c",
+    "ref": "kit/c83105869d40c890f79c",
+    "slug": "kit-c83105869d40c890f79c",
+    "name": "Papas Fritas 2D",
+    "kitId": "c83105869d40c890f79c",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/345d7881703bde349498-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/345d7881703bde349498-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/345d7881703bde349498-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Papas Fritas 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-7638f7e660dc0479297d",
+    "ref": "kit/7638f7e660dc0479297d",
+    "slug": "kit-7638f7e660dc0479297d",
+    "name": "Parfait 2D",
+    "kitId": "7638f7e660dc0479297d",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/6f0ed10019aa2e995a00-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/6f0ed10019aa2e995a00-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/6f0ed10019aa2e995a00-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Parfait 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-1a0a631bfb8f25931baf",
+    "ref": "kit/1a0a631bfb8f25931baf",
+    "slug": "kit-1a0a631bfb8f25931baf",
+    "name": "Paris Brest 2D",
+    "kitId": "1a0a631bfb8f25931baf",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/3236fb9fd5c5f4a5e2e3-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/3236fb9fd5c5f4a5e2e3-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/3236fb9fd5c5f4a5e2e3-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Paris Brest 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-eaeddafba128de341014",
+    "ref": "kit/eaeddafba128de341014",
+    "slug": "kit-eaeddafba128de341014",
+    "name": "Pizza 2D",
+    "kitId": "eaeddafba128de341014",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/923e751e2be1b7b8bdf8-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/923e751e2be1b7b8bdf8-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/923e751e2be1b7b8bdf8-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Pizza 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-fdc0d79409be91f376cf",
+    "ref": "kit/fdc0d79409be91f376cf",
+    "slug": "kit-fdc0d79409be91f376cf",
+    "name": "Pollo Frito 2D",
+    "kitId": "fdc0d79409be91f376cf",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/c7aff5e6cf28517bdf40-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/c7aff5e6cf28517bdf40-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/c7aff5e6cf28517bdf40-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Pollo Frito 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-4087a27f474045ff5689",
+    "ref": "kit/4087a27f474045ff5689",
+    "slug": "kit-4087a27f474045ff5689",
+    "name": "Profiteroles 2D",
+    "kitId": "4087a27f474045ff5689",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/e65b8d01c111a63934ec-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/e65b8d01c111a63934ec-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/e65b8d01c111a63934ec-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Profiteroles 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-66102eb6131cd88c00fb",
+    "ref": "kit/66102eb6131cd88c00fb",
+    "slug": "kit-66102eb6131cd88c00fb",
+    "name": "Purin 2D",
+    "kitId": "66102eb6131cd88c00fb",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/3b7e4ad9184cd1a1b4dc-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/3b7e4ad9184cd1a1b4dc-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/3b7e4ad9184cd1a1b4dc-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Purin 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-33899bfda389688c0048",
+    "ref": "kit/33899bfda389688c0048",
+    "slug": "kit-33899bfda389688c0048",
+    "name": "Ramen 2D",
+    "kitId": "33899bfda389688c0048",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/4e1a00478031eb69a970-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/4e1a00478031eb69a970-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/4e1a00478031eb69a970-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Ramen 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-63cf2c7cda1753209768",
+    "ref": "kit/63cf2c7cda1753209768",
+    "slug": "kit-63cf2c7cda1753209768",
+    "name": "Religieuse 2D",
+    "kitId": "63cf2c7cda1753209768",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/ed76070facbf8ed71055-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/ed76070facbf8ed71055-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/ed76070facbf8ed71055-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Religieuse 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-d93583ffccaf164a3a2e",
+    "ref": "kit/d93583ffccaf164a3a2e",
+    "slug": "kit-d93583ffccaf164a3a2e",
+    "name": "Saint Honore 2D",
+    "kitId": "d93583ffccaf164a3a2e",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/114bcc50aef98a99d358-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/114bcc50aef98a99d358-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/114bcc50aef98a99d358-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Saint Honore 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-45dd21dc98f85b97ce11",
+    "ref": "kit/45dd21dc98f85b97ce11",
+    "slug": "kit-45dd21dc98f85b97ce11",
+    "name": "Sandwich 2D",
+    "kitId": "45dd21dc98f85b97ce11",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/3dfd5b3d2ce86d227802-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/3dfd5b3d2ce86d227802-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/3dfd5b3d2ce86d227802-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Sandwich 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-c141d036a73e52dde594",
+    "ref": "kit/c141d036a73e52dde594",
+    "slug": "kit-c141d036a73e52dde594",
+    "name": "Santiago Wanderers 2D",
+    "kitId": "c141d036a73e52dde594",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/496e551fd255a789cc19-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/496e551fd255a789cc19-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/496e551fd255a789cc19-0.webp",
+    "pieces": 1639,
+    "buildHours": 5,
+    "price": 19690,
+    "description": "Arma tu figura de Santiago Wanderers 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1639",
+      "Tiempo de Armado: 5 hora(s)",
+      "Medidas: 30.1 × 49.7 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-468fd8934deee1f35be4",
+    "ref": "kit/468fd8934deee1f35be4",
+    "slug": "kit-468fd8934deee1f35be4",
+    "name": "Soba 2D",
+    "kitId": "468fd8934deee1f35be4",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/8e447f1e0cf0ca6332ee-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/8e447f1e0cf0ca6332ee-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/8e447f1e0cf0ca6332ee-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Soba 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-a9eff04ed529ff422972",
+    "ref": "kit/a9eff04ed529ff422972",
+    "slug": "kit-a9eff04ed529ff422972",
+    "name": "Spiderman 2D",
+    "kitId": "a9eff04ed529ff422972",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D",
+      "Marvel",
+      "Cómics"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/17ad03cf8a5e0d5ea962-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/17ad03cf8a5e0d5ea962-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/17ad03cf8a5e0d5ea962-0.webp",
+    "pieces": 100,
+    "buildHours": 0,
+    "price": 1290,
+    "description": "Arma tu figura de Spiderman 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 100",
+      "Tiempo de Armado: 0 hora(s)",
+      "Medidas: 7 × 7 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-82046086cb7ee15fefe5",
+    "ref": "kit/82046086cb7ee15fefe5",
+    "slug": "kit-82046086cb7ee15fefe5",
+    "name": "Superman 2D",
+    "kitId": "82046086cb7ee15fefe5",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/19809e6c6f2c0e265fef-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/19809e6c6f2c0e265fef-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/19809e6c6f2c0e265fef-0.webp",
+    "pieces": 100,
+    "buildHours": 0,
+    "price": 1290,
+    "description": "Arma tu figura de Superman 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 100",
+      "Tiempo de Armado: 0 hora(s)",
+      "Medidas: 7 × 7 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-fc5135b6bc91ff667c26",
+    "ref": "kit/fc5135b6bc91ff667c26",
+    "slug": "kit-fc5135b6bc91ff667c26",
+    "name": "Abra 2D",
+    "kitId": "fc5135b6bc91ff667c26",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/be63aada3d5446683ecf-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/be63aada3d5446683ecf-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/be63aada3d5446683ecf-0.webp",
+    "pieces": 3072,
+    "buildHours": 10,
+    "price": 36890,
+    "description": "Arma tu figura de Abra 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 3072",
+      "Tiempo de Armado: 10 hora(s)",
+      "Medidas: 44.8 × 33.6 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-c161a441bc94b480cb91",
+    "ref": "kit/c161a441bc94b480cb91",
+    "slug": "kit-c161a441bc94b480cb91",
+    "name": "Arcanine 2D",
+    "kitId": "c161a441bc94b480cb91",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/ce968f4c356853da6bd8-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/ce968f4c356853da6bd8-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/ce968f4c356853da6bd8-0.webp",
+    "pieces": 3072,
+    "buildHours": 10,
+    "price": 36890,
+    "description": "Arma tu figura de Arcanine 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 3072",
+      "Tiempo de Armado: 10 hora(s)",
+      "Medidas: 44.8 × 33.6 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-68595b82789c0895d3b6",
+    "ref": "kit/68595b82789c0895d3b6",
+    "slug": "kit-68595b82789c0895d3b6",
+    "name": "Beedrill 2D",
+    "kitId": "68595b82789c0895d3b6",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/9872725a81f530eafaaa-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/9872725a81f530eafaaa-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/9872725a81f530eafaaa-0.webp",
+    "pieces": 3072,
+    "buildHours": 10,
+    "price": 36890,
+    "description": "Arma tu figura de Beedrill 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 3072",
+      "Tiempo de Armado: 10 hora(s)",
+      "Medidas: 44.8 × 33.6 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-b8deaa01463ad710ed0f",
+    "ref": "kit/b8deaa01463ad710ed0f",
+    "slug": "kit-b8deaa01463ad710ed0f",
+    "name": "Charmander 2D",
+    "kitId": "b8deaa01463ad710ed0f",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D",
+      "Pokémon",
+      "Videojuegos",
+      "Anime"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/93aec41e5cdfd01f4359-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/93aec41e5cdfd01f4359-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/93aec41e5cdfd01f4359-0.webp",
+    "pieces": 3072,
+    "buildHours": 10,
+    "price": 36890,
+    "description": "Arma tu figura de Charmander 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 3072",
+      "Tiempo de Armado: 10 hora(s)",
+      "Medidas: 44.8 × 33.6 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-b726e2ea8fce8a4302c6",
+    "ref": "kit/b726e2ea8fce8a4302c6",
+    "slug": "kit-b726e2ea8fce8a4302c6",
+    "name": "Clefairy 2D",
+    "kitId": "b726e2ea8fce8a4302c6",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/0f4b1ff672d8769fec20-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/0f4b1ff672d8769fec20-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/0f4b1ff672d8769fec20-0.webp",
+    "pieces": 3072,
+    "buildHours": 10,
+    "price": 36890,
+    "description": "Arma tu figura de Clefairy 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 3072",
+      "Tiempo de Armado: 10 hora(s)",
+      "Medidas: 44.8 × 33.6 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-565fddac8cc6abd077dc",
+    "ref": "kit/565fddac8cc6abd077dc",
+    "slug": "kit-565fddac8cc6abd077dc",
+    "name": "Cubone 2D",
+    "kitId": "565fddac8cc6abd077dc",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/08c2147b917e76b1442f-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/08c2147b917e76b1442f-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/08c2147b917e76b1442f-0.webp",
+    "pieces": 3072,
+    "buildHours": 10,
+    "price": 36890,
+    "description": "Arma tu figura de Cubone 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 3072",
+      "Tiempo de Armado: 10 hora(s)",
+      "Medidas: 44.8 × 33.6 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-ae6770a9d9338ffa3076",
+    "ref": "kit/ae6770a9d9338ffa3076",
+    "slug": "kit-ae6770a9d9338ffa3076",
+    "name": "Dewgong 2D",
+    "kitId": "ae6770a9d9338ffa3076",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/96e38c410e809750109d-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/96e38c410e809750109d-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/96e38c410e809750109d-0.webp",
+    "pieces": 3072,
+    "buildHours": 10,
+    "price": 36890,
+    "description": "Arma tu figura de Dewgong 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 3072",
+      "Tiempo de Armado: 10 hora(s)",
+      "Medidas: 44.8 × 33.6 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-c60042bbffd703d3f3b7",
+    "ref": "kit/c60042bbffd703d3f3b7",
+    "slug": "kit-c60042bbffd703d3f3b7",
+    "name": "Dragonair 2D",
+    "kitId": "c60042bbffd703d3f3b7",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/fd5a4c6b4c707c2f60cb-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/fd5a4c6b4c707c2f60cb-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/fd5a4c6b4c707c2f60cb-0.webp",
+    "pieces": 3072,
+    "buildHours": 10,
+    "price": 36890,
+    "description": "Arma tu figura de Dragonair 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 3072",
+      "Tiempo de Armado: 10 hora(s)",
+      "Medidas: 44.8 × 33.6 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-f3a3775692a40a4f8c16",
+    "ref": "kit/f3a3775692a40a4f8c16",
+    "slug": "kit-f3a3775692a40a4f8c16",
+    "name": "Jigglypuff 2D",
+    "kitId": "f3a3775692a40a4f8c16",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D",
+      "Pokémon",
+      "Videojuegos",
+      "Anime"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/ff352aa79a0c5e047cab-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/ff352aa79a0c5e047cab-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/ff352aa79a0c5e047cab-0.webp",
+    "pieces": 3072,
+    "buildHours": 10,
+    "price": 36890,
+    "description": "Arma tu figura de Jigglypuff 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 3072",
+      "Tiempo de Armado: 10 hora(s)",
+      "Medidas: 44.8 × 33.6 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-124faaf8eff61e7414c0",
+    "ref": "kit/124faaf8eff61e7414c0",
+    "slug": "kit-124faaf8eff61e7414c0",
+    "name": "Mewtwo 2D",
+    "kitId": "124faaf8eff61e7414c0",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D",
+      "Pokémon",
+      "Videojuegos",
+      "Anime"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/93437bd96a32f3c3092d-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/93437bd96a32f3c3092d-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/93437bd96a32f3c3092d-0.webp",
+    "pieces": 3072,
+    "buildHours": 10,
+    "price": 36890,
+    "description": "Arma tu figura de Mewtwo 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 3072",
+      "Tiempo de Armado: 10 hora(s)",
+      "Medidas: 44.8 × 33.6 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-74df5059c5cdbd0d2801",
+    "ref": "kit/74df5059c5cdbd0d2801",
+    "slug": "kit-74df5059c5cdbd0d2801",
+    "name": "Nidoran 2D",
+    "kitId": "74df5059c5cdbd0d2801",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/e8e724dc0aed67ec37d0-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/e8e724dc0aed67ec37d0-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/e8e724dc0aed67ec37d0-0.webp",
+    "pieces": 3072,
+    "buildHours": 10,
+    "price": 36890,
+    "description": "Arma tu figura de Nidoran 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 3072",
+      "Tiempo de Armado: 10 hora(s)",
+      "Medidas: 44.8 × 33.6 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-ad9d9d4d1a5bc69a94ce",
+    "ref": "kit/ad9d9d4d1a5bc69a94ce",
+    "slug": "kit-ad9d9d4d1a5bc69a94ce",
+    "name": "Ninetales 2D",
+    "kitId": "ad9d9d4d1a5bc69a94ce",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/7e18e1846f91756ca9cb-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/7e18e1846f91756ca9cb-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/7e18e1846f91756ca9cb-0.webp",
+    "pieces": 3072,
+    "buildHours": 10,
+    "price": 36890,
+    "description": "Arma tu figura de Ninetales 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 3072",
+      "Tiempo de Armado: 10 hora(s)",
+      "Medidas: 44.8 × 33.6 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-981c8b071dacb8de914c",
+    "ref": "kit/981c8b071dacb8de914c",
+    "slug": "kit-981c8b071dacb8de914c",
+    "name": "Persian 2D",
+    "kitId": "981c8b071dacb8de914c",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/4a16f2ce5637034fc1d3-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/4a16f2ce5637034fc1d3-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/4a16f2ce5637034fc1d3-0.webp",
+    "pieces": 3072,
+    "buildHours": 10,
+    "price": 36890,
+    "description": "Arma tu figura de Persian 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 3072",
+      "Tiempo de Armado: 10 hora(s)",
+      "Medidas: 44.8 × 33.6 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-aa2a02e4247d1f077a64",
+    "ref": "kit/aa2a02e4247d1f077a64",
+    "slug": "kit-aa2a02e4247d1f077a64",
+    "name": "Vaporeon 2D",
+    "kitId": "aa2a02e4247d1f077a64",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D",
+      "Pokémon",
+      "Videojuegos",
+      "Anime"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/5b2b41e4c815cd143f5b-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/5b2b41e4c815cd143f5b-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/5b2b41e4c815cd143f5b-0.webp",
+    "pieces": 3072,
+    "buildHours": 10,
+    "price": 36890,
+    "description": "Arma tu figura de Vaporeon 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 3072",
+      "Tiempo de Armado: 10 hora(s)",
+      "Medidas: 44.8 × 33.6 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-f37904b5711959960425",
+    "ref": "kit/f37904b5711959960425",
+    "slug": "kit-f37904b5711959960425",
+    "name": "Zubat 2D",
+    "kitId": "f37904b5711959960425",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/4ff5460d18a8efcda271-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/4ff5460d18a8efcda271-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/4ff5460d18a8efcda271-0.webp",
+    "pieces": 3072,
+    "buildHours": 10,
+    "price": 36890,
+    "description": "Arma tu figura de Zubat 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 3072",
+      "Tiempo de Armado: 10 hora(s)",
+      "Medidas: 44.8 × 33.6 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-224081f667d4d618e082",
+    "ref": "kit/224081f667d4d618e082",
+    "slug": "kit-224081f667d4d618e082",
+    "name": "Taiyaki 2D",
+    "kitId": "224081f667d4d618e082",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/788ee7c1f48acff203ad-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/788ee7c1f48acff203ad-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/788ee7c1f48acff203ad-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Taiyaki 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-6a3ba702736cd4bf3bc5",
+    "ref": "kit/6a3ba702736cd4bf3bc5",
+    "slug": "kit-6a3ba702736cd4bf3bc5",
+    "name": "Takoyaki 2D",
+    "kitId": "6a3ba702736cd4bf3bc5",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/93e54fceead5c85c4fbc-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/93e54fceead5c85c4fbc-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/93e54fceead5c85c4fbc-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Takoyaki 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-490ad33d0376f4c7a5b0",
+    "ref": "kit/490ad33d0376f4c7a5b0",
+    "slug": "kit-490ad33d0376f4c7a5b0",
+    "name": "Tamago 2D",
+    "kitId": "490ad33d0376f4c7a5b0",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/d81d8806c38923aa6e89-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/d81d8806c38923aa6e89-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/d81d8806c38923aa6e89-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Tamago 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-57831d606f6c170de331",
+    "ref": "kit/57831d606f6c170de331",
+    "slug": "kit-57831d606f6c170de331",
+    "name": "Tarte Tatin 2D",
+    "kitId": "57831d606f6c170de331",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/cbf6d026fbcef59e4dad-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/cbf6d026fbcef59e4dad-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/cbf6d026fbcef59e4dad-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Tarte Tatin 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-abff7b879bcd7a18c423",
+    "ref": "kit/abff7b879bcd7a18c423",
+    "slug": "kit-abff7b879bcd7a18c423",
+    "name": "Tarte aux fraises 2D",
+    "kitId": "abff7b879bcd7a18c423",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/89befc4e17eda2d1facf-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/89befc4e17eda2d1facf-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/89befc4e17eda2d1facf-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Tarte aux fraises 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-8d1da6441ac6166dc03c",
+    "ref": "kit/8d1da6441ac6166dc03c",
+    "slug": "kit-8d1da6441ac6166dc03c",
+    "name": "Tarte citron 2D",
+    "kitId": "8d1da6441ac6166dc03c",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/f208f993792e664fc0b2-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/f208f993792e664fc0b2-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/f208f993792e664fc0b2-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Tarte citron 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-64cdd95bf953f951ca54",
+    "ref": "kit/64cdd95bf953f951ca54",
+    "slug": "kit-64cdd95bf953f951ca54",
+    "name": "Udon 2D",
+    "kitId": "64cdd95bf953f951ca54",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/d704614764ad2120a41d-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/d704614764ad2120a41d-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/d704614764ad2120a41d-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Udon 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-edb8ab7e667ce9e83137",
+    "ref": "kit/edb8ab7e667ce9e83137",
+    "slug": "kit-edb8ab7e667ce9e83137",
+    "name": "Universidad Católica 2D",
+    "kitId": "edb8ab7e667ce9e83137",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/d21dead86a991420703a-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/d21dead86a991420703a-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/d21dead86a991420703a-0.webp",
+    "pieces": 1740,
+    "buildHours": 6,
+    "price": 20890,
+    "description": "Arma tu figura de Universidad Católica 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1740",
+      "Tiempo de Armado: 6 hora(s)",
+      "Medidas: 25.2 × 64.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-e6ffadbe2358e6f23f57",
+    "ref": "kit/e6ffadbe2358e6f23f57",
+    "slug": "kit-e6ffadbe2358e6f23f57",
+    "name": "Universidad de Chile 2D",
+    "kitId": "e6ffadbe2358e6f23f57",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/5b3a77e22f2de066ebf0-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/5b3a77e22f2de066ebf0-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/5b3a77e22f2de066ebf0-0.webp",
+    "pieces": 1706,
+    "buildHours": 6,
+    "price": 20490,
+    "description": "Arma tu figura de Universidad de Chile 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1706",
+      "Tiempo de Armado: 6 hora(s)",
+      "Medidas: 30.8 × 39.9 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-dbae518dc756d1098ce8",
+    "ref": "kit/dbae518dc756d1098ce8",
+    "slug": "kit-dbae518dc756d1098ce8",
+    "name": "Unión Española 2D",
+    "kitId": "dbae518dc756d1098ce8",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/44acbc3acb6a159d1257-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/44acbc3acb6a159d1257-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/44acbc3acb6a159d1257-0.webp",
+    "pieces": 1649,
+    "buildHours": 5,
+    "price": 19790,
+    "description": "Arma tu figura de Unión Española 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1649",
+      "Tiempo de Armado: 5 hora(s)",
+      "Medidas: 29.4 × 37.1 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-58993513132db7c169a8",
+    "ref": "kit/58993513132db7c169a8",
+    "slug": "kit-58993513132db7c169a8",
+    "name": "VI vice city 2D",
+    "kitId": "58993513132db7c169a8",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/f7be0a71638d97504e15-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/f7be0a71638d97504e15-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/f7be0a71638d97504e15-0.webp",
+    "pieces": 6603,
+    "buildHours": 22,
+    "price": 79290,
+    "description": "Arma tu figura de VI vice city 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 6603",
+      "Tiempo de Armado: 22 hora(s)",
+      "Medidas: 76.3 × 58.1 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-aa156c36a08003a7d15a",
+    "ref": "kit/aa156c36a08003a7d15a",
+    "slug": "kit-aa156c36a08003a7d15a",
+    "name": "Vento 2D",
+    "kitId": "aa156c36a08003a7d15a",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/1a3b719641a042011da1-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/1a3b719641a042011da1-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/1a3b719641a042011da1-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Vento 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-7210501aff963f4118b1",
+    "ref": "kit/7210501aff963f4118b1",
+    "slug": "kit-7210501aff963f4118b1",
+    "name": "Wolverine 2D",
+    "kitId": "7210501aff963f4118b1",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/db899eb1be4309694c82-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/db899eb1be4309694c82-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/db899eb1be4309694c82-0.webp",
+    "pieces": 100,
+    "buildHours": 0,
+    "price": 1290,
+    "description": "Arma tu figura de Wolverine 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 100",
+      "Tiempo de Armado: 0 hora(s)",
+      "Medidas: 7 × 7 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-a51ea9d8f4ba6a441d1c",
+    "ref": "kit/a51ea9d8f4ba6a441d1c",
+    "slug": "kit-a51ea9d8f4ba6a441d1c",
+    "name": "Wrap 2D",
+    "kitId": "a51ea9d8f4ba6a441d1c",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/c7e31a7ee7e05b120103-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/c7e31a7ee7e05b120103-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/c7e31a7ee7e05b120103-0.webp",
+    "pieces": 1024,
+    "buildHours": 3,
+    "price": 12290,
+    "description": "Arma tu figura de Wrap 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1024",
+      "Tiempo de Armado: 3 hora(s)",
+      "Medidas: 22.4 × 22.4 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-bb88d163d773e350c913",
+    "ref": "kit/bb88d163d773e350c913",
+    "slug": "kit-bb88d163d773e350c913",
+    "name": "Dratini posavaso 2D",
+    "kitId": "bb88d163d773e350c913",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/4fef0f83fd316163d1bc-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/4fef0f83fd316163d1bc-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/4fef0f83fd316163d1bc-0.webp",
+    "pieces": 181,
+    "buildHours": 1,
+    "price": 2190,
+    "description": "Arma tu figura de Dratini posavaso 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 181",
+      "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 11.2 × 10.5 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-670d3a941a2f0f293a34",
+    "ref": "kit/670d3a941a2f0f293a34",
+    "slug": "kit-670d3a941a2f0f293a34",
+    "name": "Dratini shiny posavaso 2D",
+    "kitId": "670d3a941a2f0f293a34",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/65a9b05713505cc14518-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/65a9b05713505cc14518-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/65a9b05713505cc14518-0.webp",
+    "pieces": 181,
+    "buildHours": 1,
+    "price": 2190,
+    "description": "Arma tu figura de Dratini shiny posavaso 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 181",
+      "Tiempo de Armado: 1 hora(s)",
+      "Medidas: 11.2 × 10.5 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-77c64980c1248072c79e",
+    "ref": "kit/77c64980c1248072c79e",
+    "slug": "kit-77c64980c1248072c79e",
+    "name": "Gta6 2D",
+    "kitId": "77c64980c1248072c79e",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/f7be0a71638d97504e15-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/f7be0a71638d97504e15-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/f7be0a71638d97504e15-0.webp",
+    "pieces": 6603,
+    "buildHours": 22,
+    "price": 79290,
+    "description": "Arma tu figura de Gta6 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 6603",
+      "Tiempo de Armado: 22 hora(s)",
+      "Medidas: 76.3 × 58.1 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
+  },
+  {
+    "id": "kit-aaf187033a085c694e33",
+    "ref": "kit/aaf187033a085c694e33",
+    "slug": "kit-aaf187033a085c694e33",
+    "name": "Ñublense 2D",
+    "kitId": "aaf187033a085c694e33",
+    "type": "1",
+    "typeName": "Kit de Armado",
+    "tags": [
+      "Figuras 2D"
+    ],
+    "category": "Figuras 2D",
+    "isVariable": false,
+    "allVariants": [],
+    "images": [
+      "https://pixchile.github.io/pix-guias/catalogo/d876cf3cd56e56579382-0.webp",
+      "https://pixchile.github.io/pix-guias/catalogo/d876cf3cd56e56579382-1.webp"
+    ],
+    "mainImage": "https://pixchile.github.io/pix-guias/catalogo/d876cf3cd56e56579382-0.webp",
+    "pieces": 1646,
+    "buildHours": 5,
+    "price": 19790,
+    "description": "Arma tu figura de Ñublense 2D con este kit de magickblocks Figuras 2D. Incluye las piezas necesarias y el acceso a las plantillas digitales. Nota: El color real puede diferir.",
+    "specs": [
+      "Piezas: 1646",
+      "Tiempo de Armado: 5 hora(s)",
+      "Medidas: 37.1 × 34.3 × 0.5 cm (ancho × alto × grosor)",
+      "¡Diseño Exclusivo!",
+      "Para Mayores de 6 Años"
+    ]
   }
 ]

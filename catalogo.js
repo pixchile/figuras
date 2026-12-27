@@ -18,23 +18,25 @@ const catalogoPix = (() => {
         const result = products.filter(p => p.type !== '1').map(p => ({...p}));
         const legacy = new Map(products.filter(p => p.kitId).map(p => [p.kitId,p]));
         const ids = new Set();
-        for (const {name,id,pieces,rev,dims} of kits) {
+        for (const {name,id,pieces,rev,dims,tipo} of kits) {
             const dimsOk = dims === undefined ||
                 (Array.isArray(dims) && dims.length === 3 && dims.every(n => Number.isSafeInteger(n) && n > 0));
             if (![id,rev].every(x => typeof x === 'string' && /^[a-f0-9]{20}$/.test(x)) ||
                 ids.has(id) || typeof name !== 'string' || !name.trim() || /[<>"'\\]/.test(name) ||
                 !Number.isSafeInteger(pieces) || pieces < 1 || !dimsOk) throw Error('Kit inválido');
             ids.add(id);
-            const tags = tagsFor(name, rules);
+            const flat = tipo === '2D';
+            const labels = tagsFor(name, rules);
+            const tags = flat ? [...new Set(['Figuras 2D', ...labels.filter(t => t !== 'General')])] : labels;
             const p = {id:'kit-'+id, ref:'kit/'+id, slug:'kit-'+id, ...legacy.get(id),
-                name:name[0].toUpperCase()+name.slice(1),
+                name:name[0].toUpperCase()+name.slice(1) + (flat && !/\b2d\b/i.test(name) ? ' 2D' : ''),
                 kitId:id, type:'1', typeName:type.nombre, tags, category:tags[0],
                 isVariable:false, allVariants:[]};
             result.push(p);
             const images = [0,1].map(i => base+rev+'-'+i+'.webp');
             const hours = Math.round(pieces/300);
             const measures = dims
-                ? [dims[0]*7, dims[1]*7, dims[2]*5].map(mm => Number((mm/10).toFixed(1))).join(' × ') + ' cm (ancho × fondo × alto)'
+                ? [dims[0]*7, dims[1]*7, dims[2]*5].map(mm => Number((mm/10).toFixed(1))).join(' × ') + (flat ? ' cm (ancho × alto × grosor)' : ' cm (ancho × fondo × alto)')
                 : '';
             const fields = {name:p.name, category:p.category, pcs:pieces, hours, dims:measures};
             const fill = tpl => {

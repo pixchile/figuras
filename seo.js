@@ -9,6 +9,7 @@ const kind = p => p.isPack ? 'Pack de figuras' : p.type === '1' ? 'Kit de armado
 const time = h => !h ? 'menos de una hora' : h === 1 ? 'una hora' : h + ' horas';
 const alt = (p,i) => (p.altText || (p.name + ' · ' + kind(p))) + (i ? ' · vista ' + (i+1) : '');
 const descriptions = {
+    'Figuras 2D': 'Arma figuras planas con una sola capa de mini bloques. Compara los diseños, las medidas y el número de piezas de cada kit.',
     'Pokémon': 'Encuentra Pokémon por separado o reúne varios personajes en un pack. Compara el tamaño de las figuras y las piezas de cada kit.',
     'Dragon Ball': 'Elige tu personaje de Dragon Ball y compara las versiones disponibles por tamaño, precio y tiempo de armado.',
     'Videojuegos': 'Explora personajes y objetos de videojuegos para armar con mini bloques. Cada ficha muestra el precio y las piezas del kit.',
@@ -76,7 +77,8 @@ ${schema ? '<script type="application/ld+json">'+JSON.stringify(schema).replaceA
         const title = kit ? `${p.name} · Kit de ${count} piezas${p.category === 'General' ? '' : ' · '+p.category}` : p.name + ' · ' + kind(p);
         const specs = (p.specs || []).filter(s => !/^(Piezas:|Tiempo de Armado:)/i.test(s))
             .map(s => s.replace(/(\d)\.(\d)/g,'$1,$2'));
-        const height = specs.find(s => s.startsWith('Medidas:'))?.match(/× ([\d,]+) cm/)?.[1];
+        const measures = specs.find(s => s.startsWith('Medidas:'));
+        const height = measures?.match(p.category === 'Figuras 2D' ? /× ([\d,]+) ×/ : /× ([\d,]+) cm/)?.[1];
         const desc = kit ? `Arma ${p.name} con ${count} mini bloques.${height ? ' La figura mide '+height+' cm de alto.' : ''} Tiempo estimado de armado: ${time(p.buildHours)}. Incluye piezas y guía digital.` :
             p.isPack ? p.name + ' incluye ' + p.packItems.map(i=>i.name).join(', ') + '.' : p.description || p.name;
         const schema = {'@context':'https://schema.org','@type':'Product',name:p.name,description:desc,

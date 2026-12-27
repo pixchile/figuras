@@ -2,7 +2,7 @@
 
 ## Alta automática de kits
 
-Agrega un archivo .vox por figura en la raíz de modelos/ del repositorio privado de guías. No subas modelos a este repositorio público. El nombre del archivo determina el título y el número de piezas determina el precio. Se excluyen los planos 2D.
+Agrega un archivo .vox por figura en la raíz de modelos/ del repositorio privado de guías. No subas modelos a este repositorio público. El nombre del archivo determina el título y el número de piezas determina el precio. Para publicar un kit en Figuras 2D, guarda un PNG o un VOX de una capa en modelos/2D/ o sus subcarpetas. Se cuenta una pieza por píxel opaco o bloque y se aplica el mismo precio por pieza que en los kits 3D.
 
 La tienda abierta lee el índice público de pix-guias/catalogo/ al cargar. Muestra dos WebP por kit, sin visor ni QR. Al retirar un VOX, el kit y los packs que lo necesitan desaparecen del listado en vivo. El archivo referencias.json conserva los enlaces y nombres anteriores de los kits migrados.
 
