@@ -14,7 +14,7 @@ test('Vista del carrito con SDK simulado', async ()=>{
         allProducts:[{id:'legacy',kitId:'a'.repeat(20),type:'1'}],
         document:{
             querySelector:()=>({before(){}}),
-            createElement:tag=>tag==='section'?panel:tag==='p'&&!gotStatus?(gotStatus=true,status):{style:{},append(el){elements.push(el)},showModal(){}},
+            createElement:tag=>tag==='section'?panel:tag==='p'&&!gotStatus?(gotStatus=true,status):{style:{},cloneNode(){return this},replaceChildren(){},append(el){elements.push(el)},showModal(){}},
             getElementById:()=>({before(){}}),
             body:{append(){}},head:{append(script){script.onload();}}
         },
