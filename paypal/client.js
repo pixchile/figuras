@@ -14,27 +14,38 @@
     const lines = () => cart.map(item=>({
         kit:allProducts.find(p=>p.id===item.id && p.type==='1')?.kitId,qty:item.quantity
     }));
+    let configPromise;
+    async function getConfig() {
+        return configPromise ??= call('config');
+    }
     async function call(action,body={}) {
+        if (action!=='config') body.mode=(await getConfig()).mode;
         const response = await fetch('/api/paypal',{method:'POST',
             headers:{'Content-Type':'application/json'},body:JSON.stringify({action,...body})});
-        if (!response.ok) throw Object.assign(Error('PayPal'),{status:response.status});
+        if (!response.ok) {
+            const {reason}=await response.json().catch(()=>({}));
+            throw Object.assign(Error('PayPal'),{status:response.status,reason});
+        }
         return response.json();
     }
     const recover=document.createElement('button');
     recover.type='button';
     recover.className='checkout-btn';
     document.querySelector('#cartFooter').before(recover);
-    const key='pix-last-sandbox-order';
+    const key=mode=>'pix-last-'+mode+'-order';
     function remember(order) {
-        recover.textContent='Recuperar guías de prueba';
+        recover.textContent='Recuperar mis guías';
         recover.onclick=()=>confirmPayment(order,true);
         if (order.id) {
-            try { sessionStorage.setItem(key,JSON.stringify({id:order.id})); } catch {}
+            try { sessionStorage.setItem(key(order.mode),JSON.stringify({id:order.id})); } catch {}
         }
     }
-    let saved;
-    try { saved=JSON.parse(sessionStorage.getItem(key)); } catch {}
-    remember(saved?.id ? saved : {});
+    remember({});
+    recover.onclick=async()=>{
+        let saved;
+        try { saved=JSON.parse(sessionStorage.getItem(key((await getConfig()).mode))); } catch {}
+        await confirmPayment(saved?.id?saved:{},true);
+    };
 
     function showDelivery(receipt,delivery) {
         inline.replaceChildren();
@@ -87,7 +98,7 @@
         recover.disabled=true;
         status.textContent='Comprobando pago…';
         try {
-            const {receipt,delivery,id}=await call(lookup?'recover':'capture',{id:order.id,lines:order.items});
+            const {receipt,delivery,id,mode}=await call(lookup?'recover':'capture',{id:order.id,lines:order.items});
             if (!receipt) throw Error();
             if (!lookup && order.snapshot===JSON.stringify(cart)) {
                 cart=[];
@@ -97,11 +108,17 @@
             pending=null;
             uncertain=false;
             slot.hidden=false;
-            remember({id:id||order.id});
-            status.textContent='Pago de prueba confirmado. Referencia '+receipt;
+            remember({id:id||order.id,mode});
+            status.textContent=(mode==='live'?'Pago confirmado. Referencia ':'Pago de prueba confirmado. Referencia ')+receipt;
             try { showDelivery(receipt,delivery); }
             catch {status.textContent+=' Vuelve a consultar el pedido para abrir los enlaces.';}
         } catch (error) {
+            if (error.reason==='delivery_unavailable') {
+                uncertain=false;
+                slot.hidden=false;
+                status.textContent='No pudimos preparar las guías. No se realizó el cobro. Inténtalo más tarde.';
+                return;
+            }
             status.textContent=lookup ? (error.status===403?'No se encontró la sesión de compra en este navegador.':'No se pudo recuperar el pedido. No se realizó otro cobro.') : 'No se pudo verificar el pedido '+order.id+'. Revisa PayPal antes de repetir.';
         } finally {
             recover.disabled=false;
@@ -116,11 +133,13 @@
         });
         if (settings) {
             const usd = cart.reduce((n,x)=>n+x.quantity*settings.cents,0)/100;
-            label.textContent='Prueba PayPal · Plantillas digitales · US$'+usd.toFixed(2)+' (sin cobro real)';
+            label.textContent=settings.mode==='live'
+                ? 'Pagar con PayPal · US$'+usd.toFixed(2)+' en total · Entrega en pantalla. Guarda tus enlaces al pagar.'
+                : 'Prueba PayPal · Plantillas digitales · US$'+usd.toFixed(2)+' (sin cobro real)';
         }
     }
     async function setup() {
-        settings = await call('config');
+        settings = await getConfig();
         update();
         await new Promise((resolve,reject)=>{
             const script = document.createElement('script');
@@ -139,7 +158,7 @@
                 const items = lines();
                 const {id} = await call('create',{lines:items});
                 if (!id) throw Error();
-                pending={snapshot,items,id};
+                pending={snapshot,items,id,mode:settings.mode};
                 return id;
             },
             async onApprove({orderID}) {
