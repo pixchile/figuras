@@ -20,13 +20,13 @@ export async function deliver(env,order,lines,byId) {
             return {name:title(k),url:catalogBase+k.rev+'-0.webp'};
         })};
     }
-    if (!env.PIX_INDEX_READ) throw Error('Missing private source');
+    if (!env.PIX_INDEX_READ) return {mode:'unavailable',reason:'missing',links:[]};
     const response=await fetch(indexUrl,{
         headers:{Authorization:'Bearer '+env.PIX_INDEX_READ,Accept:'application/vnd.github.raw+json',
             'User-Agent':'PixChile-Delivery','Cache-Control':'no-cache'},
         redirect:'error',signal:AbortSignal.timeout(10000)
     });
-    if (!response.ok) throw Error('Index unavailable');
+    if (!response.ok) return {mode:'unavailable',reason:'denied',links:[]};
     const {modelos}=await response.json();
     const lookup=new Map();
     const wanted=new Set(lines.map(l=>l.kit));
@@ -37,8 +37,8 @@ export async function deliver(env,order,lines,byId) {
         if (lookup.has(kit) || !/^[a-f0-9]{24}$/.test(row.slug)) throw Error('Invalid index');
         lookup.set(kit,row.slug);
     }));
+    if (selected.some(k=>!lookup.has(k.id))) return {mode:'unavailable',reason:'unmatched',links:[]};
     return {mode:'guides',links:selected.map(k=>{
-        if (!lookup.has(k.id)) throw Error('Guide unavailable');
         return {name:title(k),url:guideBase+lookup.get(k.id)};
     })};
 }
