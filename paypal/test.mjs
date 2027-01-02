@@ -72,3 +72,50 @@ test('Sandbox con PayPal y catálogo simulados',async t=>{
     assert.equal((await request('recover')).status,403);
     assert.equal(captures,2);
 });
+
+test('Live aislado, índice privado obligatorio y entrega tras captura completa', async t=>{
+    const shop='https://figuras-6it.pages.dev';
+    const live={PAYPAL_MODE:'live',PAYPAL_LIVE_ID:'live-id',PAYPAL_LIVE_SECRET:'mock',PIX_INDEX_READ:'example'};
+    let session='',unit,available=false,calls=0,paid=false;
+    const send=(action,mode='live',origin=shop)=>onRequestPost({env:live,request:new Request(origin+'/api/paypal',{
+        method:'POST',headers:{Origin:origin,Cookie:session,'Content-Type':'application/json'},
+        body:JSON.stringify({action,id,mode,lines})})});
+    t.mock.method(globalThis,'fetch',async (url,opts)=>{
+        if(url.endsWith('kits.json')) return Response.json([{id:kit,name:'Demo'}]);
+        if(url.startsWith('https://api.github.com/')) return available?
+            Response.json({modelos:[{archivo:'Demo.vox',slug:'a'.repeat(24)}]}):Response.json({}, {status:403});
+        assert.equal(new URL(url).origin,'https://api-m.paypal.com');
+        if(url.endsWith('/token')) {
+            assert.equal(opts.headers.Authorization,'Basic '+btoa('live-id:mock'));
+            return Response.json({access_token:'mock'});
+        }
+        if(url.endsWith('/orders')) {
+            unit=JSON.parse(opts.body).purchase_units[0];
+            return Response.json({id});
+        }
+        if(url.endsWith('/'+id)) return Response.json({id,status:'APPROVED',purchase_units:[unit]});
+        if(url.endsWith('/capture')) {
+            calls++;
+            return Response.json({status:'COMPLETED',purchase_units:[{payments:{captures:[
+                {status:paid?'COMPLETED':'PENDING',amount:unit.amount,id:'receipt'}]}}]});
+        }
+        throw Error('Unexpected request');
+    });
+    assert.equal((await send('config','live','https://preview.test')).status,503);
+    assert.deepEqual(await (await send('config')).json(),{mode:'live',cents:200,clientId:'live-id'});
+    assert.equal((await send('create','sandbox')).status,409);
+    const created=await send('create');
+    session=created.headers.get('set-cookie').split(';')[0];
+    assert.ok(session.startsWith('__Host-pix-live-'));
+    assert.equal((await send('capture')).status,503);
+    assert.equal(calls,0);
+    available=true;
+    const pending=await send('capture');
+    assert.equal(pending.status,409);
+    assert.equal((await pending.json()).delivery,undefined);
+    paid=true;
+    const confirmed=await (await send('capture')).json();
+    assert.equal(confirmed.delivery.mode,'guides');
+    assert.equal(confirmed.mode,'live');
+    assert.equal(confirmed.delivery.links.length,1);
+});
