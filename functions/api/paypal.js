@@ -1,7 +1,7 @@
 import {deliver} from '../../paypal/delivery.js';
-// Solo Sandbox. Las credenciales se configuran en Cloudflare Pages.
+// Only the production hostname can serve Live. Default to Sandbox.
 const cents = 200;
-const api = 'https://api-m.sandbox.paypal.com';
+const shop='https://figuras-6it.pages.dev';
 const catalog = 'https://pixchile.github.io/pix-guias/catalogo/kits.json';
 const money = cents => ({currency_code:'USD', value:(cents/100).toFixed(2)});
 const reply = (body,status=200) => Response.json(body,{status,headers:{'Cache-Control':'no-store'}});
@@ -15,12 +15,21 @@ async function json(url,options={}) {
 export async function onRequestPost({request,env}) {
     if (request.headers.get('Origin') !== new URL(request.url).origin ||
         request.headers.get('Content-Type') !== 'application/json') return reply({},403);
-    if (!env.PAYPAL_SANDBOX_ID || !env.PAYPAL_SANDBOX_SECRET) return reply({},503);
+    const mode=env.PAYPAL_MODE ?? 'sandbox';
+    const live=mode==='live';
+    if (!['live','sandbox'].includes(mode) || (live && new URL(request.url).origin!==shop)) return reply({},503);
+    const api=live?'https://api-m.paypal.com':'https://api-m.sandbox.paypal.com';
+    const clientId=live?env.PAYPAL_LIVE_ID:env.PAYPAL_SANDBOX_ID;
+    const secret=live?env.PAYPAL_LIVE_SECRET:env.PAYPAL_SANDBOX_SECRET;
+    if (!clientId || !secret || (live && !env.PIX_INDEX_READ)) return reply({},503);
+    const prefix=live?'__Host-pix-live-':'__Host-pix-';
     const data = await request.json().catch(()=>null);
-    if (data?.action === 'config') return reply({clientId:env.PAYPAL_SANDBOX_ID, cents});
+    if (data?.action === 'config') return reply({clientId,cents,mode});
+    // Do not accept payments from stale tabs showing the other environment.
+    if ((data?.mode ?? 'sandbox')!==mode) return reply({},409);
     const action=data?.action;
     const cookie=(request.headers.get('Cookie')||'').split(/; */);
-    const saved=cookie.map(c=>/^__Host-pix-([A-Z0-9]{10,32})=/.exec(c)?.[1]).filter(Boolean);
+    const saved=cookie.filter(c=>c.startsWith(prefix)).map(c=>/^([A-Z0-9]{10,32})=/.exec(c.slice(prefix.length))?.[1]).filter(Boolean);
     const recover=action==='recover';
     const id=data?.id ?? (recover?saved.at(-1):undefined);
     let lines=data?.lines;
@@ -33,7 +42,7 @@ export async function onRequestPost({request,env}) {
     if (!recover && !valid()) return reply({},400);
     try {
         const token = await json(api+'/v1/oauth2/token',{
-            method:'POST', headers:{Authorization:'Basic '+btoa(env.PAYPAL_SANDBOX_ID+':'+env.PAYPAL_SANDBOX_SECRET),
+            method:'POST', headers:{Authorization:'Basic '+btoa(clientId+':'+secret),
                 'Content-Type':'application/x-www-form-urlencoded'},body:'grant_type=client_credentials'
         });
         const orders = (suffix,body,key)=>json(api+'/v2/checkout/orders'+suffix,{
@@ -44,7 +53,7 @@ export async function onRequestPost({request,env}) {
         const existing=action==='create'?null:await orders('/'+id);
         if (action!=='create') {
             const unit=existing.purchase_units?.[0];
-            if (!unit?.custom_id || !cookie.includes('__Host-pix-'+id+'='+unit.custom_id)) return reply({},403);
+            if (!unit?.custom_id || !cookie.includes(prefix+id+'='+unit.custom_id)) return reply({},403);
             if (recover) {
                 if (existing.status!=='COMPLETED') return reply({},409);
                 // Only use PayPal's line items. Recovery must never initiate a capture.
@@ -70,7 +79,7 @@ export async function onRequestPost({request,env}) {
             if (!/^[A-Z0-9]{10,32}$/.test(order.id || '')) return reply({},502);
             // Bind the approved order to this browser before granting access.
             return Response.json({id:order.id},{headers:{'Cache-Control':'no-store',
-                'Set-Cookie':'__Host-pix-'+order.id+'='+session+'; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=86400'}});
+                'Set-Cookie':prefix+order.id+'='+session+'; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=86400'}});
         }
         const order = existing;
         const unit = order.purchase_units?.[0];
@@ -79,18 +88,24 @@ export async function onRequestPost({request,env}) {
             !matches(unit.amount) || unit.items?.length!==items.length ||
             !items.every(i=>unit.items.some(j=>j.sku===i.sku && j.quantity===i.quantity &&
                 j.unit_amount?.currency_code==='USD' && j.unit_amount.value===i.unit_amount.value))) return reply({},409);
+        // Resolve every guide privately before charging. Never send links for a pending capture.
+        let delivery;
+        if (live && !recover && order.status==='APPROVED') {
+            try { delivery=await deliver(env,order,lines,byId); } catch {}
+            if (delivery?.mode!=='guides' || delivery.links.length!==items.length)
+                return reply({reason:'delivery_unavailable'},503);
+        }
         const result = !recover && order.status==='APPROVED' ? await orders('/'+id+'/capture',{},'pix-'+id) : order;
         const capture = result.purchase_units?.[0]?.payments?.captures?.[0];
         if (result.status!=='COMPLETED' || capture?.status!=='COMPLETED' ||
             !capture.id || !matches(capture.amount)) return reply({},409);
-        let delivery;
         try {
-            delivery=await deliver(env,order,lines,byId);
+            delivery ??= await deliver(env,order,lines,byId);
         } catch {
             // Preserve the receipt even if the private index is temporarily unavailable.
             delivery={mode:'unavailable',links:[]};
         }
-        return reply({receipt:capture.id,delivery,id});
+        return reply({receipt:capture.id,delivery,id,mode});
     } catch {
         return reply({},502);
     }
