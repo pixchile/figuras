@@ -18,22 +18,20 @@ export async function onRequestPost({request,env}) {
     if (!env.PAYPAL_SANDBOX_ID || !env.PAYPAL_SANDBOX_SECRET) return reply({},503);
     const data = await request.json().catch(()=>null);
     if (data?.action === 'config') return reply({clientId:env.PAYPAL_SANDBOX_ID, cents});
-    const {action,lines,id} = data || {};
-    if (!['create','capture'].includes(action) || !Array.isArray(lines) ||
-        !lines.length || lines.length>50 || new Set(lines.map(x=>x?.kit)).size!==lines.length ||
-        lines.some(x=>typeof x?.kit!=='string' || !/^[a-f0-9]{20}$/.test(x.kit) ||
-            !Number.isInteger(x.qty) || x.qty<1 || x.qty>99) ||
-        (action==='capture' && (typeof id!=='string' || !/^[A-Z0-9]{10,32}$/.test(id)))) return reply({},400);
+    const action=data?.action;
+    const cookie=(request.headers.get('Cookie')||'').split(/; */);
+    const saved=cookie.map(c=>/^__Host-pix-([A-Z0-9]{10,32})=/.exec(c)?.[1]).filter(Boolean);
+    const recover=action==='recover';
+    const id=data?.id ?? (recover?saved.at(-1):undefined);
+    let lines=data?.lines;
+    if (!['create','capture','recover'].includes(action)) return reply({},400);
+    if (action!=='create' && !saved.includes(id)) return reply({},403);
+    const valid=()=>Array.isArray(lines) && lines.length>0 && lines.length<=50 &&
+        new Set(lines.map(x=>x?.kit)).size===lines.length &&
+        lines.every(x=>typeof x?.kit==='string' && /^[a-f0-9]{20}$/.test(x.kit) &&
+            Number.isInteger(x.qty) && x.qty>=1 && x.qty<=99);
+    if (!recover && !valid()) return reply({},400);
     try {
-        const kits = await json(catalog);
-        const byId = new Map(kits.map(k=>[k.id,k]));
-        if (lines.some(x=>!byId.has(x.kit))) return reply({},409);
-        const items = lines.map(({kit,qty})=>{
-            const k = byId.get(kit);
-            return {sku:'template-'+kit, name:('Plantilla digital '+(k.tipo==='2D'?'2D ':'')+k.name).slice(0,120),
-                quantity:String(qty),category:'DIGITAL_GOODS',unit_amount:money(cents)};
-        });
-        const total = money(lines.reduce((n,x)=>n+x.qty*cents,0));
         const token = await json(api+'/v1/oauth2/token',{
             method:'POST', headers:{Authorization:'Basic '+btoa(env.PAYPAL_SANDBOX_ID+':'+env.PAYPAL_SANDBOX_SECRET),
                 'Content-Type':'application/x-www-form-urlencoded'},body:'grant_type=client_credentials'
@@ -43,6 +41,26 @@ export async function onRequestPost({request,env}) {
                 'Content-Type':'application/json',Prefer:'return=representation',
                 ...(key?{'PayPal-Request-Id':key}:{})},body:body?JSON.stringify(body):undefined
         });
+        const existing=action==='create'?null:await orders('/'+id);
+        if (action!=='create') {
+            const unit=existing.purchase_units?.[0];
+            if (!unit?.custom_id || !cookie.includes('__Host-pix-'+id+'='+unit.custom_id)) return reply({},403);
+            if (recover) {
+                if (existing.status!=='COMPLETED') return reply({},409);
+                // Only use PayPal's line items. Recovery must never initiate a capture.
+                lines=unit.items?.map(i=>({kit:/^template-([a-f0-9]{20})$/.exec(i.sku)?.[1],qty:Number(i.quantity)}));
+                if (!valid()) return reply({},409);
+            }
+        }
+        const kits = await json(catalog);
+        const byId = new Map(kits.map(k=>[k.id,k]));
+        if (lines.some(x=>!byId.has(x.kit))) return reply({},409);
+        const items = lines.map(({kit,qty})=>{
+            const k = byId.get(kit);
+            return {sku:'template-'+kit, name:('Plantilla digital '+(k.tipo==='2D'?'2D ':'')+k.name).slice(0,120),
+                quantity:String(qty),category:'DIGITAL_GOODS',unit_amount:money(cents)};
+        });
+        const total = money(lines.reduce((n,x)=>n+x.qty*cents,0));
         if (action==='create') {
             const session=crypto.randomUUID();
             const order = await orders('',{intent:'CAPTURE',
@@ -54,16 +72,14 @@ export async function onRequestPost({request,env}) {
             return Response.json({id:order.id},{headers:{'Cache-Control':'no-store',
                 'Set-Cookie':'__Host-pix-'+order.id+'='+session+'; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=86400'}});
         }
-        const order = await orders('/'+id);
+        const order = existing;
         const unit = order.purchase_units?.[0];
         const matches = a=>a?.currency_code==='USD' && a.value===total.value;
-        const cookie=(request.headers.get('Cookie')||'').split(/; */);
-        if (!unit?.custom_id || !cookie.includes('__Host-pix-'+id+'='+unit.custom_id)) return reply({},403);
         if (order.id!==id || order.purchase_units?.length!==1 || unit?.reference_id!=='pix-templates' ||
             !matches(unit.amount) || unit.items?.length!==items.length ||
             !items.every(i=>unit.items.some(j=>j.sku===i.sku && j.quantity===i.quantity &&
                 j.unit_amount?.currency_code==='USD' && j.unit_amount.value===i.unit_amount.value))) return reply({},409);
-        const result = order.status==='APPROVED' ? await orders('/'+id+'/capture',{},'pix-'+id) : order;
+        const result = !recover && order.status==='APPROVED' ? await orders('/'+id+'/capture',{},'pix-'+id) : order;
         const capture = result.purchase_units?.[0]?.payments?.captures?.[0];
         if (result.status!=='COMPLETED' || capture?.status!=='COMPLETED' ||
             !capture.id || !matches(capture.amount)) return reply({},409);
@@ -74,7 +90,7 @@ export async function onRequestPost({request,env}) {
             // Preserve the receipt even if the private index is temporarily unavailable.
             delivery={mode:'unavailable',links:[]};
         }
-        return reply({receipt:capture.id,delivery});
+        return reply({receipt:capture.id,delivery,id});
     } catch {
         return reply({},502);
     }
