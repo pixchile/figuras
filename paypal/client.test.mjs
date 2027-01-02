@@ -1,0 +1,42 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {runInNewContext} from 'node:vm';
+
+test('Vista del carrito con SDK simulado', async ()=>{
+    let buttons,refresh,saved=false;
+    const slot={},label={},panel={style:{},children:[label,slot]},status={setAttribute(){}};
+    const ctx={
+        cart:[{id:'legacy',isTemplateOnly:true,quantity:1}],
+        allProducts:[{id:'legacy',kitId:'a'.repeat(20),type:'1'}],
+        document:{
+            querySelector:()=>({before(){}}),
+            createElement:tag=>tag==='section'?panel:status,
+            getElementById:()=>({before(){}}),
+            head:{append(script){script.onload();}}
+        },
+        MutationObserver:class {constructor(fn){refresh=fn} observe(){}},
+        window:{paypal:{FUNDING:{PAYPAL:'paypal'},Buttons(opts){buttons=opts;return {render(){}}}}},
+        fetch:async()=>Response.json({clientId:'sample',cents:200,id:'ORDER',receipt:'CONFIRMED'}),
+        saveCart(){saved=true},updateCartUI(){refresh()}
+    };
+    runInNewContext(readFileSync('paypal/client.js','utf8'),ctx);
+    await new Promise(resolve=>setImmediate(resolve));
+    assert.match(label.textContent,/2\.00/);
+    await buttons.createOrder();
+    ctx.cart[0].quantity=2;
+    refresh();
+    assert.match(label.textContent,/4\.00/);
+    await buttons.onApprove({orderID:'ORDER'});
+    assert.equal(saved,false);
+    buttons.onCancel();
+    assert.equal(ctx.cart.length,1);
+    await buttons.createOrder();
+    await buttons.onApprove({orderID:'ORDER'});
+    assert.equal(ctx.cart.length,0);
+    assert.equal(saved,true);
+    assert.match(status.textContent,/CONFIRMED/);
+    ctx.cart.push({type:'1'});
+    refresh();
+    assert.equal(panel.hidden,true);
+});
