@@ -14,7 +14,7 @@ export async function deliver(env,order,lines,byId) {
     const email=order.payment_source?.paypal?.email_address || order.payer?.email_address;
     const selected=lines.map(({kit})=>byId.get(kit));
     const title=k=>k.name+(k.tipo==='2D'?' (2D)':'');
-    if (!allowed || !allowed.endsWith('@personal.example.com') || email?.toLowerCase()!==allowed) {
+    if (env.PAYPAL_MODE!=='live' && (!allowed || !allowed.endsWith('@personal.example.com') || email?.toLowerCase()!==allowed)) {
         return {mode:'preview',links:selected.map(k=>{
             if (!/^[a-f0-9]{20}$/.test(k.rev)) throw Error('Preview unavailable');
             return {name:title(k),url:catalogBase+k.rev+'-0.webp'};
