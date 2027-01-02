@@ -1,3 +1,4 @@
+import {deliver} from '../../paypal/delivery.js';
 // Solo Sandbox. Las credenciales se configuran en Cloudflare Pages.
 const cents = 200;
 const api = 'https://api-m.sandbox.paypal.com';
@@ -43,15 +44,21 @@ export async function onRequestPost({request,env}) {
                 ...(key?{'PayPal-Request-Id':key}:{})},body:body?JSON.stringify(body):undefined
         });
         if (action==='create') {
+            const session=crypto.randomUUID();
             const order = await orders('',{intent:'CAPTURE',
                 payment_source:{paypal:{experience_context:{shipping_preference:'NO_SHIPPING',user_action:'PAY_NOW'}}},
-                purchase_units:[{reference_id:'pix-templates',items,amount:{...total,breakdown:{item_total:total}}}]
+                purchase_units:[{reference_id:'pix-templates',custom_id:session,items,amount:{...total,breakdown:{item_total:total}}}]
             },crypto.randomUUID());
-            return reply({id:order.id});
+            if (!/^[A-Z0-9]{10,32}$/.test(order.id || '')) return reply({},502);
+            // Bind the approved order to this browser before granting access.
+            return Response.json({id:order.id},{headers:{'Cache-Control':'no-store',
+                'Set-Cookie':'__Host-pix-'+order.id+'='+session+'; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=86400'}});
         }
         const order = await orders('/'+id);
         const unit = order.purchase_units?.[0];
         const matches = a=>a?.currency_code==='USD' && a.value===total.value;
+        const cookie=(request.headers.get('Cookie')||'').split(/; */);
+        if (!unit?.custom_id || !cookie.includes('__Host-pix-'+id+'='+unit.custom_id)) return reply({},403);
         if (order.id!==id || order.purchase_units?.length!==1 || unit?.reference_id!=='pix-templates' ||
             !matches(unit.amount) || unit.items?.length!==items.length ||
             !items.every(i=>unit.items.some(j=>j.sku===i.sku && j.quantity===i.quantity &&
@@ -60,7 +67,14 @@ export async function onRequestPost({request,env}) {
         const capture = result.purchase_units?.[0]?.payments?.captures?.[0];
         if (result.status!=='COMPLETED' || capture?.status!=='COMPLETED' ||
             !capture.id || !matches(capture.amount)) return reply({},409);
-        return reply({receipt:capture.id});
+        let delivery;
+        try {
+            delivery=await deliver(env,order,lines,byId);
+        } catch {
+            // Preserve the receipt even if the private index is temporarily unavailable.
+            delivery={mode:'unavailable',links:[]};
+        }
+        return reply({receipt:capture.id,delivery});
     } catch {
         return reply({},502);
     }
