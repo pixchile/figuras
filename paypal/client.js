@@ -6,8 +6,10 @@
     const [label,slot] = panel.children;
     const status = document.createElement('p');
     status.setAttribute('role','status');
+    const inline=document.createElement('div');
+    inline.style.cssText='display:grid;gap:8px;overflow-wrap:anywhere';
     wa.before(panel);
-    document.querySelector('#cartFooter').before(status);
+    document.querySelector('#cartFooter').before(status,inline);
     let pending, settings, loading, uncertain = false;
     const lines = () => cart.map(item=>({
         kit:allProducts.find(p=>p.id===item.id && p.type==='1')?.kitId,qty:item.quantity
@@ -15,34 +17,37 @@
     async function call(action,body={}) {
         const response = await fetch('/api/paypal',{method:'POST',
             headers:{'Content-Type':'application/json'},body:JSON.stringify({action,...body})});
-        if (!response.ok) throw Error('PayPal');
+        if (!response.ok) throw Object.assign(Error('PayPal'),{status:response.status});
         return response.json();
     }
     const recover=document.createElement('button');
     recover.type='button';
     recover.className='checkout-btn';
-    recover.hidden=true;
-    recover.style.display='none';
     document.querySelector('#cartFooter').before(recover);
     const key='pix-last-sandbox-order';
     function remember(order) {
-        recover.hidden=false;
-        recover.style.display='block';
-        recover.textContent='Ver último pedido de prueba';
-        recover.onclick=()=>confirmPayment(order);
-        try { sessionStorage.setItem(key,JSON.stringify(order)); } catch {}
+        recover.textContent='Recuperar guías de prueba';
+        recover.onclick=()=>confirmPayment(order,true);
+        if (order.id) {
+            try { sessionStorage.setItem(key,JSON.stringify({id:order.id})); } catch {}
+        }
     }
-    try {
-        const saved=JSON.parse(sessionStorage.getItem(key));
-        if (saved?.id && saved?.items) remember(saved);
-    } catch {}
+    let saved;
+    try { saved=JSON.parse(sessionStorage.getItem(key)); } catch {}
+    remember(saved?.id ? saved : {});
 
     function showDelivery(receipt,delivery) {
+        inline.replaceChildren();
         if (!delivery?.links?.length) {
-            status.textContent+=' Entrega pendiente. Vuelve a consultar el pedido sin pagar otra vez.';
+            status.textContent+=' Entrega pendiente. '+({
+                missing:'Falta configurar el acceso al índice de guías.',
+                denied:'GitHub no permitió leer el índice privado.',
+                unmatched:'La guía no figura en el índice.'
+            }[delivery?.reason] || 'No se pudo cargar el índice de guías.')+' Puedes recuperar el pedido sin pagar otra vez.';
             return;
         }
         const preview=delivery.mode==='preview';
+        status.textContent+=preview?' · Vista previa. La cuenta de prueba no está autorizada para abrir guías.':' · Tus plantillas digitales';
         const dialog=document.createElement('dialog');
         dialog.style.cssText='margin:auto;padding:24px;border:0;border-radius:18px;width:min(90vw,440px);max-height:80vh;color:#172535;background:white;box-shadow:0 16px 64px #12233740';
         const add=(tag,text)=>{
@@ -60,11 +65,15 @@
             link.href=url;
             link.target='_blank';
             link.rel='noopener noreferrer';
+            inline.append(link.cloneNode(true));
             rows.push(name,url,'');
         }
         const save=add('a','Guardar enlaces (.txt)');
-        save.href=URL.createObjectURL(new Blob([rows.join('\\n')],{type:'text/plain;charset=utf-8'}));
+        save.href=URL.createObjectURL(new Blob([rows.join('\n')],{type:'text/plain;charset=utf-8'}));
         save.download='PixChile-'+receipt+'.txt';
+        const copy=save.cloneNode(true);
+        copy.onclick=()=>{copy.href=URL.createObjectURL(new Blob([rows.join('\n')],{type:'text/plain;charset=utf-8'}));const href=copy.href;setTimeout(()=>URL.revokeObjectURL(href),60000);};
+        inline.append(copy);
         add('small','Referencia '+receipt);
         const close=add('button','Cerrar');
         close.className='checkout-btn';
@@ -74,13 +83,13 @@
         dialog.showModal();
     }
 
-    async function confirmPayment(order) {
+    async function confirmPayment(order,lookup=false) {
         recover.disabled=true;
         status.textContent='Comprobando pago…';
         try {
-            const {receipt,delivery}=await call('capture',{id:order.id,lines:order.items});
+            const {receipt,delivery,id}=await call(lookup?'recover':'capture',{id:order.id,lines:order.items});
             if (!receipt) throw Error();
-            if (order.snapshot===JSON.stringify(cart)) {
+            if (!lookup && order.snapshot===JSON.stringify(cart)) {
                 cart=[];
                 saveCart();
                 updateCartUI();
@@ -88,12 +97,12 @@
             pending=null;
             uncertain=false;
             slot.hidden=false;
-            remember({id:order.id,items:order.items});
+            remember({id:id||order.id});
             status.textContent='Pago de prueba confirmado. Referencia '+receipt;
             try { showDelivery(receipt,delivery); }
             catch {status.textContent+=' Vuelve a consultar el pedido para abrir los enlaces.';}
-        } catch {
-            status.textContent='No se pudo verificar el pedido '+order.id+'. Revisa PayPal antes de repetir.';
+        } catch (error) {
+            status.textContent=lookup ? (error.status===403?'No se encontró la sesión de compra en este navegador.':'No se pudo recuperar el pedido. No se realizó otro cobro.') : 'No se pudo verificar el pedido '+order.id+'. Revisa PayPal antes de repetir.';
         } finally {
             recover.disabled=false;
         }
