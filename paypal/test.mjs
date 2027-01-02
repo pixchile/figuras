@@ -48,6 +48,8 @@ test('Sandbox con PayPal y catálogo simulados',async t=>{
     assert.equal((await request('capture')).status,409);
     assert.equal(captures,0);
     state='APPROVED';
+    assert.equal((await request('recover')).status,409);
+    assert.equal(captures,0);
     payment='PENDING';
     assert.equal((await request('capture')).status,409);
     payment='COMPLETED';
@@ -58,7 +60,7 @@ test('Sandbox con PayPal y catálogo simulados',async t=>{
     state='COMPLETED';
     unit.payments={captures:[{id:'receipt',status:'COMPLETED',amount:unit.amount}]};
     env.PIX_TEST_BUYER='test@personal.example.com';
-    const retry=async()=> (await (await request('capture')).json()).delivery;
+    const retry=async()=> (await (await request('recover',[])).json()).delivery;
     assert.equal((await retry()).mode,'unavailable');
     env.PIX_INDEX_READ='mock';
     const delivered=await retry();
@@ -66,5 +68,7 @@ test('Sandbox con PayPal y catálogo simulados',async t=>{
     assert.deepEqual(delivered.links,[{name:'Modelo',url:'https://pixchile.github.io/pix-guias/?g='+'d'.repeat(24)}]);
     env.PIX_TEST_BUYER='other@personal.example.com';
     assert.equal((await retry()).mode,'preview');
+    cookie=cookie.split('=')[0]+'=wrong';
+    assert.equal((await request('recover')).status,403);
     assert.equal(captures,2);
 });
