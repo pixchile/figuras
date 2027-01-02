@@ -2,14 +2,21 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <script>
+        // El catálogo local y la copia de Cloudflare deben seguir funcionando.
+        if (location.origin === 'https://pixchile.github.io' &&
+            /^\/figuras\/(?:index\.html)?$/.test(location.pathname)) {
+            location.replace('https://figuras-6it.pages.dev/' + location.search + location.hash);
+        }
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pixchile | Figuras y kits de mini bloques en Chile</title>
     <meta name="description" content="Arma figuras de Pokémon, Dragon Ball, ajolotes y plantas con mini bloques. Explora kits, packs y plantillas digitales de Pixchile. Envíos a todo Chile.">
-    <link rel="canonical" href="https://pixchile.github.io/figuras/">
+    <link rel="canonical" href="https://figuras-6it.pages.dev/">
     <meta property="og:title" content="Pixchile | Figuras y kits de mini bloques en Chile">
     <meta property="og:type" content="website">
-    <meta property="og:image" content="https://pixchile.github.io/figuras/banner/banner.webp">
-    <meta property="og:url" content="https://pixchile.github.io/figuras/">
+    <meta property="og:image" content="https://figuras-6it.pages.dev/banner/banner.webp">
+    <meta property="og:url" content="https://figuras-6it.pages.dev/">
     <meta property="og:description" content="Kits de armado, packs y plantillas digitales. Explora las colecciones de Pixchile.">
     <link rel="stylesheet" href="./styles.css?v=colecciones1">
 </head>
