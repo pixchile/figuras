@@ -18,6 +18,86 @@
         if (!response.ok) throw Error('PayPal');
         return response.json();
     }
+    const recover=document.createElement('button');
+    recover.type='button';
+    recover.className='checkout-btn';
+    recover.hidden=true;
+    recover.style.display='none';
+    document.querySelector('#cartFooter').before(recover);
+    const key='pix-last-sandbox-order';
+    function remember(order) {
+        recover.hidden=false;
+        recover.style.display='block';
+        recover.textContent='Ver último pedido de prueba';
+        recover.onclick=()=>confirmPayment(order);
+        try { sessionStorage.setItem(key,JSON.stringify(order)); } catch {}
+    }
+    try {
+        const saved=JSON.parse(sessionStorage.getItem(key));
+        if (saved?.id && saved?.items) remember(saved);
+    } catch {}
+
+    function showDelivery(receipt,delivery) {
+        if (!delivery?.links?.length) {
+            status.textContent+=' Entrega pendiente. Vuelve a consultar el pedido sin pagar otra vez.';
+            return;
+        }
+        const preview=delivery.mode==='preview';
+        const dialog=document.createElement('dialog');
+        dialog.style.cssText='margin:auto;padding:24px;border:0;border-radius:18px;width:min(90vw,440px);max-height:80vh;color:#172535;background:white;box-shadow:0 16px 64px #12233740';
+        const add=(tag,text)=>{
+            const el=document.createElement(tag);
+            el.textContent=text;
+            el.style.cssText='display:block;margin:12px 0;overflow-wrap:anywhere';
+            dialog.append(el);
+            return el;
+        };
+        add('h2',preview?'Vistas previas de prueba':'Tus plantillas digitales');
+        add('p',preview?'Sandbox · Solo imágenes de muestra. No se hizo ningún cobro.':'Guarda tus enlaces privados antes de cerrar esta pestaña.');
+        const rows=['PixChile · '+receipt];
+        for (const {name,url} of delivery.links) {
+            const link=add('a',(preview?'Ver imagen · ':'Abrir guía · ')+name);
+            link.href=url;
+            link.target='_blank';
+            link.rel='noopener noreferrer';
+            rows.push(name,url,'');
+        }
+        const save=add('a','Guardar enlaces (.txt)');
+        save.href=URL.createObjectURL(new Blob([rows.join('\\n')],{type:'text/plain;charset=utf-8'}));
+        save.download='PixChile-'+receipt+'.txt';
+        add('small','Referencia '+receipt);
+        const close=add('button','Cerrar');
+        close.className='checkout-btn';
+        close.onclick=()=>dialog.close();
+        dialog.onclose=()=>{URL.revokeObjectURL(save.href);dialog.remove();};
+        document.body.append(dialog);
+        dialog.showModal();
+    }
+
+    async function confirmPayment(order) {
+        recover.disabled=true;
+        status.textContent='Comprobando pago…';
+        try {
+            const {receipt,delivery}=await call('capture',{id:order.id,lines:order.items});
+            if (!receipt) throw Error();
+            if (order.snapshot===JSON.stringify(cart)) {
+                cart=[];
+                saveCart();
+                updateCartUI();
+            }
+            pending=null;
+            uncertain=false;
+            slot.hidden=false;
+            remember({id:order.id,items:order.items});
+            status.textContent='Pago de prueba confirmado. Referencia '+receipt;
+            try { showDelivery(receipt,delivery); }
+            catch {status.textContent+=' Vuelve a consultar el pedido para abrir los enlaces.';}
+        } catch {
+            status.textContent='No se pudo verificar el pedido '+order.id+'. Revisa PayPal antes de repetir.';
+        } finally {
+            recover.disabled=false;
+        }
+    }
     function update() {
         const digital = cart.length && cart.every(i=>i.isTemplateOnly);
         panel.hidden = !digital;
@@ -61,22 +141,8 @@
                 const order = pending;
                 uncertain = true;
                 slot.hidden = true;
-                status.textContent='Comprobando pago…';
-                try {
-                    const {receipt} = await call('capture',{id:orderID,lines:order.items});
-                    if (!receipt) throw Error();
-                    if (order.snapshot===JSON.stringify(cart)) {
-                        cart=[];
-                        saveCart();
-                        updateCartUI();
-                    }
-                    pending=null;
-                    uncertain=false;
-                    slot.hidden=false;
-                    status.textContent='Pago de prueba confirmado. Referencia '+receipt;
-                } catch {
-                    status.textContent='Pago sin confirmar. Revisa PayPal antes de repetir. Pedido '+orderID;
-                }
+                remember(order);
+                await confirmPayment(order);
             },
             onCancel() { status.textContent='Pago cancelado. Tu carrito sigue guardado.'; },
             onError() { if (!uncertain) status.textContent='No se pudo iniciar el pago. Revisa el carrito o usa WhatsApp.'; }
